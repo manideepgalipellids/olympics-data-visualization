@@ -1,7 +1,9 @@
 pandas
 plotly
+kaleido
 requests
 rdata
 nbformat
 ipykernel
 nbconvert
+kaleido
