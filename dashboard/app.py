@@ -1,4 +1,6 @@
-"""Open Games, Narrow Podium: who gets to compete at the Olympics, and who gets to win?
+"""Olympic Participation and Performance: A Data Visualization Analysis.
+
+Who gets to compete at the Olympics, and who gets to win?
 
 Run from the project folder:  streamlit run dashboard/app.py
 The data in data/dashboard/ is written by the last section of the notebook.
@@ -14,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.append(str(ROOT))
 from plot_style import GREY, HIGHLIGHT, INK, LIGHT, TEXT, colored, label
 
-st.set_page_config(page_title="Open Games, Narrow Podium", page_icon="🏅", layout="wide")
+st.set_page_config(page_title="Olympic Participation and Performance", page_icon="🏅", layout="wide")
 
 DARK_GREY = "#767676"
 PARITY = 48
@@ -84,8 +86,8 @@ def percent_axis(fig, top, steps):
 gender, history, map_medals, medals = load(data_version())
 boosts = host_boosts(history)
 
-st.title("Open Games, Narrow Podium")
-st.markdown("**Who gets to compete, and who gets to win?** 130 years of the Olympic Games, from Athens 1896 to Milan-Cortina 2026")
+st.title("Olympic Participation and Performance")
+st.markdown("**A Data Visualization Analysis.** Who gets to compete, and who gets to win? 130 years of the Olympic Games, from Athens 1896 to Milan-Cortina 2026")
 overview, gender_tab, medals_tab = st.tabs(["Overview", "Gender", "Medals by country"])
 
 

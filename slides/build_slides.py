@@ -21,7 +21,7 @@ OUT = ROOT / "slides"
 CHROME = os.environ.get("CHROME", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
 LIVE = "olympics-data-visualization.streamlit.app"
 REPO = "github.com/manideepgalipellids/olympics-data-visualization"
-NAME = ""      # your name on the title slide, for example "Alex Doe<br>"
+NAME = "<b>Galipelli Manideep</b><br>"      # shown on the title slide
 
 
 def notebook_figures():
@@ -99,9 +99,9 @@ def chart_slide(part, title, how, chart, number, meaning, points, note=""):
           source=f"{SOURCE} {note}")
 
 
-slide(f"""<div class='cover-in'><h1>Open Games,<br><span class='o'>Narrow Podium</span></h1>
-  <p class='q'>Who gets to compete, and who gets to win?</p>
-  <p>130 years of the Olympic Games, from Athens 1896 to Milan-Cortina 2026</p>
+slide(f"""<div class='cover-in'><h1>Olympic Participation<br>and <span class='o'>Performance</span></h1>
+  <p class='q'>A Data Visualization Analysis</p>
+  <p>Who gets to compete, and who gets to win?<br>130 years of the Olympic Games, from Athens 1896 to Milan-Cortina 2026</p>
   <p class='small'>{NAME}Final individual project<br>Data Visualization, Winter 2026/27</p></div>""", "cover")
 
 slide(f"""<div class='part'>The data</div><h1>One dataset covers 130 years, but it needed careful cleaning</h1>
@@ -204,7 +204,7 @@ h2{font-size:19px;margin-bottom:10px} .how{font-size:16px;color:#555;margin-top:
 .meaning{font-size:18px;line-height:1.35;margin:8px 0 22px} ul{list-style:none} li{font-size:17px;line-height:1.38;color:#444;margin-bottom:13px;padding-left:16px;position:relative}
 li:before{content:'';position:absolute;left:0;top:9px;width:6px;height:6px;background:#A6A6A6;border-radius:3px}
 footer{position:absolute;left:56px;right:56px;bottom:18px;display:flex;justify-content:space-between;font-size:12px;color:#6B6B6B}
-.cover{justify-content:center;padding-left:96px} .cover h1{font-size:66px;line-height:1.12;letter-spacing:-1.5px} .cover p{font-size:24px;color:#555;margin-top:30px} .cover .q{font-size:30px;color:#222;margin-bottom:-14px} .cover .small{font-size:18px;line-height:1.5;margin-top:90px}
+.cover{justify-content:center;padding-left:96px} .cover h1{font-size:66px;line-height:1.12;letter-spacing:-1.5px} .cover p{font-size:24px;color:#555;margin-top:30px} .cover p{line-height:1.45} .cover .q{font-size:30px;color:#222;margin-bottom:-14px} .cover .small{font-size:18px;line-height:1.5;margin-top:90px}
 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;margin-top:52px;font-size:19px;line-height:1.4;color:#444} .three .big{margin-bottom:8px}
 .tall{margin-top:110px} .tall .big{font-size:44px;margin:6px 0 14px} .tall p{font-size:19px;line-height:1.45;margin-bottom:16px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:64px} .two li{font-size:19px} .two h2{font-size:21px} .links{margin-top:100px;grid-template-columns:1.15fr 1fr} .links p{font-size:18px;line-height:1.45;color:#444}
@@ -212,7 +212,7 @@ p.link{font-size:17px!important;color:#D55E00!important;font-weight:700;margin-b
 .shot{border:1px solid #D9D9D9;display:block} .dash .shot{height:100%;width:auto} aside .link{margin-top:26px}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px} .pair img{width:100%} figcaption{font-size:18px;margin-bottom:12px;color:#444}
 """
-html = f"<!doctype html><html lang='en'><meta charset='utf-8'><title>Open Games, Narrow Podium</title><style>{CSS}</style><body>{''.join(slides)}</body></html>"
+html = f"<!doctype html><html lang='en'><meta charset='utf-8'><title>Olympic Participation and Performance: A Data Visualization Analysis</title><style>{CSS}</style><body>{''.join(slides)}</body></html>"
 with tempfile.TemporaryDirectory() as tmp:
     page = Path(tmp) / "slides.html"
     page.write_text(html)

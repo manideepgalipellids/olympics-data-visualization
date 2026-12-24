@@ -1,9 +1,9 @@
-# Open Games, Narrow Podium
+# Olympic Participation and Performance: A Data Visualization Analysis
 
 **Who gets to compete, and who gets to win?**
 
 130 years of the Olympic Games in charts: gender, geography, athletes' bodies and the host effect.
-Final project for a Data Visualization course, winter term 2026/27.
+By Galipelli Manideep. Final project for a Data Visualization course, winter term 2026/27.
 
 **Live dashboard:** https://olympics-data-visualization.streamlit.app/
 
