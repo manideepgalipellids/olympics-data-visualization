@@ -1,0 +1,237 @@
+noc,country,region,iso3
+AFG,Afghanistan,Asia,AFG
+AHO,Netherlands Antilles,Americas,
+AIN,Individual Neutral Athletes,No region,
+ALB,Albania,Europe,ALB
+ALG,Algeria,Africa,DZA
+AND,Andorra,Europe,AND
+ANG,Angola,Africa,AGO
+ANT,Antigua and Barbuda,Americas,ATG
+ANZ,Australasia,Oceania,AUS
+ARG,Argentina,Americas,ARG
+ARM,Armenia,Europe,ARM
+ARU,Aruba,Americas,ABW
+ASA,American Samoa,Oceania,ASM
+AUS,Australia,Oceania,AUS
+AUT,Austria,Europe,AUT
+AZE,Azerbaijan,Europe,AZE
+BAH,Bahamas,Americas,BHS
+BAN,Bangladesh,Asia,BGD
+BAR,Barbados,Americas,BRB
+BDI,Burundi,Africa,BDI
+BEL,Belgium,Europe,BEL
+BEN,Benin,Africa,BEN
+BER,Bermuda,Americas,BMU
+BHU,Bhutan,Asia,BTN
+BIH,Bosnia and Herzegovina,Europe,BIH
+BIZ,Belize,Americas,BLZ
+BLR,Belarus,Europe,BLR
+BOH,Bohemia,Europe,CZE
+BOL,Bolivia,Americas,BOL
+BOT,Botswana,Africa,BWA
+BRA,Brazil,Americas,BRA
+BRN,Bahrain,Asia,BHR
+BRU,Brunei,Asia,BRN
+BUL,Bulgaria,Europe,BGR
+BUR,Burkina Faso,Africa,BFA
+CAF,Central African Republic,Africa,CAF
+CAM,Cambodia,Asia,KHM
+CAN,Canada,Americas,CAN
+CAY,Cayman Islands,Americas,CYM
+CGO,Congo,Africa,COG
+CHA,Chad,Africa,TCD
+CHI,Chile,Americas,CHL
+CHN,China,Asia,CHN
+CIV,Ivory Coast,Africa,CIV
+CMR,Cameroon,Africa,CMR
+COD,DR Congo,Africa,COD
+COK,Cook Islands,Oceania,COK
+COL,Colombia,Americas,COL
+COM,Comoros,Africa,COM
+COR,Korea (unified team),Asia,
+CPV,Cape Verde,Africa,CPV
+CRC,Costa Rica,Americas,CRI
+CRO,Croatia,Europe,HRV
+CRT,Crete,Europe,GRC
+CUB,Cuba,Americas,CUB
+CYP,Cyprus,Europe,CYP
+CZE,Czech Republic,Europe,CZE
+DEN,Denmark,Europe,DNK
+DJI,Djibouti,Africa,DJI
+DMA,Dominica,Americas,DMA
+DOM,Dominican Republic,Americas,DOM
+ECU,Ecuador,Americas,ECU
+EGY,Egypt,Africa,EGY
+EOR,Refugee Olympic Team,No region,
+ERI,Eritrea,Africa,ERI
+ESA,El Salvador,Americas,SLV
+ESP,Spain,Europe,ESP
+EST,Estonia,Europe,EST
+ETH,Ethiopia,Africa,ETH
+EUN,Unified Team,Europe,RUS
+FIJ,Fiji,Oceania,FJI
+FIN,Finland,Europe,FIN
+FRA,France,Europe,FRA
+FRG,West Germany,Europe,DEU
+FSM,Micronesia,Oceania,FSM
+GAB,Gabon,Africa,GAB
+GAM,Gambia,Africa,GMB
+GBR,Great Britain,Europe,GBR
+GBS,Guinea-Bissau,Africa,GNB
+GDR,East Germany,Europe,DEU
+GEO,Georgia,Europe,GEO
+GEQ,Equatorial Guinea,Africa,GNQ
+GER,Germany,Europe,DEU
+GHA,Ghana,Africa,GHA
+GRE,Greece,Europe,GRC
+GRN,Grenada,Americas,GRD
+GUA,Guatemala,Americas,GTM
+GUI,Guinea,Africa,GIN
+GUM,Guam,Oceania,GUM
+GUY,Guyana,Americas,GUY
+HAI,Haiti,Americas,HTI
+HKG,Hong Kong,Asia,HKG
+HON,Honduras,Americas,HND
+HUN,Hungary,Europe,HUN
+INA,Indonesia,Asia,IDN
+IND,India,Asia,IND
+IOA,Independent Olympic Athletes,No region,
+IRI,Iran,Asia,IRN
+IRL,Ireland,Europe,IRL
+IRQ,Iraq,Asia,IRQ
+ISL,Iceland,Europe,ISL
+ISR,Israel,Europe,ISR
+ISV,US Virgin Islands,Americas,VIR
+ITA,Italy,Europe,ITA
+IVB,British Virgin Islands,Americas,VGB
+JAM,Jamaica,Americas,JAM
+JOR,Jordan,Asia,JOR
+JPN,Japan,Asia,JPN
+KAZ,Kazakhstan,Asia,KAZ
+KEN,Kenya,Africa,KEN
+KGZ,Kyrgyzstan,Asia,KGZ
+KIR,Kiribati,Oceania,KIR
+KOR,South Korea,Asia,KOR
+KOS,Kosovo,Europe,XKX
+KSA,Saudi Arabia,Asia,SAU
+KUW,Kuwait,Asia,KWT
+LAO,Laos,Asia,LAO
+LAT,Latvia,Europe,LVA
+LBA,Libya,Africa,LBY
+LBN,Lebanon,Asia,LBN
+LBR,Liberia,Africa,LBR
+LCA,Saint Lucia,Americas,LCA
+LES,Lesotho,Africa,LSO
+LIB,Lebanon,Asia,LBN
+LIE,Liechtenstein,Europe,LIE
+LTU,Lithuania,Europe,LTU
+LUX,Luxembourg,Europe,LUX
+MAD,Madagascar,Africa,MDG
+MAL,Malaya,Asia,MYS
+MAR,Morocco,Africa,MAR
+MAS,Malaysia,Asia,MYS
+MAW,Malawi,Africa,MWI
+MDA,Moldova,Europe,MDA
+MDV,Maldives,Asia,MDV
+MEX,Mexico,Americas,MEX
+MGL,Mongolia,Asia,MNG
+MHL,Marshall Islands,Oceania,MHL
+MIX,Mixed team,No region,
+MKD,North Macedonia,Europe,MKD
+MLI,Mali,Africa,MLI
+MLT,Malta,Europe,MLT
+MNE,Montenegro,Europe,MNE
+MON,Monaco,Europe,MCO
+MOZ,Mozambique,Africa,MOZ
+MRI,Mauritius,Africa,MUS
+MTN,Mauritania,Africa,MRT
+MYA,Myanmar,Asia,MMR
+NAM,Namibia,Africa,NAM
+NBO,North Borneo,Asia,MYS
+NCA,Nicaragua,Americas,NIC
+NED,Netherlands,Europe,NLD
+NEP,Nepal,Asia,NPL
+NFL,Newfoundland,Americas,CAN
+NGR,Nigeria,Africa,NGA
+NIG,Niger,Africa,NER
+NOR,Norway,Europe,NOR
+NRU,Nauru,Oceania,NRU
+NZL,New Zealand,Oceania,NZL
+OMA,Oman,Asia,OMN
+PAK,Pakistan,Asia,PAK
+PAN,Panama,Americas,PAN
+PAR,Paraguay,Americas,PRY
+PER,Peru,Americas,PER
+PHI,Philippines,Asia,PHL
+PLE,Palestine,Asia,PSE
+PLW,Palau,Oceania,PLW
+PNG,Papua New Guinea,Oceania,PNG
+POL,Poland,Europe,POL
+POR,Portugal,Europe,PRT
+PRK,North Korea,Asia,PRK
+PUR,Puerto Rico,Americas,PRI
+QAT,Qatar,Asia,QAT
+RHO,Rhodesia,Africa,ZWE
+ROC,Russia (ROC),Europe,RUS
+ROT,Refugee Olympic Team,No region,
+ROU,Romania,Europe,ROU
+RSA,South Africa,Africa,ZAF
+RUS,Russia,Europe,RUS
+RWA,Rwanda,Africa,RWA
+SAA,Saar,Europe,DEU
+SAM,Samoa,Oceania,WSM
+SCG,Serbia and Montenegro,Europe,SRB
+SEN,Senegal,Africa,SEN
+SEY,Seychelles,Africa,SYC
+SGP,Singapore,Asia,SGP
+SKN,Saint Kitts and Nevis,Americas,KNA
+SLE,Sierra Leone,Africa,SLE
+SLO,Slovenia,Europe,SVN
+SMR,San Marino,Europe,SMR
+SOL,Solomon Islands,Oceania,SLB
+SOM,Somalia,Africa,SOM
+SRB,Serbia,Europe,SRB
+SRI,Sri Lanka,Asia,LKA
+SSD,South Sudan,Africa,SSD
+STP,Sao Tome and Principe,Africa,STP
+SUD,Sudan,Africa,SDN
+SUI,Switzerland,Europe,CHE
+SUR,Suriname,Americas,SUR
+SVK,Slovakia,Europe,SVK
+SWE,Sweden,Europe,SWE
+SWZ,Eswatini,Africa,SWZ
+SYR,Syria,Asia,SYR
+TAN,Tanzania,Africa,TZA
+TCH,Czechoslovakia,Europe,CZE
+TGA,Tonga,Oceania,TON
+THA,Thailand,Asia,THA
+TJK,Tajikistan,Asia,TJK
+TKM,Turkmenistan,Asia,TKM
+TLS,Timor-Leste,Asia,TLS
+TOG,Togo,Africa,TGO
+TPE,Chinese Taipei,Asia,TWN
+TTO,Trinidad and Tobago,Americas,TTO
+TUN,Tunisia,Africa,TUN
+TUR,Turkey,Europe,TUR
+TUV,Tuvalu,Oceania,TUV
+UAE,United Arab Emirates,Asia,ARE
+UAR,United Arab Republic,Africa,EGY
+UGA,Uganda,Africa,UGA
+UKR,Ukraine,Europe,UKR
+UNK,Unknown,No region,
+URS,Soviet Union,Europe,RUS
+URU,Uruguay,Americas,URY
+USA,United States,Americas,USA
+UZB,Uzbekistan,Asia,UZB
+VAN,Vanuatu,Oceania,VUT
+VEN,Venezuela,Americas,VEN
+VIE,Vietnam,Asia,VNM
+VIN,Saint Vincent and the Grenadines,Americas,VCT
+VNM,South Vietnam,Asia,VNM
+WIF,West Indies Federation,Americas,
+YAR,North Yemen,Asia,YEM
+YEM,Yemen,Asia,YEM
+YMD,South Yemen,Asia,YEM
+YUG,Yugoslavia,Europe,SRB
+ZAM,Zambia,Africa,ZMB
+ZIM,Zimbabwe,Africa,ZWE

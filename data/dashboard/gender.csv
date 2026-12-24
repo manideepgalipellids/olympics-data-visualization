@@ -1,0 +1,5165 @@
+season,year,sport,region,women,competitors
+Summer,1896,All sports,All regions,0,176
+Summer,1896,All sports,Americas,0,14
+Summer,1896,All sports,Europe,0,161
+Summer,1896,All sports,Oceania,0,1
+Summer,1896,Athletics,All regions,0,63
+Summer,1896,Athletics,Americas,0,10
+Summer,1896,Athletics,Europe,0,52
+Summer,1896,Athletics,Oceania,0,1
+Summer,1896,Cycling,All regions,0,19
+Summer,1896,Cycling,Europe,0,19
+Summer,1896,Fencing,All regions,0,15
+Summer,1896,Fencing,Europe,0,15
+Summer,1896,Gymnastics,All regions,0,28
+Summer,1896,Gymnastics,Europe,0,28
+Summer,1896,Shooting,All regions,0,38
+Summer,1896,Shooting,Americas,0,3
+Summer,1896,Shooting,Europe,0,35
+Summer,1896,Swimming,All regions,0,13
+Summer,1896,Swimming,Americas,0,1
+Summer,1896,Swimming,Europe,0,12
+Summer,1896,Tennis,All regions,0,13
+Summer,1896,Tennis,Europe,0,12
+Summer,1896,Tennis,Oceania,0,1
+Summer,1896,Weightlifting,All regions,0,7
+Summer,1896,Weightlifting,Europe,0,7
+Summer,1896,Wrestling,All regions,0,5
+Summer,1896,Wrestling,Europe,0,5
+Summer,1900,All sports,All regions,23,1224
+Summer,1900,All sports,Americas,7,90
+Summer,1900,All sports,Asia,0,2
+Summer,1900,All sports,Europe,16,1129
+Summer,1900,All sports,Oceania,0,3
+Summer,1900,Archery,All regions,0,23
+Summer,1900,Archery,Europe,0,23
+Summer,1900,Athletics,All regions,0,119
+Summer,1900,Athletics,Americas,0,46
+Summer,1900,Athletics,Asia,0,1
+Summer,1900,Athletics,Europe,0,71
+Summer,1900,Athletics,Oceania,0,1
+Summer,1900,Basque Pelota,All regions,0,2
+Summer,1900,Basque Pelota,Europe,0,2
+Summer,1900,Cricket,All regions,0,24
+Summer,1900,Cricket,Europe,0,24
+Summer,1900,Croquet,All regions,3,10
+Summer,1900,Croquet,Europe,3,10
+Summer,1900,Cycling,All regions,0,72
+Summer,1900,Cycling,Americas,0,1
+Summer,1900,Cycling,Europe,0,71
+Summer,1900,Equestrianism,All regions,2,58
+Summer,1900,Equestrianism,Europe,2,58
+Summer,1900,Fencing,All regions,0,260
+Summer,1900,Fencing,Americas,0,8
+Summer,1900,Fencing,Asia,0,1
+Summer,1900,Fencing,Europe,0,251
+Summer,1900,Football,All regions,0,35
+Summer,1900,Football,Europe,0,35
+Summer,1900,Golf,All regions,10,22
+Summer,1900,Golf,Americas,5,9
+Summer,1900,Golf,Europe,5,13
+Summer,1900,Gymnastics,All regions,0,135
+Summer,1900,Gymnastics,Europe,0,135
+Summer,1900,Polo,All regions,0,20
+Summer,1900,Polo,Americas,0,7
+Summer,1900,Polo,Europe,0,13
+Summer,1900,Rowing,All regions,0,99
+Summer,1900,Rowing,Americas,0,9
+Summer,1900,Rowing,Europe,0,90
+Summer,1900,Rugby,All regions,0,47
+Summer,1900,Rugby,Americas,0,2
+Summer,1900,Rugby,Europe,0,45
+Summer,1900,Sailing,All regions,1,96
+Summer,1900,Sailing,Americas,0,2
+Summer,1900,Sailing,Europe,1,94
+Summer,1900,Shooting,All regions,0,72
+Summer,1900,Shooting,Europe,0,72
+Summer,1900,Swimming,All regions,0,76
+Summer,1900,Swimming,Americas,0,1
+Summer,1900,Swimming,Europe,0,74
+Summer,1900,Swimming,Oceania,0,1
+Summer,1900,Tennis,All regions,7,26
+Summer,1900,Tennis,Americas,2,5
+Summer,1900,Tennis,Europe,5,21
+Summer,1900,Tug-Of-War,All regions,0,12
+Summer,1900,Tug-Of-War,Americas,0,1
+Summer,1900,Tug-Of-War,Europe,0,11
+Summer,1900,Water Polo,All regions,0,53
+Summer,1900,Water Polo,Europe,0,52
+Summer,1900,Water Polo,Oceania,0,1
+Summer,1904,All sports,Africa,0,8
+Summer,1904,All sports,All regions,6,650
+Summer,1904,All sports,Americas,6,584
+Summer,1904,All sports,Europe,0,56
+Summer,1904,All sports,Oceania,0,2
+Summer,1904,Archery,All regions,6,29
+Summer,1904,Archery,Americas,6,29
+Summer,1904,Athletics,Africa,0,3
+Summer,1904,Athletics,All regions,0,116
+Summer,1904,Athletics,Americas,0,94
+Summer,1904,Athletics,Europe,0,18
+Summer,1904,Athletics,Oceania,0,1
+Summer,1904,Boxing,All regions,0,18
+Summer,1904,Boxing,Americas,0,18
+Summer,1904,Cycling,All regions,0,18
+Summer,1904,Cycling,Americas,0,17
+Summer,1904,Cycling,Europe,0,1
+Summer,1904,Diving,All regions,0,5
+Summer,1904,Diving,Americas,0,2
+Summer,1904,Diving,Europe,0,3
+Summer,1904,Fencing,All regions,0,11
+Summer,1904,Fencing,Americas,0,9
+Summer,1904,Fencing,Europe,0,2
+Summer,1904,Football,All regions,0,36
+Summer,1904,Football,Americas,0,36
+Summer,1904,Golf,All regions,0,77
+Summer,1904,Golf,Americas,0,75
+Summer,1904,Golf,Europe,0,2
+Summer,1904,Gymnastics,All regions,0,121
+Summer,1904,Gymnastics,Americas,0,108
+Summer,1904,Gymnastics,Europe,0,13
+Summer,1904,Lacrosse,All regions,0,36
+Summer,1904,Lacrosse,Americas,0,36
+Summer,1904,Roque,All regions,0,4
+Summer,1904,Roque,Americas,0,4
+Summer,1904,Rowing,All regions,0,44
+Summer,1904,Rowing,Americas,0,44
+Summer,1904,Swimming,All regions,0,32
+Summer,1904,Swimming,Americas,0,24
+Summer,1904,Swimming,Europe,0,7
+Summer,1904,Swimming,Oceania,0,1
+Summer,1904,Tennis,All regions,0,36
+Summer,1904,Tennis,Americas,0,35
+Summer,1904,Tennis,Europe,0,1
+Summer,1904,Tug-Of-War,Africa,0,5
+Summer,1904,Tug-Of-War,All regions,0,30
+Summer,1904,Tug-Of-War,Americas,0,19
+Summer,1904,Tug-Of-War,Europe,0,6
+Summer,1904,Water Polo,All regions,0,21
+Summer,1904,Water Polo,Americas,0,21
+Summer,1904,Weightlifting,All regions,0,5
+Summer,1904,Weightlifting,Americas,0,3
+Summer,1904,Weightlifting,Europe,0,2
+Summer,1904,Wrestling,All regions,0,42
+Summer,1904,Wrestling,Americas,0,36
+Summer,1904,Wrestling,Europe,0,6
+Summer,1908,All sports,Africa,0,14
+Summer,1908,All sports,All regions,44,2024
+Summer,1908,All sports,Americas,0,210
+Summer,1908,All sports,Europe,44,1770
+Summer,1908,All sports,Oceania,0,30
+Summer,1908,Archery,All regions,25,57
+Summer,1908,Archery,Americas,0,1
+Summer,1908,Archery,Europe,25,56
+Summer,1908,Athletics,Africa,0,6
+Summer,1908,Athletics,All regions,0,431
+Summer,1908,Athletics,Americas,0,111
+Summer,1908,Athletics,Europe,0,305
+Summer,1908,Athletics,Oceania,0,9
+Summer,1908,Boxing,All regions,0,42
+Summer,1908,Boxing,Europe,0,41
+Summer,1908,Boxing,Oceania,0,1
+Summer,1908,Cycling,Africa,0,4
+Summer,1908,Cycling,All regions,0,97
+Summer,1908,Cycling,Americas,0,7
+Summer,1908,Cycling,Europe,0,86
+Summer,1908,Diving,All regions,0,39
+Summer,1908,Diving,Americas,0,3
+Summer,1908,Diving,Europe,0,35
+Summer,1908,Diving,Oceania,0,1
+Summer,1908,Fencing,Africa,0,1
+Summer,1908,Fencing,All regions,0,131
+Summer,1908,Fencing,Americas,0,1
+Summer,1908,Fencing,Europe,0,129
+Summer,1908,Figure Skating,All regions,7,21
+Summer,1908,Figure Skating,Americas,0,2
+Summer,1908,Figure Skating,Europe,7,19
+Summer,1908,Football,All regions,0,72
+Summer,1908,Football,Europe,0,72
+Summer,1908,Gymnastics,All regions,0,325
+Summer,1908,Gymnastics,Americas,0,2
+Summer,1908,Gymnastics,Europe,0,323
+Summer,1908,Hockey,All regions,0,68
+Summer,1908,Hockey,Europe,0,68
+Summer,1908,Jeu De Paume,All regions,0,11
+Summer,1908,Jeu De Paume,Americas,0,2
+Summer,1908,Jeu De Paume,Europe,0,9
+Summer,1908,Lacrosse,All regions,0,24
+Summer,1908,Lacrosse,Americas,0,12
+Summer,1908,Lacrosse,Europe,0,12
+Summer,1908,Motorboating,All regions,1,14
+Summer,1908,Motorboating,Europe,1,14
+Summer,1908,Polo,All regions,0,12
+Summer,1908,Polo,Europe,0,12
+Summer,1908,Racquets,All regions,0,7
+Summer,1908,Racquets,Europe,0,7
+Summer,1908,Rowing,All regions,0,81
+Summer,1908,Rowing,Americas,0,13
+Summer,1908,Rowing,Europe,0,68
+Summer,1908,Rugby,All regions,0,30
+Summer,1908,Rugby,Europe,0,15
+Summer,1908,Rugby,Oceania,0,15
+Summer,1908,Sailing,All regions,1,64
+Summer,1908,Sailing,Europe,1,64
+Summer,1908,Shooting,All regions,0,215
+Summer,1908,Shooting,Americas,0,39
+Summer,1908,Shooting,Europe,0,175
+Summer,1908,Shooting,Oceania,0,1
+Summer,1908,Swimming,All regions,0,100
+Summer,1908,Swimming,Americas,0,9
+Summer,1908,Swimming,Europe,0,86
+Summer,1908,Swimming,Oceania,0,5
+Summer,1908,Tennis,Africa,0,3
+Summer,1908,Tennis,All regions,10,50
+Summer,1908,Tennis,Americas,0,3
+Summer,1908,Tennis,Europe,10,44
+Summer,1908,Tug-Of-War,All regions,0,40
+Summer,1908,Tug-Of-War,Americas,0,8
+Summer,1908,Tug-Of-War,Europe,0,32
+Summer,1908,Water Polo,All regions,0,28
+Summer,1908,Water Polo,Europe,0,28
+Summer,1908,Wrestling,All regions,0,115
+Summer,1908,Wrestling,Americas,0,7
+Summer,1908,Wrestling,Europe,0,108
+Summer,1912,All sports,Africa,0,21
+Summer,1912,All sports,All regions,53,2377
+Summer,1912,All sports,Americas,0,224
+Summer,1912,All sports,Asia,0,2
+Summer,1912,All sports,Europe,51,2105
+Summer,1912,All sports,Oceania,2,25
+Summer,1912,Athletics,Africa,0,7
+Summer,1912,Athletics,All regions,0,534
+Summer,1912,Athletics,Americas,0,133
+Summer,1912,Athletics,Asia,0,2
+Summer,1912,Athletics,Europe,0,387
+Summer,1912,Athletics,Oceania,0,5
+Summer,1912,Cycling,Africa,0,1
+Summer,1912,Cycling,All regions,0,123
+Summer,1912,Cycling,Americas,0,15
+Summer,1912,Cycling,Europe,0,107
+Summer,1912,Diving,All regions,14,57
+Summer,1912,Diving,Americas,0,4
+Summer,1912,Diving,Europe,14,53
+Summer,1912,Equestrianism,All regions,0,62
+Summer,1912,Equestrianism,Americas,0,6
+Summer,1912,Equestrianism,Europe,0,56
+Summer,1912,Fencing,Africa,0,1
+Summer,1912,Fencing,All regions,0,185
+Summer,1912,Fencing,Americas,0,13
+Summer,1912,Fencing,Europe,0,171
+Summer,1912,Football,All regions,0,163
+Summer,1912,Football,Europe,0,163
+Summer,1912,Gymnastics,All regions,0,249
+Summer,1912,Gymnastics,Europe,0,249
+Summer,1912,Modern Pentathlon,All regions,0,32
+Summer,1912,Modern Pentathlon,Americas,0,1
+Summer,1912,Modern Pentathlon,Europe,0,31
+Summer,1912,Rowing,All regions,0,184
+Summer,1912,Rowing,Americas,0,10
+Summer,1912,Rowing,Europe,0,164
+Summer,1912,Rowing,Oceania,0,10
+Summer,1912,Sailing,All regions,0,109
+Summer,1912,Sailing,Europe,0,109
+Summer,1912,Shooting,Africa,0,8
+Summer,1912,Shooting,All regions,0,284
+Summer,1912,Shooting,Americas,0,31
+Summer,1912,Shooting,Europe,0,245
+Summer,1912,Swimming,Africa,0,1
+Summer,1912,Swimming,All regions,27,120
+Summer,1912,Swimming,Americas,0,8
+Summer,1912,Swimming,Europe,25,102
+Summer,1912,Swimming,Oceania,2,9
+Summer,1912,Tennis,Africa,0,3
+Summer,1912,Tennis,All regions,13,80
+Summer,1912,Tennis,Americas,0,1
+Summer,1912,Tennis,Europe,13,75
+Summer,1912,Tennis,Oceania,0,1
+Summer,1912,Tug-Of-War,All regions,0,16
+Summer,1912,Tug-Of-War,Europe,0,16
+Summer,1912,Water Polo,All regions,0,45
+Summer,1912,Water Polo,Europe,0,45
+Summer,1912,Wrestling,All regions,0,170
+Summer,1912,Wrestling,Americas,0,2
+Summer,1912,Wrestling,Europe,0,168
+Summer,1920,All sports,Africa,1,57
+Summer,1920,All sports,All regions,77,2665
+Summer,1920,All sports,Americas,14,362
+Summer,1920,All sports,Asia,0,20
+Summer,1920,All sports,Europe,60,2209
+Summer,1920,All sports,Oceania,2,17
+Summer,1920,Archery,All regions,0,30
+Summer,1920,Archery,Europe,0,30
+Summer,1920,Athletics,Africa,0,15
+Summer,1920,Athletics,All regions,0,509
+Summer,1920,Athletics,Americas,0,106
+Summer,1920,Athletics,Asia,0,14
+Summer,1920,Athletics,Europe,0,368
+Summer,1920,Athletics,Oceania,0,6
+Summer,1920,Boxing,Africa,0,7
+Summer,1920,Boxing,All regions,0,116
+Summer,1920,Boxing,Americas,0,25
+Summer,1920,Boxing,Europe,0,84
+Summer,1920,Cycling,Africa,0,5
+Summer,1920,Cycling,All regions,0,103
+Summer,1920,Cycling,Americas,0,14
+Summer,1920,Cycling,Europe,0,82
+Summer,1920,Cycling,Oceania,0,2
+Summer,1920,Diving,All regions,18,53
+Summer,1920,Diving,Americas,7,16
+Summer,1920,Diving,Asia,0,1
+Summer,1920,Diving,Europe,10,35
+Summer,1920,Diving,Oceania,1,1
+Summer,1920,Equestrianism,All regions,0,89
+Summer,1920,Equestrianism,Americas,0,8
+Summer,1920,Equestrianism,Europe,0,81
+Summer,1920,Fencing,Africa,0,1
+Summer,1920,Fencing,All regions,0,149
+Summer,1920,Fencing,Americas,0,17
+Summer,1920,Fencing,Europe,0,131
+Summer,1920,Figure Skating,All regions,12,26
+Summer,1920,Figure Skating,Americas,1,2
+Summer,1920,Figure Skating,Europe,11,24
+Summer,1920,Football,Africa,0,11
+Summer,1920,Football,All regions,0,190
+Summer,1920,Football,Europe,0,179
+Summer,1920,Gymnastics,Africa,0,2
+Summer,1920,Gymnastics,All regions,0,249
+Summer,1920,Gymnastics,Americas,0,4
+Summer,1920,Gymnastics,Europe,0,243
+Summer,1920,Hockey,All regions,0,51
+Summer,1920,Hockey,Europe,0,51
+Summer,1920,Ice Hockey,All regions,0,60
+Summer,1920,Ice Hockey,Americas,0,19
+Summer,1920,Ice Hockey,Europe,0,41
+Summer,1920,Modern Pentathlon,All regions,0,23
+Summer,1920,Modern Pentathlon,Americas,0,2
+Summer,1920,Modern Pentathlon,Europe,0,21
+Summer,1920,Polo,All regions,0,17
+Summer,1920,Polo,Americas,0,4
+Summer,1920,Polo,Europe,0,13
+Summer,1920,Rowing,All regions,0,136
+Summer,1920,Rowing,Americas,0,25
+Summer,1920,Rowing,Europe,0,110
+Summer,1920,Rowing,Oceania,0,1
+Summer,1920,Rugby,All regions,0,31
+Summer,1920,Rugby,Americas,0,16
+Summer,1920,Rugby,Europe,0,15
+Summer,1920,Sailing,All regions,1,101
+Summer,1920,Sailing,Europe,1,101
+Summer,1920,Shooting,Africa,0,7
+Summer,1920,Shooting,All regions,0,236
+Summer,1920,Shooting,Americas,0,43
+Summer,1920,Shooting,Europe,0,186
+Summer,1920,Swimming,Africa,1,1
+Summer,1920,Swimming,All regions,24,116
+Summer,1920,Swimming,Americas,6,27
+Summer,1920,Swimming,Asia,0,2
+Summer,1920,Swimming,Europe,15,79
+Summer,1920,Swimming,Oceania,2,7
+Summer,1920,Tennis,Africa,0,5
+Summer,1920,Tennis,All regions,23,75
+Summer,1920,Tennis,Asia,0,2
+Summer,1920,Tennis,Europe,23,67
+Summer,1920,Tennis,Oceania,0,1
+Summer,1920,Tug-Of-War,All regions,0,40
+Summer,1920,Tug-Of-War,Americas,0,8
+Summer,1920,Tug-Of-War,Europe,0,32
+Summer,1920,Water Polo,All regions,0,101
+Summer,1920,Water Polo,Americas,0,20
+Summer,1920,Water Polo,Europe,0,81
+Summer,1920,Weightlifting,Africa,0,1
+Summer,1920,Weightlifting,All regions,0,53
+Summer,1920,Weightlifting,Europe,0,52
+Summer,1920,Wrestling,Africa,0,2
+Summer,1920,Wrestling,All regions,0,152
+Summer,1920,Wrestling,Americas,0,19
+Summer,1920,Wrestling,Asia,0,2
+Summer,1920,Wrestling,Europe,0,129
+Summer,1924,All sports,Africa,0,52
+Summer,1924,All sports,All regions,135,3067
+Summer,1924,All sports,Americas,23,523
+Summer,1924,All sports,Asia,1,33
+Summer,1924,All sports,Europe,110,2420
+Summer,1924,All sports,Oceania,1,39
+Summer,1924,Athletics,Africa,0,13
+Summer,1924,Athletics,All regions,0,659
+Summer,1924,Athletics,Americas,0,161
+Summer,1924,Athletics,Asia,0,16
+Summer,1924,Athletics,Europe,0,459
+Summer,1924,Athletics,Oceania,0,10
+Summer,1924,Boxing,Africa,0,5
+Summer,1924,Boxing,All regions,0,181
+Summer,1924,Boxing,Americas,0,44
+Summer,1924,Boxing,Europe,0,128
+Summer,1924,Boxing,Oceania,0,4
+Summer,1924,Cycling,Africa,0,4
+Summer,1924,Cycling,All regions,0,139
+Summer,1924,Cycling,Americas,0,14
+Summer,1924,Cycling,Europe,0,117
+Summer,1924,Cycling,Oceania,0,4
+Summer,1924,Diving,All regions,26,71
+Summer,1924,Diving,Americas,5,10
+Summer,1924,Diving,Europe,21,60
+Summer,1924,Diving,Oceania,0,1
+Summer,1924,Equestrianism,All regions,0,97
+Summer,1924,Equestrianism,Americas,0,5
+Summer,1924,Equestrianism,Europe,0,92
+Summer,1924,Fencing,Africa,0,3
+Summer,1924,Fencing,All regions,25,240
+Summer,1924,Fencing,Americas,2,47
+Summer,1924,Fencing,Europe,23,190
+Summer,1924,Football,Africa,0,12
+Summer,1924,Football,All regions,0,279
+Summer,1924,Football,Americas,0,27
+Summer,1924,Football,Europe,0,240
+Summer,1924,Gymnastics,All regions,0,72
+Summer,1924,Gymnastics,Americas,0,8
+Summer,1924,Gymnastics,Europe,0,64
+Summer,1924,Modern Pentathlon,All regions,0,38
+Summer,1924,Modern Pentathlon,Americas,0,4
+Summer,1924,Modern Pentathlon,Europe,0,34
+Summer,1924,Polo,All regions,0,24
+Summer,1924,Polo,Americas,0,9
+Summer,1924,Polo,Europe,0,15
+Summer,1924,Rowing,All regions,0,181
+Summer,1924,Rowing,Americas,0,45
+Summer,1924,Rowing,Europe,0,126
+Summer,1924,Rowing,Oceania,0,10
+Summer,1924,Rugby,All regions,0,54
+Summer,1924,Rugby,Americas,0,19
+Summer,1924,Rugby,Europe,0,35
+Summer,1924,Sailing,Africa,0,1
+Summer,1924,Sailing,All regions,1,65
+Summer,1924,Sailing,Americas,0,9
+Summer,1924,Sailing,Europe,1,55
+Summer,1924,Shooting,Africa,0,8
+Summer,1924,Shooting,All regions,0,258
+Summer,1924,Shooting,Americas,0,43
+Summer,1924,Shooting,Europe,0,207
+Summer,1924,Swimming,All regions,51,169
+Summer,1924,Swimming,Americas,12,32
+Summer,1924,Swimming,Asia,0,6
+Summer,1924,Swimming,Europe,38,124
+Summer,1924,Swimming,Oceania,1,7
+Summer,1924,Tennis,Africa,0,4
+Summer,1924,Tennis,All regions,35,124
+Summer,1924,Tennis,Americas,5,18
+Summer,1924,Tennis,Asia,1,10
+Summer,1924,Tennis,Europe,29,90
+Summer,1924,Tennis,Oceania,0,2
+Summer,1924,Water Polo,All regions,0,101
+Summer,1924,Water Polo,Americas,0,9
+Summer,1924,Water Polo,Europe,0,92
+Summer,1924,Weightlifting,Africa,0,1
+Summer,1924,Weightlifting,All regions,0,107
+Summer,1924,Weightlifting,Americas,0,3
+Summer,1924,Weightlifting,Europe,0,103
+Summer,1924,Wrestling,Africa,0,2
+Summer,1924,Wrestling,All regions,0,229
+Summer,1924,Wrestling,Americas,0,19
+Summer,1924,Wrestling,Asia,0,1
+Summer,1924,Wrestling,Europe,0,206
+Summer,1924,Wrestling,Oceania,0,1
+Summer,1928,All sports,Africa,6,58
+Summer,1928,All sports,All regions,274,2877
+Summer,1928,All sports,Americas,44,472
+Summer,1928,All sports,Asia,1,65
+Summer,1928,All sports,Europe,216,2255
+Summer,1928,All sports,Oceania,7,27
+Summer,1928,Athletics,Africa,1,9
+Summer,1928,Athletics,All regions,95,706
+Summer,1928,Athletics,Americas,23,159
+Summer,1928,Athletics,Asia,1,25
+Summer,1928,Athletics,Europe,68,503
+Summer,1928,Athletics,Oceania,2,10
+Summer,1928,Boxing,Africa,0,8
+Summer,1928,Boxing,All regions,0,144
+Summer,1928,Boxing,Americas,0,31
+Summer,1928,Boxing,Asia,0,2
+Summer,1928,Boxing,Europe,0,101
+Summer,1928,Boxing,Oceania,0,2
+Summer,1928,Cycling,Africa,0,1
+Summer,1928,Cycling,All regions,0,149
+Summer,1928,Cycling,Americas,0,21
+Summer,1928,Cycling,Europe,0,125
+Summer,1928,Cycling,Oceania,0,2
+Summer,1928,Diving,Africa,0,2
+Summer,1928,Diving,All regions,23,61
+Summer,1928,Diving,Americas,5,11
+Summer,1928,Diving,Asia,0,1
+Summer,1928,Diving,Europe,18,46
+Summer,1928,Diving,Oceania,0,1
+Summer,1928,Equestrianism,All regions,0,113
+Summer,1928,Equestrianism,Americas,0,8
+Summer,1928,Equestrianism,Asia,0,4
+Summer,1928,Equestrianism,Europe,0,101
+Summer,1928,Fencing,Africa,0,8
+Summer,1928,Fencing,All regions,27,259
+Summer,1928,Fencing,Americas,2,33
+Summer,1928,Fencing,Europe,25,218
+Summer,1928,Football,Africa,0,16
+Summer,1928,Football,All regions,0,219
+Summer,1928,Football,Americas,0,66
+Summer,1928,Football,Europe,0,137
+Summer,1928,Gymnastics,All regions,56,144
+Summer,1928,Gymnastics,Americas,0,8
+Summer,1928,Gymnastics,Europe,56,136
+Summer,1928,Hockey,All regions,0,137
+Summer,1928,Hockey,Asia,0,14
+Summer,1928,Hockey,Europe,0,123
+Summer,1928,Modern Pentathlon,All regions,0,37
+Summer,1928,Modern Pentathlon,Americas,0,3
+Summer,1928,Modern Pentathlon,Europe,0,34
+Summer,1928,Rowing,Africa,0,1
+Summer,1928,Rowing,All regions,0,244
+Summer,1928,Rowing,Americas,0,46
+Summer,1928,Rowing,Asia,0,6
+Summer,1928,Rowing,Europe,0,190
+Summer,1928,Rowing,Oceania,0,1
+Summer,1928,Sailing,Africa,0,1
+Summer,1928,Sailing,All regions,2,127
+Summer,1928,Sailing,Americas,0,15
+Summer,1928,Sailing,Europe,2,111
+Summer,1928,Swimming,Africa,5,5
+Summer,1928,Swimming,All regions,72,182
+Summer,1928,Swimming,Americas,14,38
+Summer,1928,Swimming,Asia,0,12
+Summer,1928,Swimming,Europe,48,118
+Summer,1928,Swimming,Oceania,5,9
+Summer,1928,Water Polo,All regions,0,112
+Summer,1928,Water Polo,Americas,0,16
+Summer,1928,Water Polo,Europe,0,96
+Summer,1928,Weightlifting,Africa,0,2
+Summer,1928,Weightlifting,All regions,0,94
+Summer,1928,Weightlifting,Americas,0,3
+Summer,1928,Weightlifting,Europe,0,89
+Summer,1928,Wrestling,Africa,0,5
+Summer,1928,Wrestling,All regions,0,166
+Summer,1928,Wrestling,Americas,0,17
+Summer,1928,Wrestling,Asia,0,1
+Summer,1928,Wrestling,Europe,0,140
+Summer,1928,Wrestling,Oceania,0,3
+Summer,1932,All sports,Africa,2,12
+Summer,1932,All sports,All regions,126,1335
+Summer,1932,All sports,Americas,54,547
+Summer,1932,All sports,Asia,16,145
+Summer,1932,All sports,Europe,49,598
+Summer,1932,All sports,Oceania,5,33
+Summer,1932,Alpinism,All regions,0,2
+Summer,1932,Alpinism,Europe,0,2
+Summer,1932,Athletics,Africa,1,4
+Summer,1932,Athletics,All regions,54,386
+Summer,1932,Athletics,Americas,24,169
+Summer,1932,Athletics,Asia,9,40
+Summer,1932,Athletics,Europe,18,163
+Summer,1932,Athletics,Oceania,2,10
+Summer,1932,Boxing,Africa,0,5
+Summer,1932,Boxing,All regions,0,85
+Summer,1932,Boxing,Americas,0,29
+Summer,1932,Boxing,Asia,0,9
+Summer,1932,Boxing,Europe,0,39
+Summer,1932,Boxing,Oceania,0,3
+Summer,1932,Cycling,All regions,0,66
+Summer,1932,Cycling,Americas,0,22
+Summer,1932,Cycling,Europe,0,42
+Summer,1932,Cycling,Oceania,0,2
+Summer,1932,Diving,All regions,11,28
+Summer,1932,Diving,Americas,6,17
+Summer,1932,Diving,Asia,1,4
+Summer,1932,Diving,Europe,4,7
+Summer,1932,Equestrianism,All regions,0,31
+Summer,1932,Equestrianism,Americas,0,14
+Summer,1932,Equestrianism,Asia,0,5
+Summer,1932,Equestrianism,Europe,0,12
+Summer,1932,Fencing,All regions,17,108
+Summer,1932,Fencing,Americas,5,41
+Summer,1932,Fencing,Europe,12,67
+Summer,1932,Gymnastics,All regions,0,46
+Summer,1932,Gymnastics,Americas,0,23
+Summer,1932,Gymnastics,Asia,0,6
+Summer,1932,Gymnastics,Europe,0,17
+Summer,1932,Hockey,All regions,0,40
+Summer,1932,Hockey,Americas,0,14
+Summer,1932,Hockey,Asia,0,26
+Summer,1932,Modern Pentathlon,All regions,0,25
+Summer,1932,Modern Pentathlon,Americas,0,6
+Summer,1932,Modern Pentathlon,Europe,0,19
+Summer,1932,Rowing,All regions,0,152
+Summer,1932,Rowing,Americas,0,61
+Summer,1932,Rowing,Asia,0,14
+Summer,1932,Rowing,Europe,0,65
+Summer,1932,Rowing,Oceania,0,12
+Summer,1932,Sailing,Africa,0,2
+Summer,1932,Sailing,All regions,0,54
+Summer,1932,Sailing,Americas,0,34
+Summer,1932,Sailing,Europe,0,18
+Summer,1932,Shooting,All regions,0,41
+Summer,1932,Shooting,Americas,0,19
+Summer,1932,Shooting,Europe,0,22
+Summer,1932,Swimming,Africa,1,1
+Summer,1932,Swimming,All regions,44,128
+Summer,1932,Swimming,Americas,19,57
+Summer,1932,Swimming,Asia,6,27
+Summer,1932,Swimming,Europe,15,38
+Summer,1932,Swimming,Oceania,3,5
+Summer,1932,Water Polo,All regions,0,41
+Summer,1932,Water Polo,Americas,0,15
+Summer,1932,Water Polo,Asia,0,8
+Summer,1932,Water Polo,Europe,0,18
+Summer,1932,Weightlifting,All regions,0,29
+Summer,1932,Weightlifting,Americas,0,11
+Summer,1932,Weightlifting,Europe,0,18
+Summer,1932,Wrestling,All regions,0,79
+Summer,1932,Wrestling,Americas,0,15
+Summer,1932,Wrestling,Asia,0,7
+Summer,1932,Wrestling,Europe,0,56
+Summer,1932,Wrestling,Oceania,0,1
+Summer,1936,Aeronautics,All regions,0,1
+Summer,1936,Aeronautics,Europe,0,1
+Summer,1936,All sports,Africa,0,78
+Summer,1936,All sports,All regions,330,3959
+Summer,1936,All sports,Americas,67,691
+Summer,1936,All sports,Asia,18,276
+Summer,1936,All sports,Europe,241,2875
+Summer,1936,All sports,Oceania,4,39
+Summer,1936,Alpinism,All regions,1,2
+Summer,1936,Alpinism,Europe,1,2
+Summer,1936,Athletics,Africa,0,18
+Summer,1936,Athletics,All regions,98,776
+Summer,1936,Athletics,Americas,21,150
+Summer,1936,Athletics,Asia,8,80
+Summer,1936,Athletics,Europe,68,520
+Summer,1936,Athletics,Oceania,1,8
+Summer,1936,Basketball,Africa,0,7
+Summer,1936,Basketball,All regions,0,199
+Summer,1936,Basketball,Americas,0,67
+Summer,1936,Basketball,Asia,0,30
+Summer,1936,Basketball,Europe,0,95
+Summer,1936,Boxing,Africa,0,10
+Summer,1936,Boxing,All regions,0,179
+Summer,1936,Boxing,Americas,0,35
+Summer,1936,Boxing,Asia,0,12
+Summer,1936,Boxing,Europe,0,116
+Summer,1936,Boxing,Oceania,0,6
+Summer,1936,Canoeing,All regions,0,119
+Summer,1936,Canoeing,Americas,0,18
+Summer,1936,Canoeing,Europe,0,101
+Summer,1936,Cycling,Africa,0,2
+Summer,1936,Cycling,All regions,0,175
+Summer,1936,Cycling,Americas,0,23
+Summer,1936,Cycling,Asia,0,1
+Summer,1936,Cycling,Europe,0,145
+Summer,1936,Cycling,Oceania,0,4
+Summer,1936,Diving,Africa,0,4
+Summer,1936,Diving,All regions,30,69
+Summer,1936,Diving,Americas,7,15
+Summer,1936,Diving,Asia,3,5
+Summer,1936,Diving,Europe,20,44
+Summer,1936,Diving,Oceania,0,1
+Summer,1936,Equestrianism,All regions,0,127
+Summer,1936,Equestrianism,Americas,0,8
+Summer,1936,Equestrianism,Asia,0,4
+Summer,1936,Equestrianism,Europe,0,115
+Summer,1936,Fencing,Africa,0,6
+Summer,1936,Fencing,All regions,41,311
+Summer,1936,Fencing,Americas,7,62
+Summer,1936,Fencing,Europe,34,243
+Summer,1936,Football,Africa,0,11
+Summer,1936,Football,All regions,0,201
+Summer,1936,Football,Americas,0,23
+Summer,1936,Football,Asia,0,23
+Summer,1936,Football,Europe,0,144
+Summer,1936,Gymnastics,All regions,64,175
+Summer,1936,Gymnastics,Americas,8,16
+Summer,1936,Gymnastics,Asia,0,8
+Summer,1936,Gymnastics,Europe,56,151
+Summer,1936,Handball,All regions,0,105
+Summer,1936,Handball,Americas,0,13
+Summer,1936,Handball,Europe,0,92
+Summer,1936,Hockey,All regions,0,167
+Summer,1936,Hockey,Americas,0,14
+Summer,1936,Hockey,Asia,0,43
+Summer,1936,Hockey,Europe,0,110
+Summer,1936,Modern Pentathlon,All regions,0,42
+Summer,1936,Modern Pentathlon,Americas,0,9
+Summer,1936,Modern Pentathlon,Europe,0,33
+Summer,1936,Polo,All regions,0,21
+Summer,1936,Polo,Americas,0,8
+Summer,1936,Polo,Europe,0,13
+Summer,1936,Rowing,Africa,0,1
+Summer,1936,Rowing,All regions,0,314
+Summer,1936,Rowing,Americas,0,69
+Summer,1936,Rowing,Asia,0,16
+Summer,1936,Rowing,Europe,0,216
+Summer,1936,Rowing,Oceania,0,12
+Summer,1936,Sailing,All regions,3,172
+Summer,1936,Sailing,Americas,1,29
+Summer,1936,Sailing,Asia,0,3
+Summer,1936,Sailing,Europe,2,140
+Summer,1936,Shooting,Africa,0,1
+Summer,1936,Shooting,All regions,0,141
+Summer,1936,Shooting,Americas,0,24
+Summer,1936,Shooting,Asia,0,2
+Summer,1936,Shooting,Europe,0,114
+Summer,1936,Swimming,Africa,0,5
+Summer,1936,Swimming,All regions,94,248
+Summer,1936,Swimming,Americas,24,72
+Summer,1936,Swimming,Asia,7,28
+Summer,1936,Swimming,Europe,60,138
+Summer,1936,Swimming,Oceania,3,5
+Summer,1936,Water Polo,All regions,0,142
+Summer,1936,Water Polo,Americas,0,16
+Summer,1936,Water Polo,Asia,0,8
+Summer,1936,Water Polo,Europe,0,118
+Summer,1936,Weightlifting,Africa,0,8
+Summer,1936,Weightlifting,All regions,0,80
+Summer,1936,Weightlifting,Americas,0,10
+Summer,1936,Weightlifting,Asia,0,4
+Summer,1936,Weightlifting,Europe,0,58
+Summer,1936,Wrestling,Africa,0,5
+Summer,1936,Wrestling,All regions,0,200
+Summer,1936,Wrestling,Americas,0,12
+Summer,1936,Wrestling,Asia,0,9
+Summer,1936,Wrestling,Europe,0,171
+Summer,1936,Wrestling,Oceania,0,3
+Summer,1948,All sports,Africa,1,117
+Summer,1948,All sports,All regions,393,4074
+Summer,1948,All sports,Americas,92,1019
+Summer,1948,All sports,Asia,1,301
+Summer,1948,All sports,Europe,289,2555
+Summer,1948,All sports,Oceania,10,82
+Summer,1948,Athletics,Africa,1,8
+Summer,1948,Athletics,All regions,144,745
+Summer,1948,Athletics,Americas,39,203
+Summer,1948,Athletics,Asia,1,33
+Summer,1948,Athletics,Europe,98,480
+Summer,1948,Athletics,Oceania,5,21
+Summer,1948,Basketball,Africa,0,12
+Summer,1948,Basketball,All regions,0,287
+Summer,1948,Basketball,Americas,0,115
+Summer,1948,Basketball,Asia,0,52
+Summer,1948,Basketball,Europe,0,108
+Summer,1948,Boxing,Africa,0,13
+Summer,1948,Boxing,All regions,0,205
+Summer,1948,Boxing,Americas,0,47
+Summer,1948,Boxing,Asia,0,33
+Summer,1948,Boxing,Europe,0,104
+Summer,1948,Boxing,Oceania,0,8
+Summer,1948,Canoeing,All regions,10,110
+Summer,1948,Canoeing,Americas,0,15
+Summer,1948,Canoeing,Europe,10,95
+Summer,1948,Cycling,Africa,0,3
+Summer,1948,Cycling,All regions,0,188
+Summer,1948,Cycling,Americas,0,52
+Summer,1948,Cycling,Asia,0,14
+Summer,1948,Cycling,Europe,0,112
+Summer,1948,Cycling,Oceania,0,7
+Summer,1948,Diving,Africa,0,6
+Summer,1948,Diving,All regions,24,63
+Summer,1948,Diving,Americas,6,19
+Summer,1948,Diving,Asia,0,1
+Summer,1948,Diving,Europe,18,36
+Summer,1948,Diving,Oceania,0,1
+Summer,1948,Equestrianism,All regions,0,103
+Summer,1948,Equestrianism,Americas,0,28
+Summer,1948,Equestrianism,Europe,0,75
+Summer,1948,Fencing,Africa,0,9
+Summer,1948,Fencing,All regions,39,294
+Summer,1948,Fencing,Americas,11,80
+Summer,1948,Fencing,Europe,28,205
+Summer,1948,Football,Africa,0,11
+Summer,1948,Football,All regions,0,218
+Summer,1948,Football,Americas,0,22
+Summer,1948,Football,Asia,0,44
+Summer,1948,Football,Europe,0,141
+Summer,1948,Gymnastics,Africa,0,8
+Summer,1948,Gymnastics,All regions,88,211
+Summer,1948,Gymnastics,Americas,8,35
+Summer,1948,Gymnastics,Europe,80,168
+Summer,1948,Hockey,All regions,0,187
+Summer,1948,Hockey,Americas,0,26
+Summer,1948,Hockey,Asia,0,53
+Summer,1948,Hockey,Europe,0,108
+Summer,1948,Modern Pentathlon,All regions,0,45
+Summer,1948,Modern Pentathlon,Americas,0,16
+Summer,1948,Modern Pentathlon,Europe,0,29
+Summer,1948,Rowing,Africa,0,6
+Summer,1948,Rowing,All regions,0,310
+Summer,1948,Rowing,Americas,0,73
+Summer,1948,Rowing,Europe,0,223
+Summer,1948,Rowing,Oceania,0,8
+Summer,1948,Sailing,Africa,0,1
+Summer,1948,Sailing,All regions,0,186
+Summer,1948,Sailing,Americas,0,41
+Summer,1948,Sailing,Europe,0,141
+Summer,1948,Sailing,Oceania,0,3
+Summer,1948,Shooting,All regions,0,188
+Summer,1948,Shooting,Americas,0,62
+Summer,1948,Shooting,Asia,0,8
+Summer,1948,Shooting,Europe,0,112
+Summer,1948,Shooting,Oceania,0,6
+Summer,1948,Swimming,Africa,0,9
+Summer,1948,Swimming,All regions,88,249
+Summer,1948,Swimming,Americas,28,87
+Summer,1948,Swimming,Asia,0,15
+Summer,1948,Swimming,Europe,55,127
+Summer,1948,Swimming,Oceania,5,11
+Summer,1948,Water Polo,Africa,0,8
+Summer,1948,Water Polo,All regions,0,156
+Summer,1948,Water Polo,Americas,0,31
+Summer,1948,Water Polo,Asia,0,9
+Summer,1948,Water Polo,Europe,0,98
+Summer,1948,Water Polo,Oceania,0,10
+Summer,1948,Weightlifting,Africa,0,10
+Summer,1948,Weightlifting,All regions,0,120
+Summer,1948,Weightlifting,Americas,0,39
+Summer,1948,Weightlifting,Asia,0,19
+Summer,1948,Weightlifting,Europe,0,49
+Summer,1948,Weightlifting,Oceania,0,3
+Summer,1948,Wrestling,Africa,0,16
+Summer,1948,Wrestling,All regions,0,219
+Summer,1948,Wrestling,Americas,0,29
+Summer,1948,Wrestling,Asia,0,23
+Summer,1948,Wrestling,Europe,0,147
+Summer,1948,Wrestling,Oceania,0,4
+Summer,1952,All sports,Africa,4,186
+Summer,1952,All sports,All regions,521,4932
+Summer,1952,All sports,Americas,79,913
+Summer,1952,All sports,Asia,19,285
+Summer,1952,All sports,Europe,407,3453
+Summer,1952,All sports,Oceania,12,95
+Summer,1952,Athletics,Africa,3,36
+Summer,1952,Athletics,All regions,187,963
+Summer,1952,Athletics,Americas,35,175
+Summer,1952,Athletics,Asia,7,63
+Summer,1952,Athletics,Europe,137,668
+Summer,1952,Athletics,Oceania,5,21
+Summer,1952,Basketball,Africa,0,14
+Summer,1952,Basketball,All regions,0,294
+Summer,1952,Basketball,Americas,0,103
+Summer,1952,Basketball,Asia,0,12
+Summer,1952,Basketball,Europe,0,165
+Summer,1952,Boxing,Africa,0,15
+Summer,1952,Boxing,All regions,0,249
+Summer,1952,Boxing,Americas,0,45
+Summer,1952,Boxing,Asia,0,32
+Summer,1952,Boxing,Europe,0,152
+Summer,1952,Boxing,Oceania,0,5
+Summer,1952,Canoeing,All regions,13,159
+Summer,1952,Canoeing,Americas,0,20
+Summer,1952,Canoeing,Europe,13,139
+Summer,1952,Cycling,Africa,0,5
+Summer,1952,Cycling,All regions,0,215
+Summer,1952,Cycling,Americas,0,42
+Summer,1952,Cycling,Asia,0,18
+Summer,1952,Cycling,Europe,0,142
+Summer,1952,Cycling,Oceania,0,8
+Summer,1952,Diving,Africa,0,5
+Summer,1952,Diving,All regions,25,76
+Summer,1952,Diving,Americas,7,21
+Summer,1952,Diving,Asia,1,3
+Summer,1952,Diving,Europe,17,45
+Summer,1952,Diving,Oceania,0,2
+Summer,1952,Equestrianism,Africa,0,3
+Summer,1952,Equestrianism,All regions,4,134
+Summer,1952,Equestrianism,Americas,1,35
+Summer,1952,Equestrianism,Asia,0,2
+Summer,1952,Equestrianism,Europe,3,94
+Summer,1952,Fencing,Africa,0,8
+Summer,1952,Fencing,All regions,37,286
+Summer,1952,Fencing,Americas,6,58
+Summer,1952,Fencing,Asia,0,2
+Summer,1952,Fencing,Europe,29,212
+Summer,1952,Fencing,Oceania,2,6
+Summer,1952,Football,Africa,0,12
+Summer,1952,Football,All regions,0,294
+Summer,1952,Football,Americas,0,44
+Summer,1952,Football,Asia,0,11
+Summer,1952,Football,Europe,0,227
+Summer,1952,Gymnastics,Africa,0,11
+Summer,1952,Gymnastics,All regions,134,319
+Summer,1952,Gymnastics,Americas,8,21
+Summer,1952,Gymnastics,Asia,0,7
+Summer,1952,Gymnastics,Europe,126,280
+Summer,1952,Hockey,All regions,0,157
+Summer,1952,Hockey,Asia,0,26
+Summer,1952,Hockey,Europe,0,131
+Summer,1952,Modern Pentathlon,Africa,0,1
+Summer,1952,Modern Pentathlon,All regions,0,51
+Summer,1952,Modern Pentathlon,Americas,0,18
+Summer,1952,Modern Pentathlon,Europe,0,31
+Summer,1952,Modern Pentathlon,Oceania,0,1
+Summer,1952,Rowing,Africa,0,13
+Summer,1952,Rowing,All regions,0,404
+Summer,1952,Rowing,Americas,0,57
+Summer,1952,Rowing,Asia,0,5
+Summer,1952,Rowing,Europe,0,310
+Summer,1952,Rowing,Oceania,0,19
+Summer,1952,Sailing,Africa,0,4
+Summer,1952,Sailing,All regions,3,227
+Summer,1952,Sailing,Americas,2,58
+Summer,1952,Sailing,Asia,0,1
+Summer,1952,Sailing,Europe,1,158
+Summer,1952,Sailing,Oceania,0,6
+Summer,1952,Shooting,Africa,0,7
+Summer,1952,Shooting,All regions,0,218
+Summer,1952,Shooting,Americas,0,48
+Summer,1952,Shooting,Asia,0,10
+Summer,1952,Shooting,Europe,0,153
+Summer,1952,Swimming,Africa,1,9
+Summer,1952,Swimming,All regions,118,319
+Summer,1952,Swimming,Americas,20,74
+Summer,1952,Swimming,Asia,11,39
+Summer,1952,Swimming,Europe,81,185
+Summer,1952,Swimming,Oceania,5,12
+Summer,1952,Water Polo,Africa,0,18
+Summer,1952,Water Polo,All regions,0,191
+Summer,1952,Water Polo,Americas,0,35
+Summer,1952,Water Polo,Asia,0,10
+Summer,1952,Water Polo,Europe,0,121
+Summer,1952,Water Polo,Oceania,0,7
+Summer,1952,Weightlifting,Africa,0,10
+Summer,1952,Weightlifting,All regions,0,142
+Summer,1952,Weightlifting,Americas,0,30
+Summer,1952,Weightlifting,Asia,0,24
+Summer,1952,Weightlifting,Europe,0,74
+Summer,1952,Weightlifting,Oceania,0,4
+Summer,1952,Wrestling,Africa,0,17
+Summer,1952,Wrestling,All regions,0,244
+Summer,1952,Wrestling,Americas,0,29
+Summer,1952,Wrestling,Asia,0,23
+Summer,1952,Wrestling,Europe,0,171
+Summer,1952,Wrestling,Oceania,0,4
+Summer,1956,All sports,Africa,7,107
+Summer,1956,All sports,All regions,384,3347
+Summer,1956,All sports,Americas,71,666
+Summer,1956,All sports,Asia,26,513
+Summer,1956,All sports,Europe,228,1707
+Summer,1956,All sports,Oceania,52,354
+Summer,1956,Athletics,Africa,2,42
+Summer,1956,Athletics,All regions,147,720
+Summer,1956,Athletics,Americas,30,144
+Summer,1956,Athletics,Asia,9,88
+Summer,1956,Athletics,Europe,81,360
+Summer,1956,Athletics,Oceania,25,86
+Summer,1956,Basketball,All regions,0,169
+Summer,1956,Basketball,Americas,0,59
+Summer,1956,Basketball,Asia,0,63
+Summer,1956,Basketball,Europe,0,35
+Summer,1956,Basketball,Oceania,0,12
+Summer,1956,Boxing,Africa,0,7
+Summer,1956,Boxing,All regions,0,161
+Summer,1956,Boxing,Americas,0,31
+Summer,1956,Boxing,Asia,0,31
+Summer,1956,Boxing,Europe,0,79
+Summer,1956,Boxing,Oceania,0,13
+Summer,1956,Canoeing,All regions,10,113
+Summer,1956,Canoeing,Americas,0,21
+Summer,1956,Canoeing,Europe,9,84
+Summer,1956,Canoeing,Oceania,1,8
+Summer,1956,Cycling,Africa,0,10
+Summer,1956,Cycling,All regions,0,161
+Summer,1956,Cycling,Americas,0,38
+Summer,1956,Cycling,Asia,0,13
+Summer,1956,Cycling,Europe,0,83
+Summer,1956,Cycling,Oceania,0,17
+Summer,1956,Diving,All regions,27,60
+Summer,1956,Diving,Americas,8,20
+Summer,1956,Diving,Asia,2,4
+Summer,1956,Diving,Europe,13,26
+Summer,1956,Diving,Oceania,4,10
+Summer,1956,Equestrianism,Africa,0,3
+Summer,1956,Equestrianism,All regions,13,158
+Summer,1956,Equestrianism,Americas,1,25
+Summer,1956,Equestrianism,Asia,0,4
+Summer,1956,Equestrianism,Europe,12,122
+Summer,1956,Equestrianism,Oceania,0,4
+Summer,1956,Fencing,All regions,23,165
+Summer,1956,Fencing,Americas,4,30
+Summer,1956,Fencing,Asia,0,2
+Summer,1956,Fencing,Europe,16,112
+Summer,1956,Fencing,Oceania,3,21
+Summer,1956,Football,All regions,0,143
+Summer,1956,Football,Americas,0,11
+Summer,1956,Football,Asia,0,52
+Summer,1956,Football,Europe,0,69
+Summer,1956,Football,Oceania,0,11
+Summer,1956,Gymnastics,Africa,0,2
+Summer,1956,Gymnastics,All regions,65,128
+Summer,1956,Gymnastics,Americas,7,15
+Summer,1956,Gymnastics,Asia,6,15
+Summer,1956,Gymnastics,Europe,49,87
+Summer,1956,Gymnastics,Oceania,3,9
+Summer,1956,Hockey,Africa,0,14
+Summer,1956,Hockey,All regions,0,173
+Summer,1956,Hockey,Americas,0,13
+Summer,1956,Hockey,Asia,0,77
+Summer,1956,Hockey,Europe,0,37
+Summer,1956,Hockey,Oceania,0,32
+Summer,1956,Modern Pentathlon,Africa,0,3
+Summer,1956,Modern Pentathlon,All regions,0,40
+Summer,1956,Modern Pentathlon,Americas,0,13
+Summer,1956,Modern Pentathlon,Europe,0,21
+Summer,1956,Modern Pentathlon,Oceania,0,3
+Summer,1956,Rowing,All regions,0,242
+Summer,1956,Rowing,Americas,0,59
+Summer,1956,Rowing,Asia,0,9
+Summer,1956,Rowing,Europe,0,140
+Summer,1956,Rowing,Oceania,0,34
+Summer,1956,Sailing,Africa,0,6
+Summer,1956,Sailing,All regions,0,154
+Summer,1956,Sailing,Americas,0,38
+Summer,1956,Sailing,Asia,0,10
+Summer,1956,Sailing,Europe,0,82
+Summer,1956,Sailing,Oceania,0,18
+Summer,1956,Shooting,Africa,0,4
+Summer,1956,Shooting,All regions,0,156
+Summer,1956,Shooting,Americas,0,50
+Summer,1956,Shooting,Asia,0,22
+Summer,1956,Shooting,Europe,0,68
+Summer,1956,Shooting,Oceania,0,12
+Summer,1956,Swimming,Africa,5,9
+Summer,1956,Swimming,All regions,99,235
+Summer,1956,Swimming,Americas,21,49
+Summer,1956,Swimming,Asia,9,39
+Summer,1956,Swimming,Europe,48,107
+Summer,1956,Swimming,Oceania,16,31
+Summer,1956,Water Polo,All regions,0,96
+Summer,1956,Water Polo,Americas,0,10
+Summer,1956,Water Polo,Asia,0,10
+Summer,1956,Water Polo,Europe,0,67
+Summer,1956,Water Polo,Oceania,0,9
+Summer,1956,Weightlifting,Africa,0,3
+Summer,1956,Weightlifting,All regions,0,105
+Summer,1956,Weightlifting,Americas,0,21
+Summer,1956,Weightlifting,Asia,0,39
+Summer,1956,Weightlifting,Europe,0,34
+Summer,1956,Weightlifting,Oceania,0,8
+Summer,1956,Wrestling,Africa,0,4
+Summer,1956,Wrestling,All regions,0,173
+Summer,1956,Wrestling,Americas,0,20
+Summer,1956,Wrestling,Asia,0,35
+Summer,1956,Wrestling,Europe,0,98
+Summer,1956,Wrestling,Oceania,0,16
+Summer,1960,All sports,Africa,7,318
+Summer,1960,All sports,All regions,613,5352
+Summer,1960,All sports,Americas,85,827
+Summer,1960,All sports,Asia,31,506
+Summer,1960,All sports,Europe,457,3473
+Summer,1960,All sports,Oceania,33,228
+Summer,1960,Athletics,Africa,0,65
+Summer,1960,Athletics,All regions,204,1016
+Summer,1960,Athletics,Americas,30,150
+Summer,1960,Athletics,Asia,11,94
+Summer,1960,Athletics,Europe,148,663
+Summer,1960,Athletics,Oceania,15,44
+Summer,1960,Basketball,All regions,0,192
+Summer,1960,Basketball,Americas,0,60
+Summer,1960,Basketball,Asia,0,24
+Summer,1960,Basketball,Europe,0,108
+Summer,1960,Boxing,Africa,0,47
+Summer,1960,Boxing,All regions,0,281
+Summer,1960,Boxing,Americas,0,43
+Summer,1960,Boxing,Asia,0,36
+Summer,1960,Boxing,Europe,0,145
+Summer,1960,Boxing,Oceania,0,10
+Summer,1960,Canoeing,All regions,28,173
+Summer,1960,Canoeing,Americas,3,19
+Summer,1960,Canoeing,Europe,23,147
+Summer,1960,Canoeing,Oceania,2,7
+Summer,1960,Cycling,Africa,0,18
+Summer,1960,Cycling,All regions,0,297
+Summer,1960,Cycling,Americas,0,53
+Summer,1960,Cycling,Asia,0,18
+Summer,1960,Cycling,Europe,0,198
+Summer,1960,Cycling,Oceania,0,10
+Summer,1960,Diving,Africa,1,4
+Summer,1960,Diving,All regions,26,75
+Summer,1960,Diving,Americas,6,15
+Summer,1960,Diving,Asia,2,6
+Summer,1960,Diving,Europe,16,46
+Summer,1960,Diving,Oceania,1,4
+Summer,1960,Equestrianism,Africa,0,3
+Summer,1960,Equestrianism,All regions,8,159
+Summer,1960,Equestrianism,Americas,2,29
+Summer,1960,Equestrianism,Asia,0,5
+Summer,1960,Equestrianism,Europe,6,117
+Summer,1960,Equestrianism,Oceania,0,5
+Summer,1960,Fencing,Africa,0,17
+Summer,1960,Fencing,All regions,78,344
+Summer,1960,Fencing,Americas,11,50
+Summer,1960,Fencing,Asia,2,14
+Summer,1960,Fencing,Europe,63,251
+Summer,1960,Fencing,Oceania,2,12
+Summer,1960,Football,Africa,0,30
+Summer,1960,Football,All regions,0,235
+Summer,1960,Football,Americas,0,46
+Summer,1960,Football,Asia,0,25
+Summer,1960,Football,Europe,0,134
+Summer,1960,Gymnastics,Africa,1,13
+Summer,1960,Gymnastics,All regions,124,254
+Summer,1960,Gymnastics,Americas,10,19
+Summer,1960,Gymnastics,Asia,7,14
+Summer,1960,Gymnastics,Europe,104,204
+Summer,1960,Gymnastics,Oceania,2,4
+Summer,1960,Hockey,Africa,0,16
+Summer,1960,Hockey,All regions,0,236
+Summer,1960,Hockey,Asia,0,40
+Summer,1960,Hockey,Europe,0,151
+Summer,1960,Hockey,Oceania,0,29
+Summer,1960,Modern Pentathlon,Africa,0,6
+Summer,1960,Modern Pentathlon,All regions,0,60
+Summer,1960,Modern Pentathlon,Americas,0,12
+Summer,1960,Modern Pentathlon,Asia,0,2
+Summer,1960,Modern Pentathlon,Europe,0,37
+Summer,1960,Modern Pentathlon,Oceania,0,3
+Summer,1960,Rowing,Africa,0,14
+Summer,1960,Rowing,All regions,0,410
+Summer,1960,Rowing,Americas,0,64
+Summer,1960,Rowing,Asia,0,14
+Summer,1960,Rowing,Europe,0,292
+Summer,1960,Rowing,Oceania,0,26
+Summer,1960,Sailing,Africa,0,9
+Summer,1960,Sailing,All regions,1,290
+Summer,1960,Sailing,Americas,0,67
+Summer,1960,Sailing,Asia,0,25
+Summer,1960,Sailing,Europe,1,175
+Summer,1960,Sailing,Oceania,0,14
+Summer,1960,Shooting,Africa,0,21
+Summer,1960,Shooting,All regions,0,313
+Summer,1960,Shooting,Americas,0,59
+Summer,1960,Shooting,Asia,0,45
+Summer,1960,Shooting,Europe,0,181
+Summer,1960,Shooting,Oceania,0,7
+Summer,1960,Swimming,Africa,5,7
+Summer,1960,Swimming,All regions,144,380
+Summer,1960,Swimming,Americas,23,61
+Summer,1960,Swimming,Asia,9,39
+Summer,1960,Swimming,Europe,96,247
+Summer,1960,Swimming,Oceania,11,26
+Summer,1960,Water Polo,Africa,0,19
+Summer,1960,Water Polo,All regions,0,150
+Summer,1960,Water Polo,Americas,0,26
+Summer,1960,Water Polo,Asia,0,7
+Summer,1960,Water Polo,Europe,0,88
+Summer,1960,Water Polo,Oceania,0,10
+Summer,1960,Weightlifting,Africa,0,16
+Summer,1960,Weightlifting,All regions,0,172
+Summer,1960,Weightlifting,Americas,0,28
+Summer,1960,Weightlifting,Asia,0,40
+Summer,1960,Weightlifting,Europe,0,80
+Summer,1960,Weightlifting,Oceania,0,8
+Summer,1960,Wrestling,Africa,0,14
+Summer,1960,Wrestling,All regions,0,324
+Summer,1960,Wrestling,Americas,0,29
+Summer,1960,Wrestling,Asia,0,58
+Summer,1960,Wrestling,Europe,0,213
+Summer,1960,Wrestling,Oceania,0,10
+Summer,1964,All sports,Africa,12,294
+Summer,1964,All sports,All regions,680,5137
+Summer,1964,All sports,Americas,124,949
+Summer,1964,All sports,Asia,115,978
+Summer,1964,All sports,Europe,381,2609
+Summer,1964,All sports,Oceania,48,307
+Summer,1964,Athletics,Africa,7,101
+Summer,1964,Athletics,All regions,236,1018
+Summer,1964,Athletics,Americas,41,167
+Summer,1964,Athletics,Asia,43,172
+Summer,1964,Athletics,Europe,130,529
+Summer,1964,Athletics,Oceania,15,49
+Summer,1964,Basketball,All regions,0,189
+Summer,1964,Basketball,Americas,0,81
+Summer,1964,Basketball,Asia,0,24
+Summer,1964,Basketball,Europe,0,72
+Summer,1964,Basketball,Oceania,0,12
+Summer,1964,Boxing,Africa,0,43
+Summer,1964,Boxing,All regions,0,269
+Summer,1964,Boxing,Americas,0,47
+Summer,1964,Boxing,Asia,0,63
+Summer,1964,Boxing,Europe,0,104
+Summer,1964,Boxing,Oceania,0,12
+Summer,1964,Canoeing,All regions,27,145
+Summer,1964,Canoeing,Americas,3,18
+Summer,1964,Canoeing,Asia,2,12
+Summer,1964,Canoeing,Europe,20,105
+Summer,1964,Canoeing,Oceania,2,10
+Summer,1964,Cycling,Africa,0,4
+Summer,1964,Cycling,All regions,0,303
+Summer,1964,Cycling,Americas,0,55
+Summer,1964,Cycling,Asia,0,79
+Summer,1964,Cycling,Europe,0,146
+Summer,1964,Cycling,Oceania,0,19
+Summer,1964,Diving,Africa,2,3
+Summer,1964,Diving,All regions,34,80
+Summer,1964,Diving,Americas,8,21
+Summer,1964,Diving,Asia,5,15
+Summer,1964,Diving,Europe,17,39
+Summer,1964,Diving,Oceania,2,2
+Summer,1964,Equestrianism,All regions,13,116
+Summer,1964,Equestrianism,Americas,8,29
+Summer,1964,Equestrianism,Asia,1,17
+Summer,1964,Equestrianism,Europe,3,60
+Summer,1964,Equestrianism,Oceania,1,10
+Summer,1964,Fencing,Africa,1,6
+Summer,1964,Fencing,All regions,56,259
+Summer,1964,Fencing,Americas,8,43
+Summer,1964,Fencing,Asia,5,31
+Summer,1964,Fencing,Europe,37,161
+Summer,1964,Fencing,Oceania,5,18
+Summer,1964,Football,Africa,0,45
+Summer,1964,Football,All regions,0,214
+Summer,1964,Football,Americas,0,40
+Summer,1964,Football,Asia,0,45
+Summer,1964,Football,Europe,0,84
+Summer,1964,Gymnastics,Africa,0,2
+Summer,1964,Gymnastics,All regions,83,213
+Summer,1964,Gymnastics,Americas,7,23
+Summer,1964,Gymnastics,Asia,14,42
+Summer,1964,Gymnastics,Europe,54,132
+Summer,1964,Gymnastics,Oceania,8,14
+Summer,1964,Hockey,Africa,0,31
+Summer,1964,Hockey,All regions,0,226
+Summer,1964,Hockey,Americas,0,14
+Summer,1964,Hockey,Asia,0,75
+Summer,1964,Hockey,Europe,0,78
+Summer,1964,Hockey,Oceania,0,28
+Summer,1964,Judo,Africa,0,1
+Summer,1964,Judo,All regions,0,72
+Summer,1964,Judo,Americas,0,16
+Summer,1964,Judo,Asia,0,23
+Summer,1964,Judo,Europe,0,28
+Summer,1964,Judo,Oceania,0,4
+Summer,1964,Modern Pentathlon,All regions,0,37
+Summer,1964,Modern Pentathlon,Americas,0,8
+Summer,1964,Modern Pentathlon,Asia,0,4
+Summer,1964,Modern Pentathlon,Europe,0,22
+Summer,1964,Modern Pentathlon,Oceania,0,3
+Summer,1964,Rowing,Africa,0,16
+Summer,1964,Rowing,All regions,0,370
+Summer,1964,Rowing,Americas,0,69
+Summer,1964,Rowing,Asia,0,35
+Summer,1964,Rowing,Europe,0,209
+Summer,1964,Rowing,Oceania,0,41
+Summer,1964,Sailing,Africa,0,4
+Summer,1964,Sailing,All regions,1,225
+Summer,1964,Sailing,Americas,0,65
+Summer,1964,Sailing,Asia,1,25
+Summer,1964,Sailing,Europe,0,117
+Summer,1964,Sailing,Oceania,0,14
+Summer,1964,Shooting,Africa,0,12
+Summer,1964,Shooting,All regions,0,262
+Summer,1964,Shooting,Americas,0,50
+Summer,1964,Shooting,Asia,0,75
+Summer,1964,Shooting,Europe,0,117
+Summer,1964,Shooting,Oceania,0,8
+Summer,1964,Swimming,Africa,2,4
+Summer,1964,Swimming,All regions,162,405
+Summer,1964,Swimming,Americas,37,94
+Summer,1964,Swimming,Asia,20,61
+Summer,1964,Swimming,Europe,88,212
+Summer,1964,Swimming,Oceania,15,34
+Summer,1964,Volleyball,All regions,68,179
+Summer,1964,Volleyball,Americas,12,34
+Summer,1964,Volleyball,Asia,24,45
+Summer,1964,Volleyball,Europe,32,100
+Summer,1964,Water Polo,Africa,0,9
+Summer,1964,Water Polo,All regions,0,137
+Summer,1964,Water Polo,Americas,0,21
+Summer,1964,Water Polo,Asia,0,8
+Summer,1964,Water Polo,Europe,0,88
+Summer,1964,Water Polo,Oceania,0,11
+Summer,1964,Weightlifting,Africa,0,7
+Summer,1964,Weightlifting,All regions,0,149
+Summer,1964,Weightlifting,Americas,0,25
+Summer,1964,Weightlifting,Asia,0,50
+Summer,1964,Weightlifting,Europe,0,59
+Summer,1964,Weightlifting,Oceania,0,8
+Summer,1964,Wrestling,Africa,0,6
+Summer,1964,Wrestling,All regions,0,275
+Summer,1964,Wrestling,Americas,0,31
+Summer,1964,Wrestling,Asia,0,77
+Summer,1964,Wrestling,Europe,0,151
+Summer,1964,Wrestling,Oceania,0,10
+Summer,1968,All sports,Africa,9,288
+Summer,1968,All sports,All regions,783,5558
+Summer,1968,All sports,Americas,222,1547
+Summer,1968,All sports,Asia,56,519
+Summer,1968,All sports,Europe,467,3023
+Summer,1968,All sports,Oceania,29,181
+Summer,1968,Athletics,Africa,9,96
+Summer,1968,Athletics,All regions,243,1029
+Summer,1968,Athletics,Americas,58,284
+Summer,1968,Athletics,Asia,8,59
+Summer,1968,Athletics,Europe,159,556
+Summer,1968,Athletics,Oceania,9,34
+Summer,1968,Basketball,Africa,0,24
+Summer,1968,Basketball,All regions,0,191
+Summer,1968,Basketball,Americas,0,72
+Summer,1968,Basketball,Asia,0,23
+Summer,1968,Basketball,Europe,0,72
+Summer,1968,Boxing,Africa,0,60
+Summer,1968,Boxing,All regions,0,307
+Summer,1968,Boxing,Americas,0,84
+Summer,1968,Boxing,Asia,0,25
+Summer,1968,Boxing,Europe,0,134
+Summer,1968,Boxing,Oceania,0,4
+Summer,1968,Canoeing,Africa,0,3
+Summer,1968,Canoeing,All regions,29,184
+Summer,1968,Canoeing,Americas,7,35
+Summer,1968,Canoeing,Asia,0,2
+Summer,1968,Canoeing,Europe,22,138
+Summer,1968,Canoeing,Oceania,0,6
+Summer,1968,Cycling,Africa,0,11
+Summer,1968,Cycling,All regions,0,329
+Summer,1968,Cycling,Americas,0,96
+Summer,1968,Cycling,Asia,0,24
+Summer,1968,Cycling,Europe,0,184
+Summer,1968,Cycling,Oceania,0,14
+Summer,1968,Diving,Africa,0,1
+Summer,1968,Diving,All regions,36,81
+Summer,1968,Diving,Americas,11,28
+Summer,1968,Diving,Asia,2,6
+Summer,1968,Diving,Europe,22,44
+Summer,1968,Diving,Oceania,1,2
+Summer,1968,Equestrianism,All regions,22,125
+Summer,1968,Equestrianism,Americas,8,46
+Summer,1968,Equestrianism,Asia,0,4
+Summer,1968,Equestrianism,Europe,14,68
+Summer,1968,Equestrianism,Oceania,0,7
+Summer,1968,Fencing,Africa,0,4
+Summer,1968,Fencing,All regions,58,275
+Summer,1968,Fencing,Americas,16,77
+Summer,1968,Fencing,Asia,0,9
+Summer,1968,Fencing,Europe,42,180
+Summer,1968,Fencing,Oceania,0,5
+Summer,1968,Football,Africa,0,47
+Summer,1968,Football,All regions,0,273
+Summer,1968,Football,Americas,0,87
+Summer,1968,Football,Asia,0,33
+Summer,1968,Football,Europe,0,106
+Summer,1968,Gymnastics,Africa,0,1
+Summer,1968,Gymnastics,All regions,101,218
+Summer,1968,Gymnastics,Americas,23,49
+Summer,1968,Gymnastics,Asia,11,23
+Summer,1968,Gymnastics,Europe,66,143
+Summer,1968,Gymnastics,Oceania,1,2
+Summer,1968,Hockey,Africa,0,14
+Summer,1968,Hockey,All regions,0,253
+Summer,1968,Hockey,Americas,0,35
+Summer,1968,Hockey,Asia,0,60
+Summer,1968,Hockey,Europe,0,117
+Summer,1968,Hockey,Oceania,0,27
+Summer,1968,Modern Pentathlon,All regions,0,48
+Summer,1968,Modern Pentathlon,Americas,0,6
+Summer,1968,Modern Pentathlon,Asia,0,3
+Summer,1968,Modern Pentathlon,Europe,0,36
+Summer,1968,Modern Pentathlon,Oceania,0,3
+Summer,1968,Rowing,All regions,0,353
+Summer,1968,Rowing,Americas,0,96
+Summer,1968,Rowing,Asia,0,10
+Summer,1968,Rowing,Europe,0,222
+Summer,1968,Rowing,Oceania,0,25
+Summer,1968,Sailing,All regions,0,251
+Summer,1968,Sailing,Americas,0,76
+Summer,1968,Sailing,Asia,0,14
+Summer,1968,Sailing,Europe,0,147
+Summer,1968,Sailing,Oceania,0,14
+Summer,1968,Shooting,Africa,0,5
+Summer,1968,Shooting,All regions,3,351
+Summer,1968,Shooting,Americas,2,105
+Summer,1968,Shooting,Asia,0,50
+Summer,1968,Shooting,Europe,1,186
+Summer,1968,Shooting,Oceania,0,5
+Summer,1968,Swimming,All regions,204,468
+Summer,1968,Swimming,Americas,64,159
+Summer,1968,Swimming,Asia,16,38
+Summer,1968,Swimming,Europe,106,243
+Summer,1968,Swimming,Oceania,18,28
+Summer,1968,Volleyball,All regions,87,206
+Summer,1968,Volleyball,Americas,33,69
+Summer,1968,Volleyball,Asia,19,30
+Summer,1968,Volleyball,Europe,35,107
+Summer,1968,Water Polo,Africa,0,11
+Summer,1968,Water Polo,All regions,0,162
+Summer,1968,Water Polo,Americas,0,43
+Summer,1968,Water Polo,Asia,0,9
+Summer,1968,Water Polo,Europe,0,99
+Summer,1968,Weightlifting,Africa,0,3
+Summer,1968,Weightlifting,All regions,0,160
+Summer,1968,Weightlifting,Americas,0,47
+Summer,1968,Weightlifting,Asia,0,37
+Summer,1968,Weightlifting,Europe,0,69
+Summer,1968,Weightlifting,Oceania,0,4
+Summer,1968,Wrestling,Africa,0,8
+Summer,1968,Wrestling,All regions,0,297
+Summer,1968,Wrestling,Americas,0,54
+Summer,1968,Wrestling,Asia,0,60
+Summer,1968,Wrestling,Europe,0,172
+Summer,1968,Wrestling,Oceania,0,3
+Summer,1972,All sports,Africa,19,458
+Summer,1972,All sports,All regions,1060,7114
+Summer,1972,All sports,Americas,227,1454
+Summer,1972,All sports,Asia,86,672
+Summer,1972,All sports,Europe,692,4271
+Summer,1972,All sports,Oceania,36,259
+Summer,1972,Archery,All regions,40,95
+Summer,1972,Archery,Americas,9,19
+Summer,1972,Archery,Asia,8,15
+Summer,1972,Archery,Europe,22,57
+Summer,1972,Archery,Oceania,1,4
+Summer,1972,Athletics,Africa,19,183
+Summer,1972,Athletics,All regions,369,1330
+Summer,1972,Athletics,Americas,78,272
+Summer,1972,Athletics,Asia,19,95
+Summer,1972,Athletics,Europe,239,740
+Summer,1972,Athletics,Oceania,14,40
+Summer,1972,Basketball,Africa,0,23
+Summer,1972,Basketball,All regions,0,190
+Summer,1972,Basketball,Americas,0,47
+Summer,1972,Basketball,Asia,0,24
+Summer,1972,Basketball,Europe,0,84
+Summer,1972,Basketball,Oceania,0,12
+Summer,1972,Boxing,Africa,0,84
+Summer,1972,Boxing,All regions,0,354
+Summer,1972,Boxing,Americas,0,80
+Summer,1972,Boxing,Asia,0,50
+Summer,1972,Boxing,Europe,0,134
+Summer,1972,Boxing,Oceania,0,6
+Summer,1972,Canoeing,Africa,0,5
+Summer,1972,Canoeing,All regions,56,330
+Summer,1972,Canoeing,Americas,8,47
+Summer,1972,Canoeing,Asia,0,5
+Summer,1972,Canoeing,Europe,48,264
+Summer,1972,Canoeing,Oceania,0,9
+Summer,1972,Cycling,Africa,0,14
+Summer,1972,Cycling,All regions,0,359
+Summer,1972,Cycling,Americas,0,84
+Summer,1972,Cycling,Asia,0,21
+Summer,1972,Cycling,Europe,0,222
+Summer,1972,Cycling,Oceania,0,18
+Summer,1972,Diving,All regions,41,91
+Summer,1972,Diving,Americas,10,24
+Summer,1972,Diving,Asia,3,4
+Summer,1972,Diving,Europe,27,60
+Summer,1972,Diving,Oceania,1,3
+Summer,1972,Equestrianism,All regions,31,179
+Summer,1972,Equestrianism,Americas,9,46
+Summer,1972,Equestrianism,Asia,1,5
+Summer,1972,Equestrianism,Europe,21,124
+Summer,1972,Equestrianism,Oceania,0,4
+Summer,1972,Fencing,All regions,65,299
+Summer,1972,Fencing,Americas,12,54
+Summer,1972,Fencing,Asia,0,13
+Summer,1972,Fencing,Europe,51,228
+Summer,1972,Fencing,Oceania,2,4
+Summer,1972,Football,Africa,0,48
+Summer,1972,Football,All regions,0,269
+Summer,1972,Football,Americas,0,72
+Summer,1972,Football,Asia,0,45
+Summer,1972,Football,Europe,0,104
+Summer,1972,Gymnastics,All regions,118,231
+Summer,1972,Gymnastics,Americas,18,34
+Summer,1972,Gymnastics,Asia,6,18
+Summer,1972,Gymnastics,Europe,92,174
+Summer,1972,Gymnastics,Oceania,2,5
+Summer,1972,Handball,Africa,0,16
+Summer,1972,Handball,All regions,0,243
+Summer,1972,Handball,Americas,0,15
+Summer,1972,Handball,Asia,0,12
+Summer,1972,Handball,Europe,0,200
+Summer,1972,Hockey,Africa,0,35
+Summer,1972,Hockey,All regions,0,263
+Summer,1972,Hockey,Americas,0,33
+Summer,1972,Hockey,Asia,0,44
+Summer,1972,Hockey,Europe,0,120
+Summer,1972,Hockey,Oceania,0,31
+Summer,1972,Judo,Africa,0,15
+Summer,1972,Judo,All regions,0,148
+Summer,1972,Judo,Americas,0,28
+Summer,1972,Judo,Asia,0,27
+Summer,1972,Judo,Europe,0,73
+Summer,1972,Judo,Oceania,0,5
+Summer,1972,Modern Pentathlon,All regions,0,59
+Summer,1972,Modern Pentathlon,Americas,0,9
+Summer,1972,Modern Pentathlon,Asia,0,3
+Summer,1972,Modern Pentathlon,Europe,0,45
+Summer,1972,Modern Pentathlon,Oceania,0,2
+Summer,1972,Rowing,All regions,0,440
+Summer,1972,Rowing,Americas,0,83
+Summer,1972,Rowing,Asia,0,9
+Summer,1972,Rowing,Europe,0,313
+Summer,1972,Rowing,Oceania,0,35
+Summer,1972,Sailing,All regions,0,323
+Summer,1972,Sailing,Americas,0,85
+Summer,1972,Sailing,Asia,0,17
+Summer,1972,Sailing,Europe,0,199
+Summer,1972,Sailing,Oceania,0,22
+Summer,1972,Shooting,Africa,0,10
+Summer,1972,Shooting,All regions,4,397
+Summer,1972,Shooting,Americas,2,100
+Summer,1972,Shooting,Asia,0,52
+Summer,1972,Shooting,Europe,2,227
+Summer,1972,Shooting,Oceania,0,8
+Summer,1972,Swimming,Africa,0,2
+Summer,1972,Swimming,All regions,245,532
+Summer,1972,Swimming,Americas,69,150
+Summer,1972,Swimming,Asia,17,41
+Summer,1972,Swimming,Europe,143,309
+Summer,1972,Swimming,Oceania,16,30
+Summer,1972,Volleyball,Africa,0,11
+Summer,1972,Volleyball,All regions,91,231
+Summer,1972,Volleyball,Americas,12,36
+Summer,1972,Volleyball,Asia,32,54
+Summer,1972,Volleyball,Europe,47,130
+Summer,1972,Water Polo,All regions,0,176
+Summer,1972,Water Polo,Americas,0,44
+Summer,1972,Water Polo,Asia,0,11
+Summer,1972,Water Polo,Europe,0,110
+Summer,1972,Water Polo,Oceania,0,11
+Summer,1972,Weightlifting,Africa,0,1
+Summer,1972,Weightlifting,All regions,0,188
+Summer,1972,Weightlifting,Americas,0,36
+Summer,1972,Weightlifting,Asia,0,28
+Summer,1972,Weightlifting,Europe,0,117
+Summer,1972,Weightlifting,Oceania,0,6
+Summer,1972,Wrestling,Africa,0,11
+Summer,1972,Wrestling,All regions,0,388
+Summer,1972,Wrestling,Americas,0,56
+Summer,1972,Wrestling,Asia,0,79
+Summer,1972,Wrestling,Europe,0,238
+Summer,1972,Wrestling,Oceania,0,4
+Summer,1976,All sports,Africa,4,83
+Summer,1976,All sports,All regions,1260,6073
+Summer,1976,All sports,Americas,339,1568
+Summer,1976,All sports,Asia,89,615
+Summer,1976,All sports,Europe,784,3539
+Summer,1976,All sports,Oceania,44,268
+Summer,1976,Archery,All regions,27,64
+Summer,1976,Archery,Americas,5,12
+Summer,1976,Archery,Asia,8,15
+Summer,1976,Archery,Europe,12,33
+Summer,1976,Archery,Oceania,2,4
+Summer,1976,Athletics,Africa,3,18
+Summer,1976,Athletics,All regions,303,1006
+Summer,1976,Athletics,Americas,83,300
+Summer,1976,Athletics,Asia,4,60
+Summer,1976,Athletics,Europe,198,586
+Summer,1976,Athletics,Oceania,15,42
+Summer,1976,Basketball,Africa,0,9
+Summer,1976,Basketball,All regions,72,213
+Summer,1976,Basketball,Americas,24,84
+Summer,1976,Basketball,Asia,12,24
+Summer,1976,Basketball,Europe,36,84
+Summer,1976,Basketball,Oceania,0,12
+Summer,1976,Boxing,Africa,0,10
+Summer,1976,Boxing,All regions,0,266
+Summer,1976,Boxing,Americas,0,84
+Summer,1976,Boxing,Asia,0,41
+Summer,1976,Boxing,Europe,0,123
+Summer,1976,Boxing,Oceania,0,8
+Summer,1976,Canoeing,All regions,39,245
+Summer,1976,Canoeing,Americas,5,34
+Summer,1976,Canoeing,Asia,0,9
+Summer,1976,Canoeing,Europe,32,190
+Summer,1976,Canoeing,Oceania,2,12
+Summer,1976,Cycling,Africa,0,4
+Summer,1976,Cycling,All regions,0,295
+Summer,1976,Cycling,Americas,0,79
+Summer,1976,Cycling,Asia,0,23
+Summer,1976,Cycling,Europe,0,173
+Summer,1976,Cycling,Oceania,0,16
+Summer,1976,Diving,All regions,39,80
+Summer,1976,Diving,Americas,14,28
+Summer,1976,Diving,Asia,2,5
+Summer,1976,Diving,Europe,20,42
+Summer,1976,Diving,Oceania,3,5
+Summer,1976,Equestrianism,All regions,24,135
+Summer,1976,Equestrianism,Americas,11,42
+Summer,1976,Equestrianism,Asia,0,7
+Summer,1976,Equestrianism,Europe,13,78
+Summer,1976,Equestrianism,Oceania,0,8
+Summer,1976,Fencing,All regions,70,281
+Summer,1976,Fencing,Americas,14,58
+Summer,1976,Fencing,Asia,8,34
+Summer,1976,Fencing,Europe,47,186
+Summer,1976,Fencing,Oceania,1,3
+Summer,1976,Football,All regions,0,202
+Summer,1976,Football,Americas,0,77
+Summer,1976,Football,Asia,0,30
+Summer,1976,Football,Europe,0,95
+Summer,1976,Gymnastics,All regions,86,176
+Summer,1976,Gymnastics,Americas,14,25
+Summer,1976,Gymnastics,Asia,6,12
+Summer,1976,Gymnastics,Europe,65,136
+Summer,1976,Gymnastics,Oceania,1,3
+Summer,1976,Handball,Africa,0,12
+Summer,1976,Handball,All regions,82,243
+Summer,1976,Handball,Americas,14,42
+Summer,1976,Handball,Asia,12,24
+Summer,1976,Handball,Europe,56,165
+Summer,1976,Hockey,All regions,0,172
+Summer,1976,Hockey,Americas,0,32
+Summer,1976,Hockey,Asia,0,48
+Summer,1976,Hockey,Europe,0,63
+Summer,1976,Hockey,Oceania,0,29
+Summer,1976,Judo,Africa,0,5
+Summer,1976,Judo,All regions,0,136
+Summer,1976,Judo,Americas,0,33
+Summer,1976,Judo,Asia,0,26
+Summer,1976,Judo,Europe,0,69
+Summer,1976,Judo,Oceania,0,3
+Summer,1976,Modern Pentathlon,All regions,0,47
+Summer,1976,Modern Pentathlon,Americas,0,6
+Summer,1976,Modern Pentathlon,Asia,0,3
+Summer,1976,Modern Pentathlon,Europe,0,36
+Summer,1976,Modern Pentathlon,Oceania,0,2
+Summer,1976,Rowing,All regions,205,593
+Summer,1976,Rowing,Americas,48,133
+Summer,1976,Rowing,Asia,0,9
+Summer,1976,Rowing,Europe,157,420
+Summer,1976,Rowing,Oceania,0,31
+Summer,1976,Sailing,All regions,1,257
+Summer,1976,Sailing,Americas,1,67
+Summer,1976,Sailing,Asia,0,10
+Summer,1976,Sailing,Europe,0,160
+Summer,1976,Sailing,Oceania,0,20
+Summer,1976,Shooting,All regions,8,344
+Summer,1976,Shooting,Americas,2,78
+Summer,1976,Shooting,Asia,0,56
+Summer,1976,Shooting,Europe,6,199
+Summer,1976,Shooting,Oceania,0,11
+Summer,1976,Swimming,Africa,1,2
+Summer,1976,Swimming,All regions,208,471
+Summer,1976,Swimming,Americas,68,154
+Summer,1976,Swimming,Asia,13,26
+Summer,1976,Swimming,Europe,106,252
+Summer,1976,Swimming,Oceania,20,37
+Summer,1976,Volleyball,Africa,0,12
+Summer,1976,Volleyball,All regions,96,216
+Summer,1976,Volleyball,Americas,36,72
+Summer,1976,Volleyball,Asia,24,48
+Summer,1976,Volleyball,Europe,36,84
+Summer,1976,Water Polo,All regions,0,131
+Summer,1976,Water Polo,Americas,0,33
+Summer,1976,Water Polo,Asia,0,11
+Summer,1976,Water Polo,Europe,0,76
+Summer,1976,Water Polo,Oceania,0,11
+Summer,1976,Weightlifting,Africa,0,2
+Summer,1976,Weightlifting,All regions,0,173
+Summer,1976,Weightlifting,Americas,0,35
+Summer,1976,Weightlifting,Asia,0,27
+Summer,1976,Weightlifting,Europe,0,103
+Summer,1976,Weightlifting,Oceania,0,6
+Summer,1976,Wrestling,Africa,0,9
+Summer,1976,Wrestling,All regions,0,330
+Summer,1976,Wrestling,Americas,0,60
+Summer,1976,Wrestling,Asia,0,67
+Summer,1976,Wrestling,Europe,0,189
+Summer,1976,Wrestling,Oceania,0,5
+Summer,1980,All sports,Africa,65,486
+Summer,1980,All sports,All regions,1123,5259
+Summer,1980,All sports,Americas,84,547
+Summer,1980,All sports,Asia,40,423
+Summer,1980,All sports,Europe,906,3679
+Summer,1980,All sports,Oceania,28,124
+Summer,1980,Archery,Africa,0,1
+Summer,1980,Archery,All regions,29,67
+Summer,1980,Archery,Americas,1,4
+Summer,1980,Archery,Asia,4,7
+Summer,1980,Archery,Europe,22,52
+Summer,1980,Archery,Oceania,2,3
+Summer,1980,Athletics,Africa,27,175
+Summer,1980,Athletics,All regions,266,960
+Summer,1980,Athletics,Americas,18,77
+Summer,1980,Athletics,Asia,10,66
+Summer,1980,Athletics,Europe,204,621
+Summer,1980,Athletics,Oceania,7,21
+Summer,1980,Basketball,Africa,0,12
+Summer,1980,Basketball,All regions,72,215
+Summer,1980,Basketball,Americas,12,35
+Summer,1980,Basketball,Asia,0,12
+Summer,1980,Basketball,Europe,60,144
+Summer,1980,Basketball,Oceania,0,12
+Summer,1980,Boxing,Africa,0,70
+Summer,1980,Boxing,All regions,0,271
+Summer,1980,Boxing,Americas,0,41
+Summer,1980,Boxing,Asia,0,45
+Summer,1980,Boxing,Europe,0,113
+Summer,1980,Boxing,Oceania,0,2
+Summer,1980,Canoeing,All regions,32,180
+Summer,1980,Canoeing,Americas,0,3
+Summer,1980,Canoeing,Europe,32,169
+Summer,1980,Canoeing,Oceania,0,8
+Summer,1980,Cycling,Africa,0,24
+Summer,1980,Cycling,All regions,0,230
+Summer,1980,Cycling,Americas,0,22
+Summer,1980,Cycling,Asia,0,7
+Summer,1980,Cycling,Europe,0,167
+Summer,1980,Cycling,Oceania,0,10
+Summer,1980,Diving,Africa,2,3
+Summer,1980,Diving,All regions,33,67
+Summer,1980,Diving,Americas,3,11
+Summer,1980,Diving,Asia,0,1
+Summer,1980,Diving,Europe,26,49
+Summer,1980,Diving,Oceania,2,3
+Summer,1980,Equestrianism,All regions,9,68
+Summer,1980,Equestrianism,Americas,0,9
+Summer,1980,Equestrianism,Asia,0,4
+Summer,1980,Equestrianism,Europe,9,55
+Summer,1980,Fencing,Africa,0,1
+Summer,1980,Fencing,All regions,51,187
+Summer,1980,Fencing,Americas,5,13
+Summer,1980,Fencing,Asia,0,11
+Summer,1980,Fencing,Europe,44,159
+Summer,1980,Fencing,Oceania,2,3
+Summer,1980,Football,Africa,0,45
+Summer,1980,Football,All regions,0,256
+Summer,1980,Football,Americas,0,65
+Summer,1980,Football,Asia,0,47
+Summer,1980,Football,Europe,0,99
+Summer,1980,Gymnastics,All regions,62,127
+Summer,1980,Gymnastics,Americas,2,9
+Summer,1980,Gymnastics,Asia,8,14
+Summer,1980,Gymnastics,Europe,50,101
+Summer,1980,Gymnastics,Oceania,2,3
+Summer,1980,Handball,Africa,14,28
+Summer,1980,Handball,All regions,82,248
+Summer,1980,Handball,Americas,0,13
+Summer,1980,Handball,Asia,0,14
+Summer,1980,Handball,Europe,68,193
+Summer,1980,Hockey,Africa,15,31
+Summer,1980,Hockey,All regions,91,187
+Summer,1980,Hockey,Americas,0,16
+Summer,1980,Hockey,Asia,14,30
+Summer,1980,Hockey,Europe,62,110
+Summer,1980,Judo,Africa,0,31
+Summer,1980,Judo,All regions,0,182
+Summer,1980,Judo,Americas,0,20
+Summer,1980,Judo,Asia,0,25
+Summer,1980,Judo,Europe,0,103
+Summer,1980,Judo,Oceania,0,3
+Summer,1980,Modern Pentathlon,All regions,0,43
+Summer,1980,Modern Pentathlon,Americas,0,2
+Summer,1980,Modern Pentathlon,Europe,0,39
+Summer,1980,Modern Pentathlon,Oceania,0,2
+Summer,1980,Rowing,All regions,157,470
+Summer,1980,Rowing,Americas,1,30
+Summer,1980,Rowing,Europe,151,424
+Summer,1980,Rowing,Oceania,5,16
+Summer,1980,Sailing,Africa,0,3
+Summer,1980,Sailing,All regions,1,156
+Summer,1980,Sailing,Americas,0,16
+Summer,1980,Sailing,Europe,1,137
+Summer,1980,Shooting,Africa,1,8
+Summer,1980,Shooting,All regions,5,239
+Summer,1980,Shooting,Americas,0,32
+Summer,1980,Shooting,Asia,0,38
+Summer,1980,Shooting,Europe,3,159
+Summer,1980,Shooting,Oceania,1,2
+Summer,1980,Swimming,Africa,6,24
+Summer,1980,Swimming,All regions,143,333
+Summer,1980,Swimming,Americas,9,30
+Summer,1980,Swimming,Asia,4,16
+Summer,1980,Swimming,Europe,117,246
+Summer,1980,Swimming,Oceania,7,17
+Summer,1980,Volleyball,Africa,0,9
+Summer,1980,Volleyball,All regions,90,204
+Summer,1980,Volleyball,Americas,33,57
+Summer,1980,Volleyball,Europe,57,138
+Summer,1980,Water Polo,All regions,0,132
+Summer,1980,Water Polo,Americas,0,11
+Summer,1980,Water Polo,Europe,0,110
+Summer,1980,Water Polo,Oceania,0,11
+Summer,1980,Weightlifting,Africa,0,8
+Summer,1980,Weightlifting,All regions,0,172
+Summer,1980,Weightlifting,Americas,0,17
+Summer,1980,Weightlifting,Asia,0,24
+Summer,1980,Weightlifting,Europe,0,118
+Summer,1980,Weightlifting,Oceania,0,5
+Summer,1980,Wrestling,Africa,0,13
+Summer,1980,Wrestling,All regions,0,266
+Summer,1980,Wrestling,Americas,0,14
+Summer,1980,Wrestling,Asia,0,62
+Summer,1980,Wrestling,Europe,0,174
+Summer,1980,Wrestling,Oceania,0,3
+Summer,1984,All sports,Africa,49,634
+Summer,1984,All sports,All regions,1569,6798
+Summer,1984,All sports,Americas,480,1832
+Summer,1984,All sports,Asia,241,1084
+Summer,1984,All sports,Europe,688,2837
+Summer,1984,All sports,Oceania,111,411
+Summer,1984,Archery,All regions,47,109
+Summer,1984,Archery,Americas,7,14
+Summer,1984,Archery,Asia,15,38
+Summer,1984,Archery,Europe,22,52
+Summer,1984,Archery,Oceania,3,5
+Summer,1984,Athletics,Africa,40,240
+Summer,1984,Athletics,All regions,385,1280
+Summer,1984,Athletics,Americas,136,382
+Summer,1984,Athletics,Asia,40,141
+Summer,1984,Athletics,Europe,150,460
+Summer,1984,Athletics,Oceania,19,57
+Summer,1984,Basketball,Africa,0,12
+Summer,1984,Basketball,All regions,71,213
+Summer,1984,Basketball,Americas,24,71
+Summer,1984,Basketball,Asia,23,34
+Summer,1984,Basketball,Europe,12,72
+Summer,1984,Basketball,Oceania,12,24
+Summer,1984,Boxing,Africa,0,123
+Summer,1984,Boxing,All regions,0,354
+Summer,1984,Boxing,Americas,0,86
+Summer,1984,Boxing,Asia,0,45
+Summer,1984,Boxing,Europe,0,82
+Summer,1984,Boxing,Oceania,0,18
+Summer,1984,Canoeing,Africa,0,4
+Summer,1984,Canoeing,All regions,37,195
+Summer,1984,Canoeing,Americas,8,34
+Summer,1984,Canoeing,Asia,2,18
+Summer,1984,Canoeing,Europe,26,124
+Summer,1984,Canoeing,Oceania,1,15
+Summer,1984,Cycling,Africa,0,15
+Summer,1984,Cycling,All regions,45,359
+Summer,1984,Cycling,Americas,8,104
+Summer,1984,Cycling,Asia,7,43
+Summer,1984,Cycling,Europe,29,177
+Summer,1984,Cycling,Oceania,1,20
+Summer,1984,Diving,Africa,3,6
+Summer,1984,Diving,All regions,35,80
+Summer,1984,Diving,Americas,11,26
+Summer,1984,Diving,Asia,5,17
+Summer,1984,Diving,Europe,12,24
+Summer,1984,Diving,Oceania,4,7
+Summer,1984,Equestrianism,All regions,47,157
+Summer,1984,Equestrianism,Americas,18,53
+Summer,1984,Equestrianism,Asia,0,6
+Summer,1984,Equestrianism,Europe,26,84
+Summer,1984,Equestrianism,Oceania,3,14
+Summer,1984,Fencing,Africa,0,6
+Summer,1984,Fencing,All regions,60,262
+Summer,1984,Fencing,Americas,19,58
+Summer,1984,Fencing,Asia,11,62
+Summer,1984,Fencing,Europe,28,131
+Summer,1984,Fencing,Oceania,2,5
+Summer,1984,Football,Africa,0,47
+Summer,1984,Football,All regions,0,246
+Summer,1984,Football,Americas,0,75
+Summer,1984,Football,Asia,0,44
+Summer,1984,Football,Europe,0,80
+Summer,1984,Gymnastics,All regions,98,169
+Summer,1984,Gymnastics,Americas,18,32
+Summer,1984,Gymnastics,Asia,18,36
+Summer,1984,Gymnastics,Europe,57,94
+Summer,1984,Gymnastics,Oceania,5,7
+Summer,1984,Handball,Africa,0,15
+Summer,1984,Handball,All regions,82,259
+Summer,1984,Handball,Americas,13,27
+Summer,1984,Handball,Asia,26,56
+Summer,1984,Handball,Europe,43,161
+Summer,1984,Hockey,Africa,0,16
+Summer,1984,Hockey,All regions,96,286
+Summer,1984,Hockey,Americas,32,63
+Summer,1984,Hockey,Asia,0,48
+Summer,1984,Hockey,Europe,32,95
+Summer,1984,Hockey,Oceania,32,64
+Summer,1984,Judo,Africa,0,34
+Summer,1984,Judo,All regions,0,212
+Summer,1984,Judo,Americas,0,49
+Summer,1984,Judo,Asia,0,37
+Summer,1984,Judo,Europe,0,84
+Summer,1984,Judo,Oceania,0,8
+Summer,1984,Modern Pentathlon,Africa,0,3
+Summer,1984,Modern Pentathlon,All regions,0,52
+Summer,1984,Modern Pentathlon,Americas,0,6
+Summer,1984,Modern Pentathlon,Asia,0,10
+Summer,1984,Modern Pentathlon,Europe,0,30
+Summer,1984,Modern Pentathlon,Oceania,0,3
+Summer,1984,Rowing,All regions,161,447
+Summer,1984,Rowing,Americas,49,142
+Summer,1984,Rowing,Asia,10,20
+Summer,1984,Rowing,Europe,95,238
+Summer,1984,Rowing,Oceania,7,47
+Summer,1984,Sailing,Africa,0,4
+Summer,1984,Sailing,All regions,2,300
+Summer,1984,Sailing,Americas,0,98
+Summer,1984,Sailing,Asia,0,30
+Summer,1984,Sailing,Europe,2,140
+Summer,1984,Sailing,Oceania,0,28
+Summer,1984,Shooting,Africa,0,16
+Summer,1984,Shooting,All regions,77,460
+Summer,1984,Shooting,Americas,18,116
+Summer,1984,Shooting,Asia,22,123
+Summer,1984,Shooting,Europe,35,191
+Summer,1984,Shooting,Oceania,2,14
+Summer,1984,Swimming,Africa,3,13
+Summer,1984,Swimming,All regions,186,494
+Summer,1984,Swimming,Americas,55,161
+Summer,1984,Swimming,Asia,27,74
+Summer,1984,Swimming,Europe,85,204
+Summer,1984,Swimming,Oceania,16,42
+Summer,1984,Synchronized Swimming,Africa,3,3
+Summer,1984,Synchronized Swimming,All regions,50,50
+Summer,1984,Synchronized Swimming,Americas,17,17
+Summer,1984,Synchronized Swimming,Asia,3,3
+Summer,1984,Synchronized Swimming,Europe,23,23
+Summer,1984,Synchronized Swimming,Oceania,4,4
+Summer,1984,Volleyball,Africa,0,24
+Summer,1984,Volleyball,All regions,90,208
+Summer,1984,Volleyball,Americas,47,93
+Summer,1984,Volleyball,Asia,32,68
+Summer,1984,Volleyball,Europe,11,23
+Summer,1984,Water Polo,All regions,0,153
+Summer,1984,Water Polo,Americas,0,39
+Summer,1984,Water Polo,Asia,0,25
+Summer,1984,Water Polo,Europe,0,76
+Summer,1984,Water Polo,Oceania,0,13
+Summer,1984,Weightlifting,Africa,0,24
+Summer,1984,Weightlifting,All regions,0,186
+Summer,1984,Weightlifting,Americas,0,35
+Summer,1984,Weightlifting,Asia,0,47
+Summer,1984,Weightlifting,Europe,0,70
+Summer,1984,Weightlifting,Oceania,0,10
+Summer,1984,Wrestling,Africa,0,29
+Summer,1984,Wrestling,All regions,0,267
+Summer,1984,Wrestling,Americas,0,51
+Summer,1984,Wrestling,Asia,0,59
+Summer,1984,Wrestling,Europe,0,122
+Summer,1984,Wrestling,Oceania,0,6
+Summer,1988,All sports,Africa,81,708
+Summer,1988,All sports,All regions,2203,8454
+Summer,1988,All sports,Americas,457,1668
+Summer,1988,All sports,Asia,395,1465
+Summer,1988,All sports,Europe,1168,4188
+Summer,1988,All sports,Oceania,102,425
+Summer,1988,Archery,Africa,1,4
+Summer,1988,Archery,All regions,62,146
+Summer,1988,Archery,Americas,6,20
+Summer,1988,Archery,Asia,21,45
+Summer,1988,Archery,Europe,33,72
+Summer,1988,Archery,Oceania,1,5
+Summer,1988,Athletics,Africa,51,269
+Summer,1988,Athletics,All regions,555,1618
+Summer,1988,Athletics,Americas,121,359
+Summer,1988,Athletics,Asia,78,229
+Summer,1988,Athletics,Europe,280,697
+Summer,1988,Athletics,Oceania,25,64
+Summer,1988,Basketball,Africa,0,24
+Summer,1988,Basketball,All regions,93,236
+Summer,1988,Basketball,Americas,12,60
+Summer,1988,Basketball,Asia,22,46
+Summer,1988,Basketball,Europe,48,84
+Summer,1988,Basketball,Oceania,11,22
+Summer,1988,Boxing,Africa,0,120
+Summer,1988,Boxing,All regions,0,432
+Summer,1988,Boxing,Americas,0,87
+Summer,1988,Boxing,Asia,0,76
+Summer,1988,Boxing,Europe,0,123
+Summer,1988,Boxing,Oceania,0,26
+Summer,1988,Canoeing,Africa,0,2
+Summer,1988,Canoeing,All regions,64,275
+Summer,1988,Canoeing,Americas,11,38
+Summer,1988,Canoeing,Asia,6,29
+Summer,1988,Canoeing,Europe,47,191
+Summer,1988,Canoeing,Oceania,0,15
+Summer,1988,Cycling,Africa,0,15
+Summer,1988,Cycling,All regions,64,422
+Summer,1988,Cycling,Americas,9,95
+Summer,1988,Cycling,Asia,12,65
+Summer,1988,Cycling,Europe,38,217
+Summer,1988,Cycling,Oceania,5,30
+Summer,1988,Diving,Africa,1,1
+Summer,1988,Diving,All regions,40,89
+Summer,1988,Diving,Americas,11,21
+Summer,1988,Diving,Asia,7,17
+Summer,1988,Diving,Europe,19,45
+Summer,1988,Diving,Oceania,2,5
+Summer,1988,Equestrianism,Africa,0,1
+Summer,1988,Equestrianism,All regions,54,182
+Summer,1988,Equestrianism,Americas,18,41
+Summer,1988,Equestrianism,Asia,3,20
+Summer,1988,Equestrianism,Europe,29,102
+Summer,1988,Equestrianism,Oceania,4,18
+Summer,1988,Fencing,Africa,0,2
+Summer,1988,Fencing,All regions,69,317
+Summer,1988,Fencing,Americas,11,53
+Summer,1988,Fencing,Asia,17,72
+Summer,1988,Fencing,Europe,40,187
+Summer,1988,Fencing,Oceania,1,3
+Summer,1988,Football,Africa,0,54
+Summer,1988,Football,All regions,0,270
+Summer,1988,Football,Americas,0,65
+Summer,1988,Football,Asia,0,46
+Summer,1988,Football,Europe,0,88
+Summer,1988,Football,Oceania,0,17
+Summer,1988,Gymnastics,All regions,129,218
+Summer,1988,Gymnastics,Americas,18,32
+Summer,1988,Gymnastics,Asia,24,40
+Summer,1988,Gymnastics,Europe,84,142
+Summer,1988,Gymnastics,Oceania,3,4
+Summer,1988,Handball,Africa,14,28
+Summer,1988,Handball,All regions,111,281
+Summer,1988,Handball,Americas,14,28
+Summer,1988,Handball,Asia,24,52
+Summer,1988,Handball,Europe,59,173
+Summer,1988,Hockey,Africa,0,16
+Summer,1988,Hockey,All regions,124,314
+Summer,1988,Hockey,Americas,45,77
+Summer,1988,Hockey,Asia,16,63
+Summer,1988,Hockey,Europe,47,126
+Summer,1988,Hockey,Oceania,16,32
+Summer,1988,Judo,Africa,0,36
+Summer,1988,Judo,All regions,0,243
+Summer,1988,Judo,Americas,0,43
+Summer,1988,Judo,Asia,0,49
+Summer,1988,Judo,Europe,0,104
+Summer,1988,Judo,Oceania,0,11
+Summer,1988,Modern Pentathlon,Africa,0,3
+Summer,1988,Modern Pentathlon,All regions,0,65
+Summer,1988,Modern Pentathlon,Americas,0,13
+Summer,1988,Modern Pentathlon,Asia,0,12
+Summer,1988,Modern Pentathlon,Europe,0,36
+Summer,1988,Modern Pentathlon,Oceania,0,1
+Summer,1988,Rowing,All regions,194,593
+Summer,1988,Rowing,Americas,33,115
+Summer,1988,Rowing,Asia,20,53
+Summer,1988,Rowing,Europe,139,397
+Summer,1988,Rowing,Oceania,2,28
+Summer,1988,Sailing,Africa,0,2
+Summer,1988,Sailing,All regions,44,375
+Summer,1988,Sailing,Americas,8,89
+Summer,1988,Sailing,Asia,6,44
+Summer,1988,Sailing,Europe,26,206
+Summer,1988,Sailing,Oceania,4,34
+Summer,1988,Shooting,Africa,0,5
+Summer,1988,Shooting,All regions,111,396
+Summer,1988,Shooting,Americas,15,62
+Summer,1988,Shooting,Asia,29,77
+Summer,1988,Shooting,Europe,65,236
+Summer,1988,Shooting,Oceania,2,16
+Summer,1988,Swimming,Africa,7,24
+Summer,1988,Swimming,All regions,252,633
+Summer,1988,Swimming,Americas,54,135
+Summer,1988,Swimming,Asia,44,112
+Summer,1988,Swimming,Europe,129,321
+Summer,1988,Swimming,Oceania,18,41
+Summer,1988,Synchronized Swimming,All regions,46,46
+Summer,1988,Synchronized Swimming,Americas,15,15
+Summer,1988,Synchronized Swimming,Asia,9,9
+Summer,1988,Synchronized Swimming,Europe,20,20
+Summer,1988,Synchronized Swimming,Oceania,2,2
+Summer,1988,Table Tennis,Africa,5,16
+Summer,1988,Table Tennis,All regions,48,129
+Summer,1988,Table Tennis,Americas,8,19
+Summer,1988,Table Tennis,Asia,17,42
+Summer,1988,Table Tennis,Europe,16,47
+Summer,1988,Table Tennis,Oceania,2,5
+Summer,1988,Tennis,Africa,2,8
+Summer,1988,Tennis,All regions,48,129
+Summer,1988,Tennis,Americas,12,31
+Summer,1988,Tennis,Asia,5,17
+Summer,1988,Tennis,Europe,25,64
+Summer,1988,Tennis,Oceania,4,9
+Summer,1988,Volleyball,Africa,0,12
+Summer,1988,Volleyball,All regions,95,239
+Summer,1988,Volleyball,Americas,36,72
+Summer,1988,Volleyball,Asia,35,59
+Summer,1988,Volleyball,Europe,24,96
+Summer,1988,Water Polo,All regions,0,156
+Summer,1988,Water Polo,Americas,0,13
+Summer,1988,Water Polo,Asia,0,26
+Summer,1988,Water Polo,Europe,0,104
+Summer,1988,Water Polo,Oceania,0,13
+Summer,1988,Weightlifting,Africa,0,25
+Summer,1988,Weightlifting,All regions,0,226
+Summer,1988,Weightlifting,Americas,0,35
+Summer,1988,Weightlifting,Asia,0,52
+Summer,1988,Weightlifting,Europe,0,99
+Summer,1988,Weightlifting,Oceania,0,15
+Summer,1988,Wrestling,Africa,0,41
+Summer,1988,Wrestling,All regions,0,429
+Summer,1988,Wrestling,Americas,0,51
+Summer,1988,Wrestling,Asia,0,116
+Summer,1988,Wrestling,Europe,0,212
+Summer,1988,Wrestling,Oceania,0,9
+Summer,1992,All sports,Africa,139,743
+Summer,1992,All sports,All regions,2723,9386
+Summer,1992,All sports,Americas,538,1910
+Summer,1992,All sports,Asia,403,1347
+Summer,1992,All sports,Europe,1477,4840
+Summer,1992,All sports,Oceania,147,488
+Summer,1992,Archery,Africa,1,2
+Summer,1992,Archery,All regions,61,136
+Summer,1992,Archery,Americas,6,17
+Summer,1992,Archery,Asia,22,39
+Summer,1992,Archery,Europe,31,73
+Summer,1992,Archery,Oceania,1,5
+Summer,1992,Athletics,Africa,69,295
+Summer,1992,Athletics,All regions,622,1726
+Summer,1992,Athletics,Americas,141,397
+Summer,1992,Athletics,Asia,60,183
+Summer,1992,Athletics,Europe,319,768
+Summer,1992,Athletics,Oceania,30,74
+Summer,1992,Badminton,Africa,2,5
+Summer,1992,Badminton,All regions,84,177
+Summer,1992,Badminton,Americas,5,12
+Summer,1992,Badminton,Asia,31,75
+Summer,1992,Badminton,Europe,42,79
+Summer,1992,Badminton,Oceania,4,6
+Summer,1992,Baseball,All regions,0,160
+Summer,1992,Baseball,Americas,0,80
+Summer,1992,Baseball,Asia,0,40
+Summer,1992,Baseball,Europe,0,40
+Summer,1992,Basketball,Africa,0,12
+Summer,1992,Basketball,All regions,94,236
+Summer,1992,Basketball,Americas,36,82
+Summer,1992,Basketball,Asia,11,23
+Summer,1992,Basketball,Europe,47,107
+Summer,1992,Basketball,Oceania,0,12
+Summer,1992,Boxing,Africa,0,63
+Summer,1992,Boxing,All regions,0,336
+Summer,1992,Boxing,Americas,0,80
+Summer,1992,Boxing,Asia,0,62
+Summer,1992,Boxing,Europe,0,112
+Summer,1992,Boxing,Oceania,0,19
+Summer,1992,Canoeing,Africa,2,13
+Summer,1992,Canoeing,All regions,105,440
+Summer,1992,Canoeing,Americas,15,76
+Summer,1992,Canoeing,Asia,7,21
+Summer,1992,Canoeing,Europe,75,300
+Summer,1992,Canoeing,Oceania,6,25
+Summer,1992,Cycling,Africa,1,24
+Summer,1992,Cycling,All regions,75,451
+Summer,1992,Cycling,Americas,13,104
+Summer,1992,Cycling,Asia,8,55
+Summer,1992,Cycling,Europe,46,227
+Summer,1992,Cycling,Oceania,7,36
+Summer,1992,Diving,Africa,1,3
+Summer,1992,Diving,All regions,54,100
+Summer,1992,Diving,Americas,15,28
+Summer,1992,Diving,Asia,9,15
+Summer,1992,Diving,Europe,24,46
+Summer,1992,Diving,Oceania,5,8
+Summer,1992,Equestrianism,Africa,1,4
+Summer,1992,Equestrianism,All regions,67,215
+Summer,1992,Equestrianism,Americas,14,42
+Summer,1992,Equestrianism,Asia,2,15
+Summer,1992,Equestrianism,Europe,47,143
+Summer,1992,Equestrianism,Oceania,3,11
+Summer,1992,Fencing,Africa,2,6
+Summer,1992,Fencing,All regions,71,305
+Summer,1992,Fencing,Americas,14,52
+Summer,1992,Fencing,Asia,11,48
+Summer,1992,Fencing,Europe,43,195
+Summer,1992,Fencing,Oceania,0,3
+Summer,1992,Football,Africa,0,53
+Summer,1992,Football,All regions,0,272
+Summer,1992,Football,Americas,0,69
+Summer,1992,Football,Asia,0,50
+Summer,1992,Football,Europe,0,81
+Summer,1992,Football,Oceania,0,19
+Summer,1992,Gymnastics,All regions,134,227
+Summer,1992,Gymnastics,Americas,22,35
+Summer,1992,Gymnastics,Asia,25,46
+Summer,1992,Gymnastics,Europe,79,137
+Summer,1992,Gymnastics,Oceania,6,7
+Summer,1992,Handball,Africa,16,30
+Summer,1992,Handball,All regions,113,292
+Summer,1992,Handball,Americas,13,27
+Summer,1992,Handball,Asia,13,28
+Summer,1992,Handball,Europe,71,207
+Summer,1992,Hockey,Africa,0,16
+Summer,1992,Hockey,All regions,125,314
+Summer,1992,Hockey,Americas,15,31
+Summer,1992,Hockey,Asia,16,63
+Summer,1992,Hockey,Europe,63,141
+Summer,1992,Hockey,Oceania,31,63
+Summer,1992,Judo,Africa,5,54
+Summer,1992,Judo,All regions,163,433
+Summer,1992,Judo,Americas,37,83
+Summer,1992,Judo,Asia,34,83
+Summer,1992,Judo,Europe,80,197
+Summer,1992,Judo,Oceania,6,12
+Summer,1992,Modern Pentathlon,Africa,0,4
+Summer,1992,Modern Pentathlon,All regions,0,66
+Summer,1992,Modern Pentathlon,Americas,0,11
+Summer,1992,Modern Pentathlon,Asia,0,5
+Summer,1992,Modern Pentathlon,Europe,0,43
+Summer,1992,Modern Pentathlon,Oceania,0,3
+Summer,1992,Rowing,Africa,2,11
+Summer,1992,Rowing,All regions,190,627
+Summer,1992,Rowing,Americas,34,102
+Summer,1992,Rowing,Asia,18,41
+Summer,1992,Rowing,Europe,127,431
+Summer,1992,Rowing,Oceania,9,40
+Summer,1992,Sailing,Africa,1,18
+Summer,1992,Sailing,All regions,84,441
+Summer,1992,Sailing,Americas,23,105
+Summer,1992,Sailing,Asia,6,29
+Summer,1992,Sailing,Europe,45,252
+Summer,1992,Sailing,Oceania,9,37
+Summer,1992,Shooting,Africa,0,9
+Summer,1992,Shooting,All regions,117,407
+Summer,1992,Shooting,Americas,14,62
+Summer,1992,Shooting,Asia,27,75
+Summer,1992,Shooting,Europe,69,243
+Summer,1992,Shooting,Oceania,2,10
+Summer,1992,Swimming,Africa,18,41
+Summer,1992,Swimming,All regions,256,641
+Summer,1992,Swimming,Americas,44,131
+Summer,1992,Swimming,Asia,37,87
+Summer,1992,Swimming,Europe,135,324
+Summer,1992,Swimming,Oceania,20,54
+Summer,1992,Synchronized Swimming,Africa,2,2
+Summer,1992,Synchronized Swimming,All regions,53,53
+Summer,1992,Synchronized Swimming,Americas,13,13
+Summer,1992,Synchronized Swimming,Asia,6,6
+Summer,1992,Synchronized Swimming,Europe,27,27
+Summer,1992,Synchronized Swimming,Oceania,2,2
+Summer,1992,Table Tennis,Africa,9,18
+Summer,1992,Table Tennis,All regions,79,159
+Summer,1992,Table Tennis,Americas,14,26
+Summer,1992,Table Tennis,Asia,23,46
+Summer,1992,Table Tennis,Europe,28,59
+Summer,1992,Table Tennis,Oceania,3,5
+Summer,1992,Tennis,Africa,7,12
+Summer,1992,Tennis,All regions,87,177
+Summer,1992,Tennis,Americas,16,35
+Summer,1992,Tennis,Asia,13,23
+Summer,1992,Tennis,Europe,48,99
+Summer,1992,Tennis,Oceania,3,7
+Summer,1992,Volleyball,Africa,0,10
+Summer,1992,Volleyball,All regions,89,231
+Summer,1992,Volleyball,Americas,34,82
+Summer,1992,Volleyball,Asia,24,48
+Summer,1992,Volleyball,Europe,31,91
+Summer,1992,Water Polo,All regions,0,152
+Summer,1992,Water Polo,Americas,0,26
+Summer,1992,Water Polo,Europe,0,113
+Summer,1992,Water Polo,Oceania,0,13
+Summer,1992,Weightlifting,Africa,0,16
+Summer,1992,Weightlifting,All regions,0,244
+Summer,1992,Weightlifting,Americas,0,40
+Summer,1992,Weightlifting,Asia,0,64
+Summer,1992,Weightlifting,Europe,0,112
+Summer,1992,Weightlifting,Oceania,0,12
+Summer,1992,Wrestling,Africa,0,23
+Summer,1992,Wrestling,All regions,0,370
+Summer,1992,Wrestling,Americas,0,63
+Summer,1992,Wrestling,Asia,0,77
+Summer,1992,Wrestling,Europe,0,193
+Summer,1992,Wrestling,Oceania,0,5
+Summer,1996,All sports,Africa,155,736
+Summer,1996,All sports,All regions,3517,10339
+Summer,1996,All sports,Americas,758,2185
+Summer,1996,All sports,Asia,626,1633
+Summer,1996,All sports,Europe,1771,5206
+Summer,1996,All sports,Oceania,207,579
+Summer,1996,Archery,Africa,4,5
+Summer,1996,Archery,All regions,64,128
+Summer,1996,Archery,Americas,5,13
+Summer,1996,Archery,Asia,20,38
+Summer,1996,Archery,Europe,33,66
+Summer,1996,Archery,Oceania,2,6
+Summer,1996,Athletics,Africa,81,357
+Summer,1996,Athletics,All regions,755,2057
+Summer,1996,Athletics,Americas,177,471
+Summer,1996,Athletics,Asia,79,215
+Summer,1996,Athletics,Europe,378,907
+Summer,1996,Athletics,Oceania,40,107
+Summer,1996,Badminton,Africa,3,6
+Summer,1996,Badminton,All regions,96,192
+Summer,1996,Badminton,Americas,6,14
+Summer,1996,Badminton,Asia,46,91
+Summer,1996,Badminton,Europe,35,71
+Summer,1996,Badminton,Oceania,6,10
+Summer,1996,Baseball,All regions,0,160
+Summer,1996,Baseball,Americas,0,60
+Summer,1996,Baseball,Asia,0,40
+Summer,1996,Baseball,Europe,0,40
+Summer,1996,Baseball,Oceania,0,20
+Summer,1996,Basketball,Africa,12,23
+Summer,1996,Basketball,All regions,143,284
+Summer,1996,Basketball,Americas,48,96
+Summer,1996,Basketball,Asia,36,59
+Summer,1996,Basketball,Europe,35,82
+Summer,1996,Basketball,Oceania,12,24
+Summer,1996,Boxing,Africa,0,69
+Summer,1996,Boxing,All regions,0,355
+Summer,1996,Boxing,Americas,0,87
+Summer,1996,Boxing,Asia,0,70
+Summer,1996,Boxing,Europe,0,111
+Summer,1996,Boxing,Oceania,0,18
+Summer,1996,Canoeing,Africa,1,3
+Summer,1996,Canoeing,All regions,121,451
+Summer,1996,Canoeing,Americas,20,66
+Summer,1996,Canoeing,Asia,16,46
+Summer,1996,Canoeing,Europe,76,312
+Summer,1996,Canoeing,Oceania,8,24
+Summer,1996,Cycling,Africa,2,8
+Summer,1996,Cycling,All regions,111,477
+Summer,1996,Cycling,Americas,21,111
+Summer,1996,Cycling,Asia,9,36
+Summer,1996,Cycling,Europe,67,284
+Summer,1996,Cycling,Oceania,12,38
+Summer,1996,Diving,Africa,0,1
+Summer,1996,Diving,All regions,56,122
+Summer,1996,Diving,Americas,13,25
+Summer,1996,Diving,Asia,13,32
+Summer,1996,Diving,Europe,26,57
+Summer,1996,Diving,Oceania,4,7
+Summer,1996,Equestrianism,All regions,66,219
+Summer,1996,Equestrianism,Americas,15,48
+Summer,1996,Equestrianism,Asia,1,14
+Summer,1996,Equestrianism,Europe,42,140
+Summer,1996,Equestrianism,Oceania,8,17
+Summer,1996,Fencing,Africa,2,3
+Summer,1996,Fencing,All regions,88,224
+Summer,1996,Fencing,Americas,14,44
+Summer,1996,Fencing,Asia,11,29
+Summer,1996,Fencing,Europe,60,147
+Summer,1996,Fencing,Oceania,1,1
+Summer,1996,Football,Africa,0,49
+Summer,1996,Football,All regions,124,388
+Summer,1996,Football,Americas,31,95
+Summer,1996,Football,Asia,31,79
+Summer,1996,Football,Europe,62,149
+Summer,1996,Football,Oceania,0,16
+Summer,1996,Gymnastics,Africa,1,1
+Summer,1996,Gymnastics,All regions,195,306
+Summer,1996,Gymnastics,Americas,20,33
+Summer,1996,Gymnastics,Asia,27,50
+Summer,1996,Gymnastics,Europe,140,213
+Summer,1996,Gymnastics,Oceania,7,9
+Summer,1996,Handball,Africa,13,45
+Summer,1996,Handball,All regions,118,300
+Summer,1996,Handball,Americas,16,48
+Summer,1996,Handball,Asia,28,40
+Summer,1996,Handball,Europe,61,167
+Summer,1996,Hockey,Africa,0,16
+Summer,1996,Hockey,All regions,128,320
+Summer,1996,Hockey,Americas,32,64
+Summer,1996,Hockey,Asia,16,80
+Summer,1996,Hockey,Europe,64,128
+Summer,1996,Hockey,Oceania,16,32
+Summer,1996,Judo,Africa,9,29
+Summer,1996,Judo,All regions,151,387
+Summer,1996,Judo,Americas,32,87
+Summer,1996,Judo,Asia,35,83
+Summer,1996,Judo,Europe,68,173
+Summer,1996,Judo,Oceania,7,15
+Summer,1996,Modern Pentathlon,Africa,0,1
+Summer,1996,Modern Pentathlon,All regions,0,32
+Summer,1996,Modern Pentathlon,Americas,0,3
+Summer,1996,Modern Pentathlon,Asia,0,4
+Summer,1996,Modern Pentathlon,Europe,0,23
+Summer,1996,Modern Pentathlon,Oceania,0,1
+Summer,1996,Rowing,Africa,3,10
+Summer,1996,Rowing,All regions,205,608
+Summer,1996,Rowing,Americas,43,110
+Summer,1996,Rowing,Asia,13,29
+Summer,1996,Rowing,Europe,127,403
+Summer,1996,Rowing,Oceania,19,56
+Summer,1996,Sailing,Africa,0,9
+Summer,1996,Sailing,All regions,100,458
+Summer,1996,Sailing,Americas,18,95
+Summer,1996,Sailing,Asia,12,42
+Summer,1996,Sailing,Europe,59,268
+Summer,1996,Sailing,Oceania,11,44
+Summer,1996,Shooting,Africa,0,7
+Summer,1996,Shooting,All regions,125,419
+Summer,1996,Shooting,Americas,15,63
+Summer,1996,Shooting,Asia,29,86
+Summer,1996,Shooting,Europe,75,245
+Summer,1996,Shooting,Oceania,6,18
+Summer,1996,Softball,All regions,120,120
+Summer,1996,Softball,Americas,45,45
+Summer,1996,Softball,Asia,45,45
+Summer,1996,Softball,Europe,15,15
+Summer,1996,Softball,Oceania,15,15
+Summer,1996,Swimming,Africa,13,24
+Summer,1996,Swimming,All regions,345,762
+Summer,1996,Swimming,Americas,58,151
+Summer,1996,Swimming,Asia,65,143
+Summer,1996,Swimming,Europe,186,393
+Summer,1996,Swimming,Oceania,23,51
+Summer,1996,Synchronized Swimming,All regions,72,72
+Summer,1996,Synchronized Swimming,Americas,28,28
+Summer,1996,Synchronized Swimming,Asia,17,17
+Summer,1996,Synchronized Swimming,Europe,27,27
+Summer,1996,Table Tennis,Africa,5,11
+Summer,1996,Table Tennis,All regions,81,166
+Summer,1996,Table Tennis,Americas,14,27
+Summer,1996,Table Tennis,Asia,27,50
+Summer,1996,Table Tennis,Europe,32,72
+Summer,1996,Table Tennis,Oceania,3,6
+Summer,1996,Tennis,Africa,6,15
+Summer,1996,Tennis,All regions,83,176
+Summer,1996,Tennis,Americas,17,40
+Summer,1996,Tennis,Asia,14,27
+Summer,1996,Tennis,Europe,43,86
+Summer,1996,Tennis,Oceania,3,8
+Summer,1996,Volleyball,Africa,0,12
+Summer,1996,Volleyball,All regions,170,359
+Summer,1996,Volleyball,Americas,70,134
+Summer,1996,Volleyball,Asia,36,52
+Summer,1996,Volleyball,Europe,60,153
+Summer,1996,Volleyball,Oceania,4,8
+Summer,1996,Water Polo,All regions,0,153
+Summer,1996,Water Polo,Americas,0,13
+Summer,1996,Water Polo,Europe,0,140
+Summer,1996,Weightlifting,Africa,0,12
+Summer,1996,Weightlifting,All regions,0,243
+Summer,1996,Weightlifting,Americas,0,35
+Summer,1996,Weightlifting,Asia,0,54
+Summer,1996,Weightlifting,Europe,0,125
+Summer,1996,Weightlifting,Oceania,0,17
+Summer,1996,Wrestling,Africa,0,20
+Summer,1996,Wrestling,All regions,0,401
+Summer,1996,Wrestling,Americas,0,79
+Summer,1996,Wrestling,Asia,0,82
+Summer,1996,Wrestling,Europe,0,209
+Summer,1996,Wrestling,Oceania,0,11
+Summer,2000,All sports,Africa,277,868
+Summer,2000,All sports,All regions,4068,10647
+Summer,2000,All sports,Americas,798,2009
+Summer,2000,All sports,Asia,677,1678
+Summer,2000,All sports,Europe,1949,5274
+Summer,2000,All sports,Oceania,366,814
+Summer,2000,Archery,Africa,4,7
+Summer,2000,Archery,All regions,64,128
+Summer,2000,Archery,Americas,7,15
+Summer,2000,Archery,Asia,17,30
+Summer,2000,Archery,Europe,33,66
+Summer,2000,Archery,Oceania,3,10
+Summer,2000,Athletics,Africa,120,336
+Summer,2000,Athletics,All regions,880,2137
+Summer,2000,Athletics,Americas,172,419
+Summer,2000,Athletics,Asia,113,275
+Summer,2000,Athletics,Europe,422,997
+Summer,2000,Athletics,Oceania,52,108
+Summer,2000,Badminton,Africa,2,5
+Summer,2000,Badminton,All regions,85,171
+Summer,2000,Badminton,Americas,3,7
+Summer,2000,Badminton,Asia,40,80
+Summer,2000,Badminton,Europe,36,72
+Summer,2000,Badminton,Oceania,4,7
+Summer,2000,Baseball,Africa,0,24
+Summer,2000,Baseball,All regions,0,192
+Summer,2000,Baseball,Americas,0,48
+Summer,2000,Baseball,Asia,0,48
+Summer,2000,Baseball,Europe,0,48
+Summer,2000,Baseball,Oceania,0,24
+Summer,2000,Basketball,Africa,12,24
+Summer,2000,Basketball,All regions,142,286
+Summer,2000,Basketball,Americas,47,71
+Summer,2000,Basketball,Asia,12,24
+Summer,2000,Basketball,Europe,47,119
+Summer,2000,Basketball,Oceania,24,48
+Summer,2000,Boxing,Africa,0,63
+Summer,2000,Boxing,All regions,0,307
+Summer,2000,Boxing,Americas,0,66
+Summer,2000,Boxing,Asia,0,66
+Summer,2000,Boxing,Europe,0,100
+Summer,2000,Boxing,Oceania,0,11
+Summer,2000,Canoeing,Africa,1,3
+Summer,2000,Canoeing,All regions,81,330
+Summer,2000,Canoeing,Americas,10,42
+Summer,2000,Canoeing,Asia,1,9
+Summer,2000,Canoeing,Europe,62,255
+Summer,2000,Canoeing,Oceania,7,21
+Summer,2000,Cycling,Africa,1,10
+Summer,2000,Cycling,All regions,121,462
+Summer,2000,Cycling,Americas,27,80
+Summer,2000,Cycling,Asia,9,30
+Summer,2000,Cycling,Europe,70,295
+Summer,2000,Cycling,Oceania,14,47
+Summer,2000,Diving,Africa,0,1
+Summer,2000,Diving,All regions,77,157
+Summer,2000,Diving,Americas,18,37
+Summer,2000,Diving,Asia,18,39
+Summer,2000,Diving,Europe,38,74
+Summer,2000,Diving,Oceania,3,6
+Summer,2000,Equestrianism,Africa,0,1
+Summer,2000,Equestrianism,All regions,67,195
+Summer,2000,Equestrianism,Americas,13,44
+Summer,2000,Equestrianism,Asia,2,16
+Summer,2000,Equestrianism,Europe,46,113
+Summer,2000,Equestrianism,Oceania,6,21
+Summer,2000,Fencing,Africa,4,8
+Summer,2000,Fencing,All regions,83,217
+Summer,2000,Fencing,Americas,14,32
+Summer,2000,Fencing,Asia,14,32
+Summer,2000,Fencing,Europe,49,138
+Summer,2000,Fencing,Oceania,2,7
+Summer,2000,Football,Africa,15,83
+Summer,2000,Football,All regions,124,391
+Summer,2000,Football,Americas,30,97
+Summer,2000,Football,Asia,13,61
+Summer,2000,Football,Europe,50,118
+Summer,2000,Football,Oceania,16,32
+Summer,2000,Gymnastics,Africa,2,4
+Summer,2000,Gymnastics,All regions,193,302
+Summer,2000,Gymnastics,Americas,26,38
+Summer,2000,Gymnastics,Asia,24,46
+Summer,2000,Gymnastics,Europe,132,201
+Summer,2000,Gymnastics,Oceania,9,13
+Summer,2000,Handball,Africa,13,42
+Summer,2000,Handball,All regions,146,323
+Summer,2000,Handball,Americas,14,28
+Summer,2000,Handball,Asia,15,29
+Summer,2000,Handball,Europe,89,194
+Summer,2000,Handball,Oceania,15,30
+Summer,2000,Hockey,Africa,16,16
+Summer,2000,Hockey,All regions,159,350
+Summer,2000,Hockey,Americas,16,48
+Summer,2000,Hockey,Asia,31,94
+Summer,2000,Hockey,Europe,64,144
+Summer,2000,Hockey,Oceania,32,48
+Summer,2000,Judo,Africa,16,43
+Summer,2000,Judo,All regions,161,398
+Summer,2000,Judo,Americas,31,84
+Summer,2000,Judo,Asia,36,85
+Summer,2000,Judo,Europe,69,165
+Summer,2000,Judo,Oceania,9,21
+Summer,2000,Modern Pentathlon,Africa,1,2
+Summer,2000,Modern Pentathlon,All regions,24,48
+Summer,2000,Modern Pentathlon,Americas,2,6
+Summer,2000,Modern Pentathlon,Asia,1,2
+Summer,2000,Modern Pentathlon,Europe,19,36
+Summer,2000,Modern Pentathlon,Oceania,1,2
+Summer,2000,Rowing,Africa,4,19
+Summer,2000,Rowing,All regions,184,547
+Summer,2000,Rowing,Americas,41,107
+Summer,2000,Rowing,Asia,12,32
+Summer,2000,Rowing,Europe,106,338
+Summer,2000,Rowing,Oceania,21,51
+Summer,2000,Sailing,Africa,1,6
+Summer,2000,Sailing,All regions,95,402
+Summer,2000,Sailing,Americas,16,72
+Summer,2000,Sailing,Asia,10,31
+Summer,2000,Sailing,Europe,59,254
+Summer,2000,Sailing,Oceania,9,39
+Summer,2000,Shooting,Africa,3,13
+Summer,2000,Shooting,All regions,146,408
+Summer,2000,Shooting,Americas,23,71
+Summer,2000,Shooting,Asia,39,85
+Summer,2000,Shooting,Europe,69,209
+Summer,2000,Shooting,Oceania,12,30
+Summer,2000,Softball,All regions,120,120
+Summer,2000,Softball,Americas,45,45
+Summer,2000,Softball,Asia,30,30
+Summer,2000,Softball,Europe,15,15
+Summer,2000,Softball,Oceania,30,30
+Summer,2000,Swimming,Africa,25,64
+Summer,2000,Swimming,All regions,396,954
+Summer,2000,Swimming,Americas,67,183
+Summer,2000,Swimming,Asia,84,191
+Summer,2000,Swimming,Europe,191,456
+Summer,2000,Swimming,Oceania,29,60
+Summer,2000,Synchronized Swimming,Africa,2,2
+Summer,2000,Synchronized Swimming,All regions,101,101
+Summer,2000,Synchronized Swimming,Americas,25,25
+Summer,2000,Synchronized Swimming,Asia,24,24
+Summer,2000,Synchronized Swimming,Europe,41,41
+Summer,2000,Synchronized Swimming,Oceania,9,9
+Summer,2000,Table Tennis,Africa,8,17
+Summer,2000,Table Tennis,All regions,85,171
+Summer,2000,Table Tennis,Americas,16,31
+Summer,2000,Table Tennis,Asia,26,49
+Summer,2000,Table Tennis,Europe,29,62
+Summer,2000,Table Tennis,Oceania,6,12
+Summer,2000,Taekwondo,Africa,4,12
+Summer,2000,Taekwondo,All regions,48,102
+Summer,2000,Taekwondo,Americas,10,21
+Summer,2000,Taekwondo,Asia,13,26
+Summer,2000,Taekwondo,Europe,17,35
+Summer,2000,Taekwondo,Oceania,4,8
+Summer,2000,Tennis,Africa,3,10
+Summer,2000,Tennis,All regions,89,182
+Summer,2000,Tennis,Americas,18,42
+Summer,2000,Tennis,Asia,17,24
+Summer,2000,Tennis,Europe,47,96
+Summer,2000,Tennis,Oceania,4,10
+Summer,2000,Triathlon,Africa,1,3
+Summer,2000,Triathlon,All regions,48,100
+Summer,2000,Triathlon,Americas,12,23
+Summer,2000,Triathlon,Asia,5,10
+Summer,2000,Triathlon,Europe,26,54
+Summer,2000,Triathlon,Oceania,4,10
+Summer,2000,Volleyball,Africa,12,24
+Summer,2000,Volleyball,All regions,186,375
+Summer,2000,Volleyball,Americas,55,121
+Summer,2000,Volleyball,Asia,32,44
+Summer,2000,Volleyball,Europe,69,152
+Summer,2000,Volleyball,Oceania,18,34
+Summer,2000,Water Polo,All regions,78,231
+Summer,2000,Water Polo,Americas,26,39
+Summer,2000,Water Polo,Asia,13,26
+Summer,2000,Water Polo,Europe,26,140
+Summer,2000,Water Polo,Oceania,13,26
+Summer,2000,Weightlifting,Africa,7,12
+Summer,2000,Weightlifting,All regions,85,246
+Summer,2000,Weightlifting,Americas,14,31
+Summer,2000,Weightlifting,Asia,26,68
+Summer,2000,Weightlifting,Europe,28,110
+Summer,2000,Weightlifting,Oceania,10,24
+Summer,2000,Wrestling,Africa,0,14
+Summer,2000,Wrestling,All regions,0,314
+Summer,2000,Wrestling,Americas,0,36
+Summer,2000,Wrestling,Asia,0,72
+Summer,2000,Wrestling,Europe,0,177
+Summer,2000,Wrestling,Oceania,0,15
+Summer,2004,All sports,Africa,274,814
+Summer,2004,All sports,All regions,4300,10557
+Summer,2004,All sports,Americas,829,1944
+Summer,2004,All sports,Asia,816,1793
+Summer,2004,All sports,Europe,2093,5339
+Summer,2004,All sports,Oceania,288,667
+Summer,2004,Archery,Africa,3,6
+Summer,2004,Archery,All regions,64,128
+Summer,2004,Archery,Americas,5,13
+Summer,2004,Archery,Asia,23,41
+Summer,2004,Archery,Europe,30,59
+Summer,2004,Archery,Oceania,3,9
+Summer,2004,Athletics,Africa,108,286
+Summer,2004,Athletics,All regions,916,1995
+Summer,2004,Athletics,Americas,183,401
+Summer,2004,Athletics,Asia,119,252
+Summer,2004,Athletics,Europe,472,977
+Summer,2004,Athletics,Oceania,34,79
+Summer,2004,Badminton,Africa,3,6
+Summer,2004,Badminton,All regions,83,172
+Summer,2004,Badminton,Americas,7,12
+Summer,2004,Badminton,Asia,41,91
+Summer,2004,Badminton,Europe,28,55
+Summer,2004,Badminton,Oceania,4,8
+Summer,2004,Baseball,All regions,0,191
+Summer,2004,Baseball,Americas,0,48
+Summer,2004,Baseball,Asia,0,48
+Summer,2004,Baseball,Europe,0,71
+Summer,2004,Baseball,Oceania,0,24
+Summer,2004,Basketball,Africa,12,24
+Summer,2004,Basketball,All regions,143,287
+Summer,2004,Basketball,Americas,24,60
+Summer,2004,Basketball,Asia,35,47
+Summer,2004,Basketball,Europe,48,108
+Summer,2004,Basketball,Oceania,24,48
+Summer,2004,Boxing,Africa,0,57
+Summer,2004,Boxing,All regions,0,280
+Summer,2004,Boxing,Americas,0,60
+Summer,2004,Boxing,Asia,0,63
+Summer,2004,Boxing,Europe,0,89
+Summer,2004,Boxing,Oceania,0,11
+Summer,2004,Canoeing,Africa,0,3
+Summer,2004,Canoeing,All regions,94,328
+Summer,2004,Canoeing,Americas,13,46
+Summer,2004,Canoeing,Asia,16,32
+Summer,2004,Canoeing,Europe,58,229
+Summer,2004,Canoeing,Oceania,7,18
+Summer,2004,Cycling,Africa,1,5
+Summer,2004,Cycling,All regions,130,464
+Summer,2004,Cycling,Americas,24,68
+Summer,2004,Cycling,Asia,12,40
+Summer,2004,Cycling,Europe,81,311
+Summer,2004,Cycling,Oceania,12,40
+Summer,2004,Diving,Africa,1,1
+Summer,2004,Diving,All regions,65,129
+Summer,2004,Diving,Americas,17,36
+Summer,2004,Diving,Asia,9,19
+Summer,2004,Diving,Europe,34,66
+Summer,2004,Diving,Oceania,4,7
+Summer,2004,Equestrianism,Africa,0,1
+Summer,2004,Equestrianism,All regions,66,203
+Summer,2004,Equestrianism,Americas,13,44
+Summer,2004,Equestrianism,Asia,1,12
+Summer,2004,Equestrianism,Europe,46,128
+Summer,2004,Equestrianism,Oceania,6,18
+Summer,2004,Fencing,Africa,7,24
+Summer,2004,Fencing,All regions,93,222
+Summer,2004,Fencing,Americas,17,36
+Summer,2004,Fencing,Asia,18,41
+Summer,2004,Fencing,Europe,49,117
+Summer,2004,Fencing,Oceania,2,4
+Summer,2004,Football,Africa,16,80
+Summer,2004,Football,All regions,166,425
+Summer,2004,Football,Americas,51,113
+Summer,2004,Football,Asia,31,81
+Summer,2004,Football,Europe,52,119
+Summer,2004,Football,Oceania,16,32
+Summer,2004,Gymnastics,Africa,3,4
+Summer,2004,Gymnastics,All regions,198,312
+Summer,2004,Gymnastics,Americas,33,51
+Summer,2004,Gymnastics,Asia,28,51
+Summer,2004,Gymnastics,Europe,126,197
+Summer,2004,Gymnastics,Oceania,8,9
+Summer,2004,Handball,Africa,15,30
+Summer,2004,Handball,All regions,149,328
+Summer,2004,Handball,Americas,15,30
+Summer,2004,Handball,Asia,29,44
+Summer,2004,Handball,Europe,90,224
+Summer,2004,Hockey,Africa,16,48
+Summer,2004,Hockey,All regions,160,352
+Summer,2004,Hockey,Americas,16,32
+Summer,2004,Hockey,Asia,48,96
+Summer,2004,Hockey,Europe,48,112
+Summer,2004,Hockey,Oceania,32,64
+Summer,2004,Judo,Africa,18,42
+Summer,2004,Judo,All regions,157,384
+Summer,2004,Judo,Americas,32,83
+Summer,2004,Judo,Asia,34,80
+Summer,2004,Judo,Europe,65,163
+Summer,2004,Judo,Oceania,8,16
+Summer,2004,Modern Pentathlon,Africa,1,2
+Summer,2004,Modern Pentathlon,All regions,32,64
+Summer,2004,Modern Pentathlon,Americas,6,11
+Summer,2004,Modern Pentathlon,Asia,5,9
+Summer,2004,Modern Pentathlon,Europe,19,40
+Summer,2004,Modern Pentathlon,Oceania,1,2
+Summer,2004,Rowing,Africa,2,7
+Summer,2004,Rowing,All regions,193,557
+Summer,2004,Rowing,Americas,42,105
+Summer,2004,Rowing,Asia,23,37
+Summer,2004,Rowing,Europe,104,352
+Summer,2004,Rowing,Oceania,22,56
+Summer,2004,Sailing,Africa,0,3
+Summer,2004,Sailing,All regions,139,400
+Summer,2004,Sailing,Americas,25,71
+Summer,2004,Sailing,Asia,7,27
+Summer,2004,Sailing,Europe,93,269
+Summer,2004,Sailing,Oceania,14,30
+Summer,2004,Shooting,Africa,2,8
+Summer,2004,Shooting,All regions,137,390
+Summer,2004,Shooting,Americas,20,54
+Summer,2004,Shooting,Asia,39,102
+Summer,2004,Shooting,Europe,67,202
+Summer,2004,Shooting,Oceania,9,24
+Summer,2004,Softball,All regions,118,118
+Summer,2004,Softball,Americas,30,30
+Summer,2004,Softball,Asia,44,44
+Summer,2004,Softball,Europe,29,29
+Summer,2004,Softball,Oceania,15,15
+Summer,2004,Swimming,Africa,19,60
+Summer,2004,Swimming,All regions,393,937
+Summer,2004,Swimming,Americas,71,174
+Summer,2004,Swimming,Asia,77,175
+Summer,2004,Swimming,Europe,197,468
+Summer,2004,Swimming,Oceania,29,60
+Summer,2004,Synchronized Swimming,Africa,2,2
+Summer,2004,Synchronized Swimming,All regions,101,101
+Summer,2004,Synchronized Swimming,Americas,23,23
+Summer,2004,Synchronized Swimming,Asia,21,21
+Summer,2004,Synchronized Swimming,Europe,53,53
+Summer,2004,Synchronized Swimming,Oceania,2,2
+Summer,2004,Table Tennis,Africa,9,18
+Summer,2004,Table Tennis,All regions,86,172
+Summer,2004,Table Tennis,Americas,15,29
+Summer,2004,Table Tennis,Asia,29,54
+Summer,2004,Table Tennis,Europe,29,63
+Summer,2004,Table Tennis,Oceania,4,8
+Summer,2004,Taekwondo,Africa,8,18
+Summer,2004,Taekwondo,All regions,60,124
+Summer,2004,Taekwondo,Americas,14,29
+Summer,2004,Taekwondo,Asia,16,33
+Summer,2004,Taekwondo,Europe,19,39
+Summer,2004,Taekwondo,Oceania,3,5
+Summer,2004,Tennis,Africa,2,7
+Summer,2004,Tennis,All regions,83,170
+Summer,2004,Tennis,Americas,12,34
+Summer,2004,Tennis,Asia,12,17
+Summer,2004,Tennis,Europe,53,105
+Summer,2004,Tennis,Oceania,4,7
+Summer,2004,Triathlon,Africa,1,2
+Summer,2004,Triathlon,All regions,50,99
+Summer,2004,Triathlon,Americas,11,24
+Summer,2004,Triathlon,Asia,6,11
+Summer,2004,Triathlon,Europe,28,52
+Summer,2004,Triathlon,Oceania,4,10
+Summer,2004,Volleyball,Africa,14,27
+Summer,2004,Volleyball,All regions,188,379
+Summer,2004,Volleyball,Americas,62,114
+Summer,2004,Volleyball,Asia,40,40
+Summer,2004,Volleyball,Europe,68,178
+Summer,2004,Volleyball,Oceania,4,20
+Summer,2004,Water Polo,Africa,0,13
+Summer,2004,Water Polo,All regions,101,255
+Summer,2004,Water Polo,Americas,25,38
+Summer,2004,Water Polo,Asia,11,23
+Summer,2004,Water Polo,Europe,52,155
+Summer,2004,Water Polo,Oceania,13,26
+Summer,2004,Weightlifting,Africa,9,20
+Summer,2004,Weightlifting,All regions,85,249
+Summer,2004,Weightlifting,Americas,13,32
+Summer,2004,Weightlifting,Asia,29,72
+Summer,2004,Weightlifting,Europe,30,113
+Summer,2004,Weightlifting,Oceania,4,12
+Summer,2004,Wrestling,Africa,2,10
+Summer,2004,Wrestling,All regions,50,342
+Summer,2004,Wrestling,Americas,10,43
+Summer,2004,Wrestling,Asia,13,90
+Summer,2004,Wrestling,Europe,25,196
+Summer,2004,Wrestling,Oceania,0,3
+Summer,2008,All sports,Africa,319,845
+Summer,2008,All sports,All regions,4609,10899
+Summer,2008,All sports,Americas,918,2119
+Summer,2008,All sports,Asia,898,2057
+Summer,2008,All sports,Europe,2168,5205
+Summer,2008,All sports,Oceania,306,673
+Summer,2008,Archery,Africa,3,5
+Summer,2008,Archery,All regions,64,128
+Summer,2008,Archery,Americas,9,19
+Summer,2008,Archery,Asia,23,43
+Summer,2008,Archery,Europe,27,55
+Summer,2008,Archery,Oceania,2,6
+Summer,2008,Athletics,Africa,114,284
+Summer,2008,Athletics,All regions,974,2056
+Summer,2008,Athletics,Americas,212,472
+Summer,2008,Athletics,Asia,134,283
+Summer,2008,Athletics,Europe,479,941
+Summer,2008,Athletics,Oceania,35,76
+Summer,2008,Badminton,Africa,7,13
+Summer,2008,Badminton,All regions,86,173
+Summer,2008,Badminton,Americas,6,12
+Summer,2008,Badminton,Asia,40,84
+Summer,2008,Badminton,Europe,29,55
+Summer,2008,Badminton,Oceania,4,9
+Summer,2008,Baseball,All regions,0,191
+Summer,2008,Baseball,Americas,0,72
+Summer,2008,Baseball,Asia,0,95
+Summer,2008,Baseball,Europe,0,24
+Summer,2008,Basketball,Africa,12,24
+Summer,2008,Basketball,All regions,143,287
+Summer,2008,Basketball,Americas,24,48
+Summer,2008,Basketball,Asia,23,47
+Summer,2008,Basketball,Europe,60,132
+Summer,2008,Basketball,Oceania,24,36
+Summer,2008,Boxing,Africa,0,60
+Summer,2008,Boxing,All regions,0,283
+Summer,2008,Boxing,Americas,0,60
+Summer,2008,Boxing,Asia,0,62
+Summer,2008,Boxing,Europe,0,90
+Summer,2008,Boxing,Oceania,0,11
+Summer,2008,Canoeing,Africa,6,17
+Summer,2008,Canoeing,All regions,95,330
+Summer,2008,Canoeing,Americas,11,43
+Summer,2008,Canoeing,Asia,14,42
+Summer,2008,Canoeing,Europe,57,205
+Summer,2008,Canoeing,Oceania,7,23
+Summer,2008,Cycling,Africa,4,15
+Summer,2008,Cycling,All regions,147,508
+Summer,2008,Cycling,Americas,28,89
+Summer,2008,Cycling,Asia,17,46
+Summer,2008,Cycling,Europe,85,314
+Summer,2008,Cycling,Oceania,13,44
+Summer,2008,Diving,Africa,1,1
+Summer,2008,Diving,All regions,73,140
+Summer,2008,Diving,Americas,19,42
+Summer,2008,Diving,Asia,12,23
+Summer,2008,Diving,Europe,36,65
+Summer,2008,Diving,Oceania,5,9
+Summer,2008,Equestrianism,Africa,0,1
+Summer,2008,Equestrianism,All regions,73,193
+Summer,2008,Equestrianism,Americas,20,46
+Summer,2008,Equestrianism,Asia,5,22
+Summer,2008,Equestrianism,Europe,39,103
+Summer,2008,Equestrianism,Oceania,9,21
+Summer,2008,Fencing,Africa,13,27
+Summer,2008,Fencing,All regions,116,234
+Summer,2008,Fencing,Americas,21,39
+Summer,2008,Fencing,Asia,20,44
+Summer,2008,Fencing,Europe,60,122
+Summer,2008,Fencing,Oceania,2,2
+Summer,2008,Football,Africa,15,64
+Summer,2008,Football,All regions,195,469
+Summer,2008,Football,Americas,68,138
+Summer,2008,Football,Asia,46,98
+Summer,2008,Football,Europe,50,119
+Summer,2008,Football,Oceania,16,50
+Summer,2008,Gymnastics,Africa,3,4
+Summer,2008,Gymnastics,All regions,209,323
+Summer,2008,Gymnastics,Americas,27,45
+Summer,2008,Gymnastics,Asia,36,60
+Summer,2008,Gymnastics,Europe,136,205
+Summer,2008,Gymnastics,Oceania,7,9
+Summer,2008,Handball,Africa,14,28
+Summer,2008,Handball,All regions,171,343
+Summer,2008,Handball,Americas,14,28
+Summer,2008,Handball,Asia,43,72
+Summer,2008,Handball,Europe,100,215
+Summer,2008,Hockey,Africa,16,32
+Summer,2008,Hockey,All regions,191,387
+Summer,2008,Hockey,Americas,32,48
+Summer,2008,Hockey,Asia,46,96
+Summer,2008,Hockey,Europe,65,146
+Summer,2008,Hockey,Oceania,32,65
+Summer,2008,Judo,Africa,16,41
+Summer,2008,Judo,All regions,156,386
+Summer,2008,Judo,Americas,28,77
+Summer,2008,Judo,Asia,45,99
+Summer,2008,Judo,Europe,59,153
+Summer,2008,Judo,Oceania,8,16
+Summer,2008,Modern Pentathlon,Africa,2,3
+Summer,2008,Modern Pentathlon,All regions,36,72
+Summer,2008,Modern Pentathlon,Americas,7,13
+Summer,2008,Modern Pentathlon,Asia,5,10
+Summer,2008,Modern Pentathlon,Europe,21,45
+Summer,2008,Modern Pentathlon,Oceania,1,1
+Summer,2008,Rowing,Africa,5,17
+Summer,2008,Rowing,All regions,191,555
+Summer,2008,Rowing,Americas,47,109
+Summer,2008,Rowing,Asia,22,57
+Summer,2008,Rowing,Europe,92,308
+Summer,2008,Rowing,Oceania,25,64
+Summer,2008,Sailing,Africa,3,4
+Summer,2008,Sailing,All regions,139,400
+Summer,2008,Sailing,Americas,23,69
+Summer,2008,Sailing,Asia,15,46
+Summer,2008,Sailing,Europe,89,255
+Summer,2008,Sailing,Oceania,9,26
+Summer,2008,Shooting,Africa,5,12
+Summer,2008,Shooting,All regions,145,390
+Summer,2008,Shooting,Americas,17,52
+Summer,2008,Shooting,Asia,39,100
+Summer,2008,Shooting,Europe,77,204
+Summer,2008,Shooting,Oceania,7,22
+Summer,2008,Softball,All regions,120,120
+Summer,2008,Softball,Americas,45,45
+Summer,2008,Softball,Asia,45,45
+Summer,2008,Softball,Europe,15,15
+Summer,2008,Softball,Oceania,15,15
+Summer,2008,Swimming,Africa,33,86
+Summer,2008,Swimming,All regions,453,1022
+Summer,2008,Swimming,Americas,82,186
+Summer,2008,Swimming,Asia,87,181
+Summer,2008,Swimming,Europe,217,499
+Summer,2008,Swimming,Oceania,34,70
+Summer,2008,Synchronized Swimming,Africa,8,8
+Summer,2008,Synchronized Swimming,All regions,102,102
+Summer,2008,Synchronized Swimming,Americas,22,22
+Summer,2008,Synchronized Swimming,Asia,22,22
+Summer,2008,Synchronized Swimming,Europe,39,39
+Summer,2008,Synchronized Swimming,Oceania,11,11
+Summer,2008,Table Tennis,Africa,7,15
+Summer,2008,Table Tennis,All regions,85,171
+Summer,2008,Table Tennis,Americas,12,24
+Summer,2008,Table Tennis,Asia,23,48
+Summer,2008,Table Tennis,Europe,39,77
+Summer,2008,Table Tennis,Oceania,4,7
+Summer,2008,Taekwondo,Africa,8,16
+Summer,2008,Taekwondo,All regions,63,126
+Summer,2008,Taekwondo,Americas,15,31
+Summer,2008,Taekwondo,Asia,19,38
+Summer,2008,Taekwondo,Europe,17,32
+Summer,2008,Taekwondo,Oceania,4,9
+Summer,2008,Tennis,Africa,2,5
+Summer,2008,Tennis,All regions,83,169
+Summer,2008,Tennis,Americas,8,30
+Summer,2008,Tennis,Asia,13,21
+Summer,2008,Tennis,Europe,55,104
+Summer,2008,Tennis,Oceania,5,9
+Summer,2008,Triathlon,Africa,2,3
+Summer,2008,Triathlon,All regions,55,110
+Summer,2008,Triathlon,Americas,10,19
+Summer,2008,Triathlon,Asia,6,12
+Summer,2008,Triathlon,Europe,31,65
+Summer,2008,Triathlon,Oceania,6,11
+Summer,2008,Volleyball,Africa,12,26
+Summer,2008,Volleyball,All regions,188,379
+Summer,2008,Volleyball,Americas,61,106
+Summer,2008,Volleyball,Asia,42,70
+Summer,2008,Volleyball,Europe,71,173
+Summer,2008,Volleyball,Oceania,2,4
+Summer,2008,Water Polo,All regions,103,256
+Summer,2008,Water Polo,Americas,13,39
+Summer,2008,Water Polo,Asia,13,25
+Summer,2008,Water Polo,Europe,64,166
+Summer,2008,Water Polo,Oceania,13,26
+Summer,2008,Weightlifting,Africa,4,15
+Summer,2008,Weightlifting,All regions,87,253
+Summer,2008,Weightlifting,Americas,24,48
+Summer,2008,Weightlifting,Asia,27,74
+Summer,2008,Weightlifting,Europe,28,102
+Summer,2008,Weightlifting,Oceania,4,14
+Summer,2008,Wrestling,Africa,4,19
+Summer,2008,Wrestling,All regions,66,343
+Summer,2008,Wrestling,Americas,13,48
+Summer,2008,Wrestling,Asia,16,92
+Summer,2008,Wrestling,Europe,31,177
+Summer,2008,Wrestling,Oceania,2,7
+Summer,2012,All sports,Africa,348,882
+Summer,2012,All sports,All regions,4654,10517
+Summer,2012,All sports,Americas,897,1995
+Summer,2012,All sports,Asia,811,1759
+Summer,2012,All sports,Europe,2298,5214
+Summer,2012,All sports,Oceania,299,663
+Summer,2012,Archery,Africa,2,4
+Summer,2012,Archery,All regions,64,128
+Summer,2012,Archery,Americas,10,21
+Summer,2012,Archery,Asia,24,50
+Summer,2012,Archery,Europe,26,49
+Summer,2012,Archery,Oceania,2,4
+Summer,2012,Athletics,Africa,117,275
+Summer,2012,Athletics,All regions,991,2079
+Summer,2012,Athletics,Americas,226,505
+Summer,2012,Athletics,Asia,121,274
+Summer,2012,Athletics,Europe,493,939
+Summer,2012,Athletics,Oceania,34,84
+Summer,2012,Badminton,Africa,3,6
+Summer,2012,Badminton,All regions,86,172
+Summer,2012,Badminton,Americas,6,12
+Summer,2012,Badminton,Asia,42,86
+Summer,2012,Badminton,Europe,32,63
+Summer,2012,Badminton,Oceania,3,5
+Summer,2012,Basketball,Africa,12,36
+Summer,2012,Basketball,All regions,143,287
+Summer,2012,Basketball,Americas,35,71
+Summer,2012,Basketball,Asia,12,24
+Summer,2012,Basketball,Europe,72,132
+Summer,2012,Basketball,Oceania,12,24
+Summer,2012,Boxing,Africa,5,55
+Summer,2012,Boxing,All regions,36,283
+Summer,2012,Boxing,Americas,8,62
+Summer,2012,Boxing,Asia,8,64
+Summer,2012,Boxing,Europe,12,89
+Summer,2012,Boxing,Oceania,3,13
+Summer,2012,Canoeing,Africa,4,12
+Summer,2012,Canoeing,All regions,111,332
+Summer,2012,Canoeing,Americas,7,29
+Summer,2012,Canoeing,Asia,14,37
+Summer,2012,Canoeing,Europe,74,223
+Summer,2012,Canoeing,Oceania,12,31
+Summer,2012,Cycling,Africa,5,18
+Summer,2012,Cycling,All regions,180,501
+Summer,2012,Cycling,Americas,41,98
+Summer,2012,Cycling,Asia,20,51
+Summer,2012,Cycling,Europe,95,285
+Summer,2012,Cycling,Oceania,19,49
+Summer,2012,Diving,All regions,68,136
+Summer,2012,Diving,Americas,18,41
+Summer,2012,Diving,Asia,14,26
+Summer,2012,Diving,Europe,29,59
+Summer,2012,Diving,Oceania,7,10
+Summer,2012,Equestrianism,Africa,0,3
+Summer,2012,Equestrianism,All regions,77,199
+Summer,2012,Equestrianism,Americas,17,49
+Summer,2012,Equestrianism,Asia,2,15
+Summer,2012,Equestrianism,Europe,49,114
+Summer,2012,Equestrianism,Oceania,9,18
+Summer,2012,Fencing,Africa,12,23
+Summer,2012,Fencing,All regions,123,244
+Summer,2012,Fencing,Americas,20,40
+Summer,2012,Fencing,Asia,30,60
+Summer,2012,Fencing,Europe,61,121
+Summer,2012,Football,Africa,33,97
+Summer,2012,Football,All regions,200,467
+Summer,2012,Football,Americas,68,134
+Summer,2012,Football,Asia,36,89
+Summer,2012,Football,Europe,49,116
+Summer,2012,Football,Oceania,14,31
+Summer,2012,Gymnastics,Africa,3,5
+Summer,2012,Gymnastics,All regions,208,322
+Summer,2012,Gymnastics,Americas,33,49
+Summer,2012,Gymnastics,Asia,29,52
+Summer,2012,Gymnastics,Europe,137,208
+Summer,2012,Gymnastics,Oceania,6,8
+Summer,2012,Handball,Africa,14,29
+Summer,2012,Handball,All regions,171,347
+Summer,2012,Handball,Americas,14,29
+Summer,2012,Handball,Asia,15,29
+Summer,2012,Handball,Europe,128,260
+Summer,2012,Hockey,Africa,16,33
+Summer,2012,Hockey,All regions,191,387
+Summer,2012,Hockey,Americas,31,47
+Summer,2012,Hockey,Asia,48,96
+Summer,2012,Hockey,Europe,64,147
+Summer,2012,Hockey,Oceania,32,64
+Summer,2012,Judo,Africa,14,39
+Summer,2012,Judo,All regions,153,384
+Summer,2012,Judo,Americas,27,64
+Summer,2012,Judo,Asia,35,82
+Summer,2012,Judo,Europe,74,182
+Summer,2012,Judo,Oceania,3,16
+Summer,2012,Modern Pentathlon,Africa,1,3
+Summer,2012,Modern Pentathlon,All regions,36,72
+Summer,2012,Modern Pentathlon,Americas,6,10
+Summer,2012,Modern Pentathlon,Asia,5,12
+Summer,2012,Modern Pentathlon,Europe,23,45
+Summer,2012,Modern Pentathlon,Oceania,1,2
+Summer,2012,Rowing,Africa,7,18
+Summer,2012,Rowing,All regions,196,549
+Summer,2012,Rowing,Americas,45,103
+Summer,2012,Rowing,Asia,23,42
+Summer,2012,Rowing,Europe,91,314
+Summer,2012,Rowing,Oceania,30,72
+Summer,2012,Sailing,Africa,0,4
+Summer,2012,Sailing,All regions,142,379
+Summer,2012,Sailing,Americas,23,65
+Summer,2012,Sailing,Asia,11,32
+Summer,2012,Sailing,Europe,93,248
+Summer,2012,Sailing,Oceania,14,29
+Summer,2012,Shooting,Africa,5,12
+Summer,2012,Shooting,All regions,159,390
+Summer,2012,Shooting,Americas,18,48
+Summer,2012,Shooting,Asia,49,99
+Summer,2012,Shooting,Europe,80,212
+Summer,2012,Shooting,Oceania,7,19
+Summer,2012,Swimming,Africa,34,79
+Summer,2012,Swimming,All regions,450,931
+Summer,2012,Swimming,Americas,81,175
+Summer,2012,Swimming,Asia,83,155
+Summer,2012,Swimming,Europe,212,442
+Summer,2012,Swimming,Oceania,40,80
+Summer,2012,Synchronized Swimming,Africa,8,8
+Summer,2012,Synchronized Swimming,All regions,101,101
+Summer,2012,Synchronized Swimming,Americas,17,17
+Summer,2012,Synchronized Swimming,Asia,24,24
+Summer,2012,Synchronized Swimming,Europe,44,44
+Summer,2012,Synchronized Swimming,Oceania,8,8
+Summer,2012,Table Tennis,Africa,8,16
+Summer,2012,Table Tennis,All regions,88,174
+Summer,2012,Table Tennis,Americas,11,22
+Summer,2012,Table Tennis,Asia,26,48
+Summer,2012,Table Tennis,Europe,39,80
+Summer,2012,Table Tennis,Oceania,4,8
+Summer,2012,Taekwondo,Africa,8,17
+Summer,2012,Taekwondo,All regions,64,128
+Summer,2012,Taekwondo,Americas,13,27
+Summer,2012,Taekwondo,Asia,19,37
+Summer,2012,Taekwondo,Europe,20,39
+Summer,2012,Taekwondo,Oceania,4,8
+Summer,2012,Tennis,Africa,1,2
+Summer,2012,Tennis,All regions,89,184
+Summer,2012,Tennis,Americas,12,33
+Summer,2012,Tennis,Asia,10,21
+Summer,2012,Tennis,Europe,61,121
+Summer,2012,Tennis,Oceania,5,7
+Summer,2012,Triathlon,Africa,3,5
+Summer,2012,Triathlon,All regions,55,110
+Summer,2012,Triathlon,Americas,10,23
+Summer,2012,Triathlon,Asia,4,8
+Summer,2012,Triathlon,Europe,32,62
+Summer,2012,Triathlon,Oceania,6,12
+Summer,2012,Volleyball,Africa,13,27
+Summer,2012,Volleyball,All regions,191,383
+Summer,2012,Volleyball,Americas,48,96
+Summer,2012,Volleyball,Asia,38,42
+Summer,2012,Volleyball,Europe,88,202
+Summer,2012,Volleyball,Oceania,4,16
+Summer,2012,Water Polo,All regions,102,257
+Summer,2012,Water Polo,Americas,12,25
+Summer,2012,Water Polo,Asia,13,25
+Summer,2012,Water Polo,Europe,64,181
+Summer,2012,Water Polo,Oceania,13,26
+Summer,2012,Weightlifting,Africa,9,20
+Summer,2012,Weightlifting,All regions,103,252
+Summer,2012,Weightlifting,Americas,23,41
+Summer,2012,Weightlifting,Asia,35,86
+Summer,2012,Weightlifting,Europe,30,89
+Summer,2012,Weightlifting,Oceania,6,16
+Summer,2012,Wrestling,Africa,11,36
+Summer,2012,Wrestling,All regions,76,339
+Summer,2012,Wrestling,Americas,17,59
+Summer,2012,Wrestling,Asia,21,93
+Summer,2012,Wrestling,Europe,26,148
+Summer,2012,Wrestling,Oceania,1,3
+Summer,2016,All sports,Africa,379,990
+Summer,2016,All sports,All regions,5034,11179
+Summer,2016,All sports,Americas,1137,2513
+Summer,2016,All sports,Asia,892,1867
+Summer,2016,All sports,Europe,2268,5053
+Summer,2016,All sports,Oceania,353,737
+Summer,2016,Archery,Africa,2,7
+Summer,2016,Archery,All regions,64,128
+Summer,2016,Archery,Americas,13,25
+Summer,2016,Archery,Asia,22,43
+Summer,2016,Archery,Europe,25,46
+Summer,2016,Archery,Oceania,2,7
+Summer,2016,Athletics,Africa,135,340
+Summer,2016,Athletics,All regions,1084,2269
+Summer,2016,Athletics,Americas,279,609
+Summer,2016,Athletics,Asia,142,313
+Summer,2016,Athletics,Europe,480,904
+Summer,2016,Athletics,Oceania,46,97
+Summer,2016,Badminton,Africa,1,2
+Summer,2016,Badminton,All regions,86,172
+Summer,2016,Badminton,Americas,6,15
+Summer,2016,Badminton,Asia,45,87
+Summer,2016,Badminton,Europe,32,63
+Summer,2016,Badminton,Oceania,2,5
+Summer,2016,Basketball,Africa,12,23
+Summer,2016,Basketball,All regions,140,281
+Summer,2016,Basketball,Americas,35,83
+Summer,2016,Basketball,Asia,24,36
+Summer,2016,Basketball,Europe,57,115
+Summer,2016,Basketball,Oceania,12,24
+Summer,2016,Boxing,Africa,4,44
+Summer,2016,Boxing,All regions,36,283
+Summer,2016,Boxing,Americas,8,66
+Summer,2016,Boxing,Asia,8,64
+Summer,2016,Boxing,Europe,14,102
+Summer,2016,Boxing,Oceania,2,7
+Summer,2016,Canoeing,Africa,4,12
+Summer,2016,Canoeing,All regions,112,330
+Summer,2016,Canoeing,Americas,13,47
+Summer,2016,Canoeing,Asia,13,34
+Summer,2016,Canoeing,Europe,69,209
+Summer,2016,Canoeing,Oceania,13,28
+Summer,2016,Cycling,Africa,5,22
+Summer,2016,Cycling,All regions,192,513
+Summer,2016,Cycling,Americas,43,98
+Summer,2016,Cycling,Asia,20,53
+Summer,2016,Cycling,Europe,103,290
+Summer,2016,Cycling,Oceania,21,50
+Summer,2016,Diving,Africa,3,5
+Summer,2016,Diving,All regions,68,136
+Summer,2016,Diving,Americas,18,43
+Summer,2016,Diving,Asia,15,26
+Summer,2016,Diving,Europe,26,52
+Summer,2016,Diving,Oceania,6,10
+Summer,2016,Equestrianism,Africa,2,4
+Summer,2016,Equestrianism,All regions,75,200
+Summer,2016,Equestrianism,Americas,19,49
+Summer,2016,Equestrianism,Asia,4,18
+Summer,2016,Equestrianism,Europe,43,112
+Summer,2016,Equestrianism,Oceania,7,17
+Summer,2016,Fencing,Africa,8,19
+Summer,2016,Fencing,All regions,124,245
+Summer,2016,Fencing,Americas,29,57
+Summer,2016,Fencing,Asia,27,48
+Summer,2016,Fencing,Europe,60,120
+Summer,2016,Football,Africa,33,87
+Summer,2016,Football,All regions,203,473
+Summer,2016,Football,Americas,69,153
+Summer,2016,Football,Asia,15,65
+Summer,2016,Football,Europe,53,119
+Summer,2016,Football,Oceania,33,49
+Summer,2016,Golf,Africa,3,5
+Summer,2016,Golf,All regions,60,120
+Summer,2016,Golf,Americas,11,24
+Summer,2016,Golf,Asia,16,32
+Summer,2016,Golf,Europe,27,52
+Summer,2016,Golf,Oceania,3,7
+Summer,2016,Gymnastics,Africa,3,5
+Summer,2016,Gymnastics,All regions,210,324
+Summer,2016,Gymnastics,Americas,40,60
+Summer,2016,Gymnastics,Asia,39,63
+Summer,2016,Gymnastics,Europe,125,190
+Summer,2016,Gymnastics,Oceania,3,6
+Summer,2016,Handball,Africa,15,44
+Summer,2016,Handball,All regions,176,353
+Summer,2016,Handball,Americas,29,57
+Summer,2016,Handball,Asia,15,30
+Summer,2016,Handball,Europe,117,222
+Summer,2016,Hockey,All regions,194,390
+Summer,2016,Hockey,Americas,32,82
+Summer,2016,Hockey,Asia,65,81
+Summer,2016,Hockey,Europe,65,163
+Summer,2016,Hockey,Oceania,32,64
+Summer,2016,Judo,Africa,17,46
+Summer,2016,Judo,All regions,152,389
+Summer,2016,Judo,Americas,26,62
+Summer,2016,Judo,Asia,33,95
+Summer,2016,Judo,Europe,71,170
+Summer,2016,Judo,Oceania,4,14
+Summer,2016,Modern Pentathlon,Africa,1,3
+Summer,2016,Modern Pentathlon,All regions,36,72
+Summer,2016,Modern Pentathlon,Americas,9,15
+Summer,2016,Modern Pentathlon,Asia,5,12
+Summer,2016,Modern Pentathlon,Europe,20,40
+Summer,2016,Modern Pentathlon,Oceania,1,2
+Summer,2016,Rowing,Africa,11,26
+Summer,2016,Rowing,All regions,215,546
+Summer,2016,Rowing,Americas,47,96
+Summer,2016,Rowing,Asia,24,41
+Summer,2016,Rowing,Europe,103,317
+Summer,2016,Rowing,Oceania,30,66
+Summer,2016,Rugby Sevens,Africa,12,37
+Summer,2016,Rugby Sevens,All regions,148,299
+Summer,2016,Rugby Sevens,Americas,49,87
+Summer,2016,Rugby Sevens,Asia,13,25
+Summer,2016,Rugby Sevens,Europe,37,74
+Summer,2016,Rugby Sevens,Oceania,37,76
+Summer,2016,Sailing,Africa,4,17
+Summer,2016,Sailing,All regions,163,380
+Summer,2016,Sailing,Americas,36,84
+Summer,2016,Sailing,Asia,21,42
+Summer,2016,Sailing,Europe,92,212
+Summer,2016,Sailing,Oceania,10,25
+Summer,2016,Shooting,Africa,5,18
+Summer,2016,Shooting,All regions,151,390
+Summer,2016,Shooting,Americas,24,62
+Summer,2016,Shooting,Asia,47,107
+Summer,2016,Shooting,Europe,67,175
+Summer,2016,Shooting,Oceania,8,22
+Summer,2016,Swimming,Africa,35,91
+Summer,2016,Swimming,All regions,438,942
+Summer,2016,Swimming,Americas,91,190
+Summer,2016,Swimming,Asia,85,157
+Summer,2016,Swimming,Europe,194,435
+Summer,2016,Swimming,Oceania,31,65
+Summer,2016,Synchronized Swimming,Africa,9,9
+Summer,2016,Synchronized Swimming,All regions,102,102
+Summer,2016,Synchronized Swimming,Americas,19,19
+Summer,2016,Synchronized Swimming,Asia,19,19
+Summer,2016,Synchronized Swimming,Europe,46,46
+Summer,2016,Synchronized Swimming,Oceania,9,9
+Summer,2016,Table Tennis,Africa,7,14
+Summer,2016,Table Tennis,All regions,86,172
+Summer,2016,Table Tennis,Americas,11,23
+Summer,2016,Table Tennis,Asia,29,54
+Summer,2016,Table Tennis,Europe,35,73
+Summer,2016,Table Tennis,Oceania,4,8
+Summer,2016,Taekwondo,Africa,9,20
+Summer,2016,Taekwondo,All regions,64,126
+Summer,2016,Taekwondo,Americas,14,27
+Summer,2016,Taekwondo,Asia,16,31
+Summer,2016,Taekwondo,Europe,21,40
+Summer,2016,Taekwondo,Oceania,4,8
+Summer,2016,Tennis,Africa,1,2
+Summer,2016,Tennis,All regions,91,196
+Summer,2016,Tennis,Americas,13,40
+Summer,2016,Tennis,Asia,14,23
+Summer,2016,Tennis,Europe,59,119
+Summer,2016,Tennis,Oceania,4,12
+Summer,2016,Triathlon,Africa,3,5
+Summer,2016,Triathlon,All regions,55,110
+Summer,2016,Triathlon,Americas,12,26
+Summer,2016,Triathlon,Asia,4,7
+Summer,2016,Triathlon,Europe,31,62
+Summer,2016,Triathlon,Oceania,5,10
+Summer,2016,Volleyball,Africa,12,26
+Summer,2016,Volleyball,All regions,190,379
+Summer,2016,Volleyball,Americas,66,155
+Summer,2016,Volleyball,Asia,38,52
+Summer,2016,Volleyball,Europe,70,142
+Summer,2016,Volleyball,Oceania,4,4
+Summer,2016,Water Polo,All regions,104,258
+Summer,2016,Water Polo,Americas,26,52
+Summer,2016,Water Polo,Asia,13,25
+Summer,2016,Water Polo,Europe,52,155
+Summer,2016,Water Polo,Oceania,13,26
+Summer,2016,Weightlifting,Africa,10,23
+Summer,2016,Weightlifting,All regions,103,255
+Summer,2016,Weightlifting,Americas,27,48
+Summer,2016,Weightlifting,Asia,33,92
+Summer,2016,Weightlifting,Europe,26,77
+Summer,2016,Weightlifting,Oceania,7,15
+Summer,2016,Wrestling,Africa,13,34
+Summer,2016,Wrestling,All regions,112,346
+Summer,2016,Wrestling,Americas,23,59
+Summer,2016,Wrestling,Asia,28,92
+Summer,2016,Wrestling,Europe,48,157
+Summer,2016,Wrestling,Oceania,0,4
+Summer,2020,All sports,Africa,386,932
+Summer,2020,All sports,All regions,5403,11352
+Summer,2020,All sports,Americas,1010,2110
+Summer,2020,All sports,Asia,913,1933
+Summer,2020,All sports,Europe,2058,4388
+Summer,2020,All sports,Oceania,350,696
+Summer,2020,Archery,Africa,3,6
+Summer,2020,Archery,All regions,64,128
+Summer,2020,Archery,Americas,10,19
+Summer,2020,Archery,Asia,19,45
+Summer,2020,Archery,Europe,31,54
+Summer,2020,Archery,Oceania,1,4
+Summer,2020,Athletics,Africa,98,244
+Summer,2020,Athletics,All regions,953,2013
+Summer,2020,Athletics,Americas,217,442
+Summer,2020,Athletics,Asia,91,220
+Summer,2020,Athletics,Europe,403,816
+Summer,2020,Athletics,Oceania,42,88
+Summer,2020,Badminton,Africa,2,4
+Summer,2020,Badminton,All regions,86,173
+Summer,2020,Badminton,Americas,6,12
+Summer,2020,Badminton,Asia,23,45
+Summer,2020,Badminton,Europe,19,37
+Summer,2020,Badminton,Oceania,1,1
+Summer,2020,Baseball,All regions,0,144
+Summer,2020,Baseball,Americas,0,72
+Summer,2020,Baseball,Asia,0,48
+Summer,2020,Baseball,Europe,0,24
+Summer,2020,Basketball,Africa,12,24
+Summer,2020,Basketball,All regions,144,288
+Summer,2020,Basketball,Americas,36,60
+Summer,2020,Basketball,Asia,36,60
+Summer,2020,Basketball,Europe,48,120
+Summer,2020,Basketball,Oceania,12,24
+Summer,2020,Boxing,Africa,17,49
+Summer,2020,Boxing,All regions,102,289
+Summer,2020,Boxing,Americas,24,67
+Summer,2020,Boxing,Asia,26,71
+Summer,2020,Boxing,Europe,33,91
+Summer,2020,Boxing,Oceania,2,9
+Summer,2020,Canoeing,Africa,5,13
+Summer,2020,Canoeing,All regions,131,260
+Summer,2020,Canoeing,Americas,14,33
+Summer,2020,Canoeing,Asia,18,31
+Summer,2020,Canoeing,Europe,80,153
+Summer,2020,Canoeing,Oceania,11,20
+Summer,2020,Cycling,Africa,9,25
+Summer,2020,Cycling,All regions,229,532
+Summer,2020,Cycling,Americas,41,86
+Summer,2020,Cycling,Asia,20,42
+Summer,2020,Cycling,Europe,116,280
+Summer,2020,Cycling,Oceania,18,41
+Summer,2020,Diving,Africa,3,4
+Summer,2020,Diving,All regions,64,127
+Summer,2020,Diving,Americas,16,37
+Summer,2020,Diving,Asia,15,27
+Summer,2020,Diving,Europe,23,44
+Summer,2020,Diving,Oceania,4,8
+Summer,2020,Equestrianism,Africa,1,8
+Summer,2020,Equestrianism,All regions,84,235
+Summer,2020,Equestrianism,Americas,12,38
+Summer,2020,Equestrianism,Asia,4,28
+Summer,2020,Equestrianism,Europe,51,122
+Summer,2020,Equestrianism,Oceania,7,14
+Summer,2020,Fencing,Africa,12,24
+Summer,2020,Fencing,All regions,129,264
+Summer,2020,Fencing,Americas,18,36
+Summer,2020,Fencing,Asia,33,66
+Summer,2020,Fencing,Europe,48,99
+Summer,2020,Football,Africa,22,84
+Summer,2020,Football,All regions,264,608
+Summer,2020,Football,Americas,88,176
+Summer,2020,Football,Asia,44,110
+Summer,2020,Football,Europe,66,150
+Summer,2020,Football,Oceania,44,88
+Summer,2020,Golf,Africa,1,4
+Summer,2020,Golf,All regions,60,120
+Summer,2020,Golf,Americas,12,26
+Summer,2020,Golf,Asia,18,31
+Summer,2020,Golf,Europe,26,53
+Summer,2020,Golf,Oceania,3,6
+Summer,2020,Gymnastics,Africa,7,10
+Summer,2020,Gymnastics,All regions,154,268
+Summer,2020,Gymnastics,Americas,27,42
+Summer,2020,Gymnastics,Asia,28,60
+Summer,2020,Gymnastics,Europe,75,135
+Summer,2020,Gymnastics,Oceania,5,9
+Summer,2020,Handball,Africa,14,29
+Summer,2020,Handball,All regions,183,367
+Summer,2020,Handball,Americas,15,47
+Summer,2020,Handball,Asia,31,61
+Summer,2020,Handball,Europe,123,230
+Summer,2020,Hockey,Africa,18,36
+Summer,2020,Hockey,All regions,216,432
+Summer,2020,Hockey,Americas,18,54
+Summer,2020,Hockey,Asia,54,90
+Summer,2020,Hockey,Europe,90,180
+Summer,2020,Hockey,Oceania,36,72
+Summer,2020,Judo,Africa,18,38
+Summer,2020,Judo,All regions,192,393
+Summer,2020,Judo,Americas,33,55
+Summer,2020,Judo,Asia,38,89
+Summer,2020,Judo,Europe,97,197
+Summer,2020,Judo,Oceania,3,8
+Summer,2020,Karate,Africa,5,7
+Summer,2020,Karate,All regions,39,81
+Summer,2020,Karate,Americas,3,9
+Summer,2020,Karate,Asia,12,25
+Summer,2020,Karate,Europe,18,36
+Summer,2020,Karate,Oceania,1,2
+Summer,2020,Modern Pentathlon,Africa,2,4
+Summer,2020,Modern Pentathlon,All regions,36,72
+Summer,2020,Modern Pentathlon,Americas,6,13
+Summer,2020,Modern Pentathlon,Asia,8,15
+Summer,2020,Modern Pentathlon,Europe,19,38
+Summer,2020,Modern Pentathlon,Oceania,1,2
+Summer,2020,Rowing,Africa,7,16
+Summer,2020,Rowing,All regions,257,522
+Summer,2020,Rowing,Americas,20,33
+Summer,2020,Rowing,Asia,16,25
+Summer,2020,Rowing,Europe,24,71
+Summer,2020,Rowing,Oceania,12,22
+Summer,2020,Rugby Sevens,Africa,13,39
+Summer,2020,Rugby Sevens,All regions,156,312
+Summer,2020,Rugby Sevens,Americas,39,78
+Summer,2020,Rugby Sevens,Asia,26,52
+Summer,2020,Rugby Sevens,Europe,39,65
+Summer,2020,Rugby Sevens,Oceania,39,78
+Summer,2020,Sailing,Africa,3,8
+Summer,2020,Sailing,All regions,175,350
+Summer,2020,Sailing,Americas,16,39
+Summer,2020,Sailing,Asia,13,29
+Summer,2020,Sailing,Europe,53,102
+Summer,2020,Sailing,Oceania,6,17
+Summer,2020,Shooting,Africa,8,16
+Summer,2020,Shooting,All regions,178,356
+Summer,2020,Shooting,Americas,22,50
+Summer,2020,Shooting,Asia,63,117
+Summer,2020,Shooting,Europe,73,150
+Summer,2020,Shooting,Oceania,9,17
+Summer,2020,Skateboarding,Africa,1,3
+Summer,2020,Skateboarding,All regions,40,80
+Summer,2020,Skateboarding,Americas,14,33
+Summer,2020,Skateboarding,Asia,9,13
+Summer,2020,Skateboarding,Europe,14,26
+Summer,2020,Skateboarding,Oceania,2,5
+Summer,2020,Softball,All regions,90,90
+Summer,2020,Softball,Americas,45,45
+Summer,2020,Softball,Asia,15,15
+Summer,2020,Softball,Europe,15,15
+Summer,2020,Softball,Oceania,15,15
+Summer,2020,Sport Climbing,Africa,1,2
+Summer,2020,Sport Climbing,All regions,20,40
+Summer,2020,Sport Climbing,Americas,3,6
+Summer,2020,Sport Climbing,Asia,4,9
+Summer,2020,Sport Climbing,Europe,11,21
+Summer,2020,Sport Climbing,Oceania,1,2
+Summer,2020,Surfing,Africa,1,2
+Summer,2020,Surfing,All regions,20,40
+Summer,2020,Surfing,Americas,9,18
+Summer,2020,Surfing,Asia,2,5
+Summer,2020,Surfing,Europe,5,9
+Summer,2020,Surfing,Oceania,3,6
+Summer,2020,Swimming,Africa,39,88
+Summer,2020,Swimming,All regions,422,923
+Summer,2020,Swimming,Americas,83,163
+Summer,2020,Swimming,Asia,65,137
+Summer,2020,Swimming,Europe,152,376
+Summer,2020,Swimming,Oceania,32,59
+Summer,2020,Synchronized Swimming,All regions,104,104
+Summer,2020,Synchronized Swimming,Americas,2,2
+Summer,2020,Synchronized Swimming,Asia,8,8
+Summer,2020,Synchronized Swimming,Europe,7,7
+Summer,2020,Table Tennis,Africa,6,15
+Summer,2020,Table Tennis,All regions,88,174
+Summer,2020,Table Tennis,Americas,10,21
+Summer,2020,Table Tennis,Asia,23,44
+Summer,2020,Table Tennis,Europe,34,65
+Summer,2020,Table Tennis,Oceania,4,8
+Summer,2020,Taekwondo,Africa,10,21
+Summer,2020,Taekwondo,All regions,65,130
+Summer,2020,Taekwondo,Americas,12,20
+Summer,2020,Taekwondo,Asia,18,36
+Summer,2020,Taekwondo,Europe,20,43
+Summer,2020,Taekwondo,Oceania,3,7
+Summer,2020,Tennis,Africa,2,3
+Summer,2020,Tennis,All regions,94,190
+Summer,2020,Tennis,Americas,9,25
+Summer,2020,Tennis,Asia,12,22
+Summer,2020,Tennis,Europe,45,83
+Summer,2020,Tennis,Oceania,3,9
+Summer,2020,Triathlon,Africa,3,5
+Summer,2020,Triathlon,All regions,55,110
+Summer,2020,Triathlon,Americas,13,21
+Summer,2020,Triathlon,Asia,3,7
+Summer,2020,Triathlon,Europe,31,64
+Summer,2020,Triathlon,Oceania,5,10
+Summer,2020,Volleyball,Africa,12,24
+Summer,2020,Volleyball,All regions,192,384
+Summer,2020,Volleyball,Americas,49,109
+Summer,2020,Volleyball,Asia,38,64
+Summer,2020,Volleyball,Europe,54,108
+Summer,2020,Volleyball,Oceania,1,1
+Summer,2020,Water Polo,Africa,13,26
+Summer,2020,Water Polo,All regions,130,286
+Summer,2020,Water Polo,Americas,26,39
+Summer,2020,Water Polo,Asia,26,52
+Summer,2020,Water Polo,Europe,52,143
+Summer,2020,Water Polo,Oceania,13,26
+Summer,2020,Weightlifting,Africa,6,14
+Summer,2020,Weightlifting,All regions,98,197
+Summer,2020,Weightlifting,Americas,28,44
+Summer,2020,Weightlifting,Asia,29,63
+Summer,2020,Weightlifting,Europe,25,58
+Summer,2020,Weightlifting,Oceania,10,17
+Summer,2020,Wrestling,Africa,12,37
+Summer,2020,Wrestling,All regions,96,289
+Summer,2020,Wrestling,Americas,16,45
+Summer,2020,Wrestling,Asia,28,80
+Summer,2020,Wrestling,Europe,39,125
+Summer,2020,Wrestling,Oceania,1,1
+Summer,2024,All sports,Africa,416,955
+Summer,2024,All sports,All regions,5199,10666
+Summer,2024,All sports,Americas,933,1898
+Summer,2024,All sports,Asia,764,1587
+Summer,2024,All sports,Europe,2034,4211
+Summer,2024,All sports,Oceania,330,648
+Summer,2024,Archery,Africa,3,6
+Summer,2024,Archery,All regions,64,128
+Summer,2024,Archery,Americas,10,24
+Summer,2024,Archery,Asia,22,46
+Summer,2024,Archery,Europe,28,50
+Summer,2024,Archery,Oceania,1,2
+Summer,2024,Athletics,Africa,110,269
+Summer,2024,Athletics,All regions,922,1879
+Summer,2024,Athletics,Americas,206,410
+Summer,2024,Athletics,Asia,88,196
+Summer,2024,Athletics,Europe,385,735
+Summer,2024,Athletics,Oceania,54,102
+Summer,2024,Badminton,Africa,2,4
+Summer,2024,Badminton,All regions,87,175
+Summer,2024,Badminton,Americas,4,11
+Summer,2024,Badminton,Asia,20,40
+Summer,2024,Badminton,Europe,17,31
+Summer,2024,Badminton,Oceania,1,1
+Summer,2024,Basketball,Africa,12,24
+Summer,2024,Basketball,All regions,144,287
+Summer,2024,Basketball,Americas,36,83
+Summer,2024,Basketball,Asia,24,36
+Summer,2024,Basketball,Europe,60,120
+Summer,2024,Basketball,Oceania,12,24
+Summer,2024,Boxing,Africa,15,23
+Summer,2024,Boxing,All regions,124,248
+Summer,2024,Boxing,Americas,21,46
+Summer,2024,Boxing,Asia,38,72
+Summer,2024,Boxing,Europe,42,90
+Summer,2024,Boxing,Oceania,7,15
+Summer,2024,Breaking,Africa,1,2
+Summer,2024,Breaking,All regions,17,33
+Summer,2024,Breaking,Americas,2,5
+Summer,2024,Breaking,Asia,4,10
+Summer,2024,Breaking,Europe,8,13
+Summer,2024,Breaking,Oceania,1,2
+Summer,2024,Canoeing,Africa,8,17
+Summer,2024,Canoeing,All regions,122,230
+Summer,2024,Canoeing,Americas,19,32
+Summer,2024,Canoeing,Asia,13,26
+Summer,2024,Canoeing,Europe,63,118
+Summer,2024,Canoeing,Oceania,8,14
+Summer,2024,Cycling,Africa,13,26
+Summer,2024,Cycling,All regions,257,521
+Summer,2024,Cycling,Americas,38,83
+Summer,2024,Cycling,Asia,25,51
+Summer,2024,Cycling,Europe,123,250
+Summer,2024,Cycling,Oceania,18,35
+Summer,2024,Diving,Africa,3,5
+Summer,2024,Diving,All regions,60,121
+Summer,2024,Diving,Americas,16,32
+Summer,2024,Diving,Asia,11,24
+Summer,2024,Diving,Europe,21,40
+Summer,2024,Diving,Oceania,5,9
+Summer,2024,Equestrianism,Africa,1,3
+Summer,2024,Equestrianism,All regions,75,211
+Summer,2024,Equestrianism,Americas,12,39
+Summer,2024,Equestrianism,Asia,2,20
+Summer,2024,Equestrianism,Europe,51,128
+Summer,2024,Equestrianism,Oceania,6,13
+Summer,2024,Fencing,Africa,18,34
+Summer,2024,Fencing,All regions,130,260
+Summer,2024,Fencing,Americas,20,41
+Summer,2024,Fencing,Asia,28,56
+Summer,2024,Fencing,Europe,49,91
+Summer,2024,Football,Africa,44,131
+Summer,2024,Football,All regions,263,612
+Summer,2024,Football,Americas,88,174
+Summer,2024,Football,Asia,22,88
+Summer,2024,Football,Europe,65,153
+Summer,2024,Football,Oceania,44,66
+Summer,2024,Golf,Africa,3,5
+Summer,2024,Golf,All regions,60,120
+Summer,2024,Golf,Americas,8,24
+Summer,2024,Golf,Asia,17,30
+Summer,2024,Golf,Europe,29,54
+Summer,2024,Golf,Oceania,3,7
+Summer,2024,Gymnastics,Africa,5,6
+Summer,2024,Gymnastics,All regions,148,260
+Summer,2024,Gymnastics,Americas,26,43
+Summer,2024,Gymnastics,Asia,27,55
+Summer,2024,Gymnastics,Europe,67,129
+Summer,2024,Gymnastics,Oceania,8,11
+Summer,2024,Handball,Africa,14,29
+Summer,2024,Handball,All regions,181,366
+Summer,2024,Handball,Americas,16,31
+Summer,2024,Handball,Asia,14,28
+Summer,2024,Handball,Europe,137,278
+Summer,2024,Hockey,Africa,17,33
+Summer,2024,Hockey,All regions,203,415
+Summer,2024,Hockey,Americas,32,50
+Summer,2024,Hockey,Asia,33,49
+Summer,2024,Hockey,Europe,103,229
+Summer,2024,Hockey,Oceania,18,54
+Summer,2024,Judo,Africa,18,37
+Summer,2024,Judo,All regions,186,378
+Summer,2024,Judo,Americas,27,50
+Summer,2024,Judo,Asia,43,95
+Summer,2024,Judo,Europe,89,180
+Summer,2024,Judo,Oceania,6,10
+Summer,2024,Modern Pentathlon,Africa,2,4
+Summer,2024,Modern Pentathlon,All regions,36,72
+Summer,2024,Modern Pentathlon,Americas,6,13
+Summer,2024,Modern Pentathlon,Asia,6,13
+Summer,2024,Modern Pentathlon,Europe,21,41
+Summer,2024,Modern Pentathlon,Oceania,1,1
+Summer,2024,Rowing,Africa,5,14
+Summer,2024,Rowing,All regions,245,494
+Summer,2024,Rowing,Americas,9,15
+Summer,2024,Rowing,Asia,9,15
+Summer,2024,Rowing,Europe,13,41
+Summer,2024,Rowing,Oceania,5,8
+Summer,2024,Rugby Sevens,Africa,13,38
+Summer,2024,Rugby Sevens,All regions,158,318
+Summer,2024,Rugby Sevens,Americas,40,82
+Summer,2024,Rugby Sevens,Asia,27,41
+Summer,2024,Rugby Sevens,Europe,40,67
+Summer,2024,Rugby Sevens,Oceania,38,90
+Summer,2024,Sailing,Africa,3,8
+Summer,2024,Sailing,All regions,165,330
+Summer,2024,Sailing,Americas,18,37
+Summer,2024,Sailing,Asia,10,23
+Summer,2024,Sailing,Europe,61,110
+Summer,2024,Sailing,Oceania,9,16
+Summer,2024,Shooting,Africa,8,17
+Summer,2024,Shooting,All regions,171,342
+Summer,2024,Shooting,Americas,26,52
+Summer,2024,Shooting,Asia,57,106
+Summer,2024,Shooting,Europe,72,151
+Summer,2024,Shooting,Oceania,5,12
+Summer,2024,Skateboarding,Africa,2,4
+Summer,2024,Skateboarding,All regions,44,88
+Summer,2024,Skateboarding,Americas,13,32
+Summer,2024,Skateboarding,Asia,11,15
+Summer,2024,Skateboarding,Europe,13,28
+Summer,2024,Skateboarding,Oceania,5,9
+Summer,2024,Sport Climbing,Africa,2,4
+Summer,2024,Sport Climbing,All regions,34,68
+Summer,2024,Sport Climbing,Americas,4,8
+Summer,2024,Sport Climbing,Asia,9,20
+Summer,2024,Sport Climbing,Europe,17,32
+Summer,2024,Sport Climbing,Oceania,2,4
+Summer,2024,Surfing,Africa,1,4
+Summer,2024,Surfing,All regions,24,48
+Summer,2024,Surfing,Americas,10,19
+Summer,2024,Surfing,Asia,2,6
+Summer,2024,Surfing,Europe,8,13
+Summer,2024,Surfing,Oceania,3,6
+Summer,2024,Swimming,Africa,47,95
+Summer,2024,Swimming,All regions,410,891
+Summer,2024,Swimming,Americas,74,156
+Summer,2024,Swimming,Asia,64,137
+Summer,2024,Swimming,Europe,122,305
+Summer,2024,Swimming,Oceania,33,65
+Summer,2024,Synchronized Swimming,All regions,96,96
+Summer,2024,Synchronized Swimming,Americas,2,2
+Summer,2024,Synchronized Swimming,Asia,1,1
+Summer,2024,Synchronized Swimming,Europe,5,5
+Summer,2024,Table Tennis,Africa,6,15
+Summer,2024,Table Tennis,All regions,88,175
+Summer,2024,Table Tennis,Americas,11,24
+Summer,2024,Table Tennis,Asia,22,41
+Summer,2024,Table Tennis,Europe,29,59
+Summer,2024,Table Tennis,Oceania,4,7
+Summer,2024,Taekwondo,Africa,10,23
+Summer,2024,Taekwondo,All regions,65,134
+Summer,2024,Taekwondo,Americas,11,21
+Summer,2024,Taekwondo,Asia,19,35
+Summer,2024,Taekwondo,Europe,21,42
+Summer,2024,Taekwondo,Oceania,3,7
+Summer,2024,Tennis,Africa,1,2
+Summer,2024,Tennis,All regions,86,175
+Summer,2024,Tennis,Americas,11,27
+Summer,2024,Tennis,Asia,10,19
+Summer,2024,Tennis,Europe,43,80
+Summer,2024,Tennis,Oceania,3,6
+Summer,2024,Triathlon,Africa,1,6
+Summer,2024,Triathlon,All regions,55,111
+Summer,2024,Triathlon,Americas,13,25
+Summer,2024,Triathlon,Asia,3,6
+Summer,2024,Triathlon,Europe,33,64
+Summer,2024,Triathlon,Oceania,5,9
+Summer,2024,Volleyball,Africa,13,25
+Summer,2024,Volleyball,All regions,198,392
+Summer,2024,Volleyball,Americas,40,89
+Summer,2024,Volleyball,Asia,25,37
+Summer,2024,Volleyball,Europe,77,153
+Summer,2024,Volleyball,Oceania,1,1
+Summer,2024,Water Polo,All regions,130,286
+Summer,2024,Water Polo,Americas,26,39
+Summer,2024,Water Polo,Asia,13,26
+Summer,2024,Water Polo,Europe,78,195
+Summer,2024,Water Polo,Oceania,13,26
+Summer,2024,Weightlifting,Africa,6,11
+Summer,2024,Weightlifting,All regions,61,122
+Summer,2024,Weightlifting,Americas,19,26
+Summer,2024,Weightlifting,Asia,18,42
+Summer,2024,Weightlifting,Europe,10,28
+Summer,2024,Weightlifting,Oceania,6,11
+Summer,2024,Wrestling,Africa,10,32
+Summer,2024,Wrestling,All regions,96,291
+Summer,2024,Wrestling,Americas,20,55
+Summer,2024,Wrestling,Asia,29,85
+Summer,2024,Wrestling,Europe,34,109
+Summer,2024,Wrestling,Oceania,3,6
+Winter,1924,All sports,All regions,13,313
+Winter,1924,All sports,Americas,3,36
+Winter,1924,All sports,Asia,0,8
+Winter,1924,All sports,Europe,10,268
+Winter,1924,All sports,Oceania,0,1
+Winter,1924,Alpinism,All regions,0,21
+Winter,1924,Alpinism,Asia,0,8
+Winter,1924,Alpinism,Europe,0,12
+Winter,1924,Alpinism,Oceania,0,1
+Winter,1924,Bobsleigh,All regions,0,39
+Winter,1924,Bobsleigh,Europe,0,39
+Winter,1924,Cross Country Skiing,All regions,0,59
+Winter,1924,Cross Country Skiing,Americas,0,4
+Winter,1924,Cross Country Skiing,Europe,0,55
+Winter,1924,Curling,All regions,0,16
+Winter,1924,Curling,Europe,0,16
+Winter,1924,Figure Skating,All regions,13,29
+Winter,1924,Figure Skating,Americas,3,5
+Winter,1924,Figure Skating,Europe,10,24
+Winter,1924,Ice Hockey,All regions,0,82
+Winter,1924,Ice Hockey,Americas,0,18
+Winter,1924,Ice Hockey,Europe,0,64
+Winter,1924,Military Ski Patrol,All regions,0,24
+Winter,1924,Military Ski Patrol,Europe,0,24
+Winter,1924,Nordic Combined,All regions,0,30
+Winter,1924,Nordic Combined,Americas,0,4
+Winter,1924,Nordic Combined,Europe,0,26
+Winter,1924,Ski Jumping,All regions,0,27
+Winter,1924,Ski Jumping,Americas,0,3
+Winter,1924,Ski Jumping,Europe,0,24
+Winter,1924,Speed Skating,All regions,0,31
+Winter,1924,Speed Skating,Americas,0,7
+Winter,1924,Speed Skating,Europe,0,24
+Winter,1928,All sports,All regions,28,461
+Winter,1928,All sports,Americas,6,62
+Winter,1928,All sports,Asia,0,6
+Winter,1928,All sports,Europe,22,393
+Winter,1928,Bobsleigh,All regions,0,116
+Winter,1928,Bobsleigh,Americas,0,25
+Winter,1928,Bobsleigh,Europe,0,91
+Winter,1928,Cross Country Skiing,All regions,0,74
+Winter,1928,Cross Country Skiing,Americas,0,5
+Winter,1928,Cross Country Skiing,Asia,0,5
+Winter,1928,Cross Country Skiing,Europe,0,64
+Winter,1928,Figure Skating,All regions,28,51
+Winter,1928,Figure Skating,Americas,6,11
+Winter,1928,Figure Skating,Europe,22,40
+Winter,1928,Ice Hockey,All regions,0,124
+Winter,1928,Ice Hockey,Americas,0,12
+Winter,1928,Ice Hockey,Europe,0,112
+Winter,1928,Nordic Combined,All regions,0,35
+Winter,1928,Nordic Combined,Americas,0,5
+Winter,1928,Nordic Combined,Asia,0,1
+Winter,1928,Nordic Combined,Europe,0,29
+Winter,1928,Skeleton,All regions,0,10
+Winter,1928,Skeleton,Americas,0,2
+Winter,1928,Skeleton,Europe,0,8
+Winter,1928,Ski Jumping,All regions,0,38
+Winter,1928,Ski Jumping,Americas,0,4
+Winter,1928,Ski Jumping,Asia,0,1
+Winter,1928,Ski Jumping,Europe,0,33
+Winter,1928,Speed Skating,All regions,0,40
+Winter,1928,Speed Skating,Americas,0,7
+Winter,1928,Speed Skating,Europe,0,33
+Winter,1932,All sports,All regions,21,252
+Winter,1932,All sports,Americas,10,106
+Winter,1932,All sports,Asia,0,16
+Winter,1932,All sports,Europe,11,130
+Winter,1932,Bobsleigh,All regions,0,41
+Winter,1932,Bobsleigh,Americas,0,12
+Winter,1932,Bobsleigh,Europe,0,29
+Winter,1932,Cross Country Skiing,All regions,0,58
+Winter,1932,Cross Country Skiing,Americas,0,14
+Winter,1932,Cross Country Skiing,Asia,0,6
+Winter,1932,Cross Country Skiing,Europe,0,38
+Winter,1932,Figure Skating,All regions,21,39
+Winter,1932,Figure Skating,Americas,10,18
+Winter,1932,Figure Skating,Asia,0,2
+Winter,1932,Figure Skating,Europe,11,19
+Winter,1932,Ice Hockey,All regions,0,48
+Winter,1932,Ice Hockey,Americas,0,28
+Winter,1932,Ice Hockey,Europe,0,20
+Winter,1932,Nordic Combined,All regions,0,33
+Winter,1932,Nordic Combined,Americas,0,8
+Winter,1932,Nordic Combined,Asia,0,3
+Winter,1932,Nordic Combined,Europe,0,22
+Winter,1932,Ski Jumping,All regions,0,34
+Winter,1932,Ski Jumping,Americas,0,8
+Winter,1932,Ski Jumping,Asia,0,4
+Winter,1932,Ski Jumping,Europe,0,22
+Winter,1932,Speed Skating,All regions,0,31
+Winter,1932,Speed Skating,Americas,0,19
+Winter,1932,Speed Skating,Asia,0,4
+Winter,1932,Speed Skating,Europe,0,8
+Winter,1936,All sports,All regions,80,668
+Winter,1936,All sports,Americas,16,84
+Winter,1936,All sports,Asia,1,31
+Winter,1936,All sports,Europe,63,552
+Winter,1936,All sports,Oceania,0,1
+Winter,1936,Alpine Skiing,All regions,37,103
+Winter,1936,Alpine Skiing,Americas,8,15
+Winter,1936,Alpine Skiing,Asia,0,3
+Winter,1936,Alpine Skiing,Europe,29,85
+Winter,1936,Bobsleigh,All regions,0,95
+Winter,1936,Bobsleigh,Americas,0,11
+Winter,1936,Bobsleigh,Europe,0,84
+Winter,1936,Cross Country Skiing,All regions,0,109
+Winter,1936,Cross Country Skiing,Americas,0,9
+Winter,1936,Cross Country Skiing,Asia,0,5
+Winter,1936,Cross Country Skiing,Europe,0,95
+Winter,1936,Figure Skating,All regions,43,84
+Winter,1936,Figure Skating,Americas,8,15
+Winter,1936,Figure Skating,Asia,1,5
+Winter,1936,Figure Skating,Europe,34,64
+Winter,1936,Ice Hockey,All regions,0,173
+Winter,1936,Ice Hockey,Americas,0,24
+Winter,1936,Ice Hockey,Asia,0,9
+Winter,1936,Ice Hockey,Europe,0,140
+Winter,1936,Nordic Combined,All regions,0,51
+Winter,1936,Nordic Combined,Americas,0,8
+Winter,1936,Nordic Combined,Asia,0,3
+Winter,1936,Nordic Combined,Europe,0,40
+Winter,1936,Ski Jumping,All regions,0,48
+Winter,1936,Ski Jumping,Americas,0,7
+Winter,1936,Ski Jumping,Asia,0,4
+Winter,1936,Ski Jumping,Europe,0,37
+Winter,1936,Speed Skating,All regions,0,52
+Winter,1936,Speed Skating,Americas,0,6
+Winter,1936,Speed Skating,Asia,0,7
+Winter,1936,Speed Skating,Europe,0,38
+Winter,1936,Speed Skating,Oceania,0,1
+Winter,1948,All sports,All regions,77,668
+Winter,1948,All sports,Americas,14,110
+Winter,1948,All sports,Asia,0,5
+Winter,1948,All sports,Europe,63,553
+Winter,1948,Alpine Skiing,All regions,40,167
+Winter,1948,Alpine Skiing,Americas,7,28
+Winter,1948,Alpine Skiing,Asia,0,2
+Winter,1948,Alpine Skiing,Europe,33,137
+Winter,1948,Bobsleigh,All regions,0,71
+Winter,1948,Bobsleigh,Americas,0,16
+Winter,1948,Bobsleigh,Europe,0,55
+Winter,1948,Cross Country Skiing,All regions,0,106
+Winter,1948,Cross Country Skiing,Americas,0,7
+Winter,1948,Cross Country Skiing,Europe,0,99
+Winter,1948,Figure Skating,All regions,37,64
+Winter,1948,Figure Skating,Americas,7,13
+Winter,1948,Figure Skating,Europe,30,51
+Winter,1948,Ice Hockey,All regions,0,139
+Winter,1948,Ice Hockey,Americas,0,26
+Winter,1948,Ice Hockey,Europe,0,113
+Winter,1948,Nordic Combined,All regions,0,39
+Winter,1948,Nordic Combined,Americas,0,5
+Winter,1948,Nordic Combined,Europe,0,34
+Winter,1948,Skeleton,All regions,0,15
+Winter,1948,Skeleton,Americas,0,4
+Winter,1948,Skeleton,Europe,0,11
+Winter,1948,Ski Jumping,All regions,0,49
+Winter,1948,Ski Jumping,Americas,0,7
+Winter,1948,Ski Jumping,Europe,0,42
+Winter,1948,Speed Skating,All regions,0,68
+Winter,1948,Speed Skating,Americas,0,13
+Winter,1948,Speed Skating,Asia,0,3
+Winter,1948,Speed Skating,Europe,0,52
+Winter,1952,All sports,All regions,109,694
+Winter,1952,All sports,Americas,19,120
+Winter,1952,All sports,Asia,0,14
+Winter,1952,All sports,Europe,87,548
+Winter,1952,All sports,Oceania,3,12
+Winter,1952,Alpine Skiing,All regions,52,166
+Winter,1952,Alpine Skiing,Americas,10,32
+Winter,1952,Alpine Skiing,Asia,0,3
+Winter,1952,Alpine Skiing,Europe,41,125
+Winter,1952,Alpine Skiing,Oceania,1,6
+Winter,1952,Bobsleigh,All regions,0,70
+Winter,1952,Bobsleigh,Americas,0,14
+Winter,1952,Bobsleigh,Europe,0,56
+Winter,1952,Cross Country Skiing,All regions,20,138
+Winter,1952,Cross Country Skiing,Americas,0,9
+Winter,1952,Cross Country Skiing,Asia,0,2
+Winter,1952,Cross Country Skiing,Europe,20,125
+Winter,1952,Cross Country Skiing,Oceania,0,2
+Winter,1952,Figure Skating,All regions,37,63
+Winter,1952,Figure Skating,Americas,9,16
+Winter,1952,Figure Skating,Europe,26,44
+Winter,1952,Figure Skating,Oceania,2,3
+Winter,1952,Ice Hockey,All regions,0,147
+Winter,1952,Ice Hockey,Americas,0,31
+Winter,1952,Ice Hockey,Europe,0,116
+Winter,1952,Nordic Combined,All regions,0,25
+Winter,1952,Nordic Combined,Americas,0,4
+Winter,1952,Nordic Combined,Asia,0,1
+Winter,1952,Nordic Combined,Europe,0,20
+Winter,1952,Ski Jumping,All regions,0,44
+Winter,1952,Ski Jumping,Americas,0,6
+Winter,1952,Ski Jumping,Asia,0,4
+Winter,1952,Ski Jumping,Europe,0,34
+Winter,1952,Speed Skating,All regions,0,67
+Winter,1952,Speed Skating,Americas,0,11
+Winter,1952,Speed Skating,Asia,0,6
+Winter,1952,Speed Skating,Europe,0,49
+Winter,1952,Speed Skating,Oceania,0,1
+Winter,1956,All sports,All regions,132,821
+Winter,1956,All sports,Americas,18,106
+Winter,1956,All sports,Asia,0,20
+Winter,1956,All sports,Europe,113,687
+Winter,1956,All sports,Oceania,1,8
+Winter,1956,Alpine Skiing,All regions,59,183
+Winter,1956,Alpine Skiing,Americas,9,20
+Winter,1956,Alpine Skiing,Asia,0,8
+Winter,1956,Alpine Skiing,Europe,49,150
+Winter,1956,Alpine Skiing,Oceania,1,5
+Winter,1956,Bobsleigh,All regions,0,101
+Winter,1956,Bobsleigh,Americas,0,11
+Winter,1956,Bobsleigh,Europe,0,90
+Winter,1956,Cross Country Skiing,All regions,41,150
+Winter,1956,Cross Country Skiing,Americas,0,6
+Winter,1956,Cross Country Skiing,Asia,0,2
+Winter,1956,Cross Country Skiing,Europe,41,142
+Winter,1956,Figure Skating,All regions,32,59
+Winter,1956,Figure Skating,Americas,9,17
+Winter,1956,Figure Skating,Europe,23,40
+Winter,1956,Figure Skating,Oceania,0,2
+Winter,1956,Ice Hockey,All regions,0,169
+Winter,1956,Ice Hockey,Americas,0,34
+Winter,1956,Ice Hockey,Europe,0,135
+Winter,1956,Nordic Combined,All regions,0,36
+Winter,1956,Nordic Combined,Americas,0,5
+Winter,1956,Nordic Combined,Asia,0,2
+Winter,1956,Nordic Combined,Europe,0,29
+Winter,1956,Ski Jumping,All regions,0,51
+Winter,1956,Ski Jumping,Americas,0,5
+Winter,1956,Ski Jumping,Asia,0,2
+Winter,1956,Ski Jumping,Europe,0,44
+Winter,1956,Speed Skating,All regions,0,83
+Winter,1956,Speed Skating,Americas,0,11
+Winter,1956,Speed Skating,Asia,0,9
+Winter,1956,Speed Skating,Europe,0,62
+Winter,1956,Speed Skating,Oceania,0,1
+Winter,1960,All sports,Africa,3,4
+Winter,1960,All sports,All regions,144,665
+Winter,1960,All sports,Americas,29,134
+Winter,1960,All sports,Asia,7,50
+Winter,1960,All sports,Europe,99,443
+Winter,1960,All sports,Oceania,6,34
+Winter,1960,Alpine Skiing,All regions,51,133
+Winter,1960,Alpine Skiing,Americas,11,33
+Winter,1960,Alpine Skiing,Asia,0,7
+Winter,1960,Alpine Skiing,Europe,37,86
+Winter,1960,Alpine Skiing,Oceania,3,7
+Winter,1960,Biathlon,All regions,0,30
+Winter,1960,Biathlon,Americas,0,4
+Winter,1960,Biathlon,Europe,0,26
+Winter,1960,Cross Country Skiing,All regions,24,112
+Winter,1960,Cross Country Skiing,Americas,0,13
+Winter,1960,Cross Country Skiing,Asia,0,5
+Winter,1960,Cross Country Skiing,Europe,24,93
+Winter,1960,Cross Country Skiing,Oceania,0,1
+Winter,1960,Figure Skating,Africa,3,4
+Winter,1960,Figure Skating,All regions,39,71
+Winter,1960,Figure Skating,Americas,10,20
+Winter,1960,Figure Skating,Asia,2,3
+Winter,1960,Figure Skating,Europe,21,38
+Winter,1960,Figure Skating,Oceania,3,6
+Winter,1960,Ice Hockey,All regions,0,152
+Winter,1960,Ice Hockey,Americas,0,34
+Winter,1960,Ice Hockey,Asia,0,17
+Winter,1960,Ice Hockey,Europe,0,84
+Winter,1960,Ice Hockey,Oceania,0,17
+Winter,1960,Nordic Combined,All regions,0,33
+Winter,1960,Nordic Combined,Americas,0,6
+Winter,1960,Nordic Combined,Asia,0,4
+Winter,1960,Nordic Combined,Europe,0,22
+Winter,1960,Nordic Combined,Oceania,0,1
+Winter,1960,Ski Jumping,All regions,0,45
+Winter,1960,Ski Jumping,Americas,0,7
+Winter,1960,Ski Jumping,Asia,0,4
+Winter,1960,Ski Jumping,Europe,0,34
+Winter,1960,Speed Skating,All regions,30,103
+Winter,1960,Speed Skating,Americas,8,20
+Winter,1960,Speed Skating,Asia,5,13
+Winter,1960,Speed Skating,Europe,17,68
+Winter,1960,Speed Skating,Oceania,0,2
+Winter,1964,All sports,All regions,200,1094
+Winter,1964,All sports,Americas,32,162
+Winter,1964,All sports,Asia,18,89
+Winter,1964,All sports,Europe,148,838
+Winter,1964,All sports,Oceania,2,5
+Winter,1964,Alpine Skiing,All regions,55,174
+Winter,1964,Alpine Skiing,Americas,11,32
+Winter,1964,Alpine Skiing,Asia,0,16
+Winter,1964,Alpine Skiing,Europe,42,121
+Winter,1964,Alpine Skiing,Oceania,2,5
+Winter,1964,Biathlon,All regions,0,51
+Winter,1964,Biathlon,Americas,0,4
+Winter,1964,Biathlon,Asia,0,6
+Winter,1964,Biathlon,Europe,0,41
+Winter,1964,Bobsleigh,All regions,0,81
+Winter,1964,Bobsleigh,Americas,0,22
+Winter,1964,Bobsleigh,Europe,0,59
+Winter,1964,Cross Country Skiing,All regions,38,151
+Winter,1964,Cross Country Skiing,Americas,0,11
+Winter,1964,Cross Country Skiing,Asia,4,17
+Winter,1964,Cross Country Skiing,Europe,34,123
+Winter,1964,Figure Skating,All regions,47,88
+Winter,1964,Figure Skating,Americas,12,24
+Winter,1964,Figure Skating,Asia,3,4
+Winter,1964,Figure Skating,Europe,32,60
+Winter,1964,Ice Hockey,All regions,0,270
+Winter,1964,Ice Hockey,Americas,0,33
+Winter,1964,Ice Hockey,Asia,0,17
+Winter,1964,Ice Hockey,Europe,0,220
+Winter,1964,Luge,All regions,17,68
+Winter,1964,Luge,Americas,1,11
+Winter,1964,Luge,Europe,16,57
+Winter,1964,Nordic Combined,All regions,0,32
+Winter,1964,Nordic Combined,Americas,0,3
+Winter,1964,Nordic Combined,Asia,0,3
+Winter,1964,Nordic Combined,Europe,0,26
+Winter,1964,Ski Jumping,All regions,0,57
+Winter,1964,Ski Jumping,Americas,0,6
+Winter,1964,Ski Jumping,Asia,0,4
+Winter,1964,Ski Jumping,Europe,0,47
+Winter,1964,Speed Skating,All regions,43,134
+Winter,1964,Speed Skating,Americas,8,19
+Winter,1964,Speed Skating,Asia,11,24
+Winter,1964,Speed Skating,Europe,24,91
+Winter,1968,All sports,Africa,0,5
+Winter,1968,All sports,All regions,211,1160
+Winter,1968,All sports,Americas,40,175
+Winter,1968,All sports,Asia,12,84
+Winter,1968,All sports,Europe,157,887
+Winter,1968,All sports,Oceania,2,9
+Winter,1968,Alpine Skiing,Africa,0,5
+Winter,1968,Alpine Skiing,All regions,55,191
+Winter,1968,Alpine Skiing,Americas,14,33
+Winter,1968,Alpine Skiing,Asia,1,16
+Winter,1968,Alpine Skiing,Europe,38,130
+Winter,1968,Alpine Skiing,Oceania,2,7
+Winter,1968,Biathlon,All regions,0,72
+Winter,1968,Biathlon,Americas,0,10
+Winter,1968,Biathlon,Asia,0,6
+Winter,1968,Biathlon,Europe,0,56
+Winter,1968,Bobsleigh,All regions,0,90
+Winter,1968,Bobsleigh,Americas,0,16
+Winter,1968,Bobsleigh,Europe,0,74
+Winter,1968,Cross Country Skiing,All regions,37,147
+Winter,1968,Cross Country Skiing,Americas,0,11
+Winter,1968,Cross Country Skiing,Asia,1,10
+Winter,1968,Cross Country Skiing,Europe,36,125
+Winter,1968,Cross Country Skiing,Oceania,0,1
+Winter,1968,Figure Skating,All regions,50,96
+Winter,1968,Figure Skating,Americas,11,22
+Winter,1968,Figure Skating,Asia,5,8
+Winter,1968,Figure Skating,Europe,34,66
+Winter,1968,Ice Hockey,All regions,0,250
+Winter,1968,Ice Hockey,Americas,0,36
+Winter,1968,Ice Hockey,Asia,0,18
+Winter,1968,Ice Hockey,Europe,0,196
+Winter,1968,Luge,All regions,26,85
+Winter,1968,Luge,Americas,6,15
+Winter,1968,Luge,Europe,20,70
+Winter,1968,Nordic Combined,All regions,0,41
+Winter,1968,Nordic Combined,Americas,0,4
+Winter,1968,Nordic Combined,Asia,0,4
+Winter,1968,Nordic Combined,Europe,0,33
+Winter,1968,Ski Jumping,All regions,0,66
+Winter,1968,Ski Jumping,Americas,0,8
+Winter,1968,Ski Jumping,Asia,0,5
+Winter,1968,Ski Jumping,Europe,0,53
+Winter,1968,Speed Skating,All regions,43,129
+Winter,1968,Speed Skating,Americas,9,22
+Winter,1968,Speed Skating,Asia,5,17
+Winter,1968,Speed Skating,Europe,29,89
+Winter,1968,Speed Skating,Oceania,0,1
+Winter,1972,All sports,All regions,206,1008
+Winter,1972,All sports,Americas,44,152
+Winter,1972,All sports,Asia,30,112
+Winter,1972,All sports,Europe,132,738
+Winter,1972,All sports,Oceania,0,6
+Winter,1972,Alpine Skiing,All regions,50,143
+Winter,1972,Alpine Skiing,Americas,11,23
+Winter,1972,Alpine Skiing,Asia,4,21
+Winter,1972,Alpine Skiing,Europe,35,95
+Winter,1972,Alpine Skiing,Oceania,0,4
+Winter,1972,Biathlon,All regions,0,62
+Winter,1972,Biathlon,Americas,0,4
+Winter,1972,Biathlon,Asia,0,4
+Winter,1972,Biathlon,Europe,0,54
+Winter,1972,Bobsleigh,All regions,0,79
+Winter,1972,Bobsleigh,Americas,0,15
+Winter,1972,Bobsleigh,Asia,0,8
+Winter,1972,Bobsleigh,Europe,0,56
+Winter,1972,Cross Country Skiing,All regions,48,152
+Winter,1972,Cross Country Skiing,Americas,9,23
+Winter,1972,Cross Country Skiing,Asia,5,14
+Winter,1972,Cross Country Skiing,Europe,34,115
+Winter,1972,Figure Skating,All regions,35,67
+Winter,1972,Figure Skating,Americas,10,18
+Winter,1972,Figure Skating,Asia,3,5
+Winter,1972,Figure Skating,Europe,22,44
+Winter,1972,Ice Hockey,All regions,0,208
+Winter,1972,Ice Hockey,Americas,0,17
+Winter,1972,Ice Hockey,Asia,0,19
+Winter,1972,Ice Hockey,Europe,0,172
+Winter,1972,Luge,All regions,22,83
+Winter,1972,Luge,Americas,2,14
+Winter,1972,Luge,Asia,3,7
+Winter,1972,Luge,Europe,17,62
+Winter,1972,Nordic Combined,All regions,0,40
+Winter,1972,Nordic Combined,Americas,0,4
+Winter,1972,Nordic Combined,Asia,0,4
+Winter,1972,Nordic Combined,Europe,0,32
+Winter,1972,Ski Jumping,All regions,0,62
+Winter,1972,Ski Jumping,Americas,0,8
+Winter,1972,Ski Jumping,Asia,0,5
+Winter,1972,Ski Jumping,Europe,0,49
+Winter,1972,Speed Skating,All regions,51,118
+Winter,1972,Speed Skating,Americas,12,26
+Winter,1972,Speed Skating,Asia,15,25
+Winter,1972,Speed Skating,Europe,24,65
+Winter,1972,Speed Skating,Oceania,0,2
+Winter,1976,All sports,All regions,231,1128
+Winter,1976,All sports,Americas,51,178
+Winter,1976,All sports,Asia,11,72
+Winter,1976,All sports,Europe,164,865
+Winter,1976,All sports,Oceania,5,13
+Winter,1976,Alpine Skiing,All regions,56,181
+Winter,1976,Alpine Skiing,Americas,9,32
+Winter,1976,Alpine Skiing,Asia,1,10
+Winter,1976,Alpine Skiing,Europe,42,129
+Winter,1976,Alpine Skiing,Oceania,4,10
+Winter,1976,Biathlon,All regions,0,74
+Winter,1976,Biathlon,Americas,0,5
+Winter,1976,Biathlon,Asia,0,7
+Winter,1976,Biathlon,Europe,0,62
+Winter,1976,Bobsleigh,All regions,0,92
+Winter,1976,Bobsleigh,Americas,0,18
+Winter,1976,Bobsleigh,Asia,0,4
+Winter,1976,Bobsleigh,Europe,0,70
+Winter,1976,Cross Country Skiing,All regions,51,164
+Winter,1976,Cross Country Skiing,Americas,11,26
+Winter,1976,Cross Country Skiing,Asia,1,6
+Winter,1976,Cross Country Skiing,Europe,39,132
+Winter,1976,Figure Skating,All regions,53,105
+Winter,1976,Figure Skating,Americas,13,26
+Winter,1976,Figure Skating,Asia,2,4
+Winter,1976,Figure Skating,Europe,37,73
+Winter,1976,Figure Skating,Oceania,1,2
+Winter,1976,Ice Hockey,All regions,0,217
+Winter,1976,Ice Hockey,Americas,0,18
+Winter,1976,Ice Hockey,Asia,0,18
+Winter,1976,Ice Hockey,Europe,0,181
+Winter,1976,Luge,All regions,26,94
+Winter,1976,Luge,Americas,6,17
+Winter,1976,Luge,Asia,2,7
+Winter,1976,Luge,Europe,18,70
+Winter,1976,Nordic Combined,All regions,0,34
+Winter,1976,Nordic Combined,Americas,0,4
+Winter,1976,Nordic Combined,Asia,0,2
+Winter,1976,Nordic Combined,Europe,0,28
+Winter,1976,Ski Jumping,All regions,0,62
+Winter,1976,Ski Jumping,Americas,0,10
+Winter,1976,Ski Jumping,Asia,0,5
+Winter,1976,Ski Jumping,Europe,0,47
+Winter,1976,Speed Skating,All regions,45,111
+Winter,1976,Speed Skating,Americas,12,22
+Winter,1976,Speed Skating,Asia,5,11
+Winter,1976,Speed Skating,Europe,28,77
+Winter,1976,Speed Skating,Oceania,0,1
+Winter,1980,All sports,All regions,235,1071
+Winter,1980,All sports,Americas,43,177
+Winter,1980,All sports,Asia,20,90
+Winter,1980,All sports,Europe,166,790
+Winter,1980,All sports,Oceania,6,14
+Winter,1980,Alpine Skiing,All regions,66,174
+Winter,1980,Alpine Skiing,Americas,9,30
+Winter,1980,Alpine Skiing,Asia,2,10
+Winter,1980,Alpine Skiing,Europe,51,125
+Winter,1980,Alpine Skiing,Oceania,4,9
+Winter,1980,Biathlon,All regions,0,76
+Winter,1980,Biathlon,Americas,0,10
+Winter,1980,Biathlon,Asia,0,9
+Winter,1980,Biathlon,Europe,0,57
+Winter,1980,Bobsleigh,All regions,0,78
+Winter,1980,Bobsleigh,Americas,0,15
+Winter,1980,Bobsleigh,Asia,0,2
+Winter,1980,Bobsleigh,Europe,0,61
+Winter,1980,Cross Country Skiing,All regions,45,130
+Winter,1980,Cross Country Skiing,Americas,10,18
+Winter,1980,Cross Country Skiing,Asia,1,7
+Winter,1980,Cross Country Skiing,Europe,33,104
+Winter,1980,Cross Country Skiing,Oceania,1,1
+Winter,1980,Figure Skating,All regions,44,84
+Winter,1980,Figure Skating,Americas,10,20
+Winter,1980,Figure Skating,Asia,3,6
+Winter,1980,Figure Skating,Europe,30,56
+Winter,1980,Figure Skating,Oceania,1,2
+Winter,1980,Ice Hockey,All regions,0,239
+Winter,1980,Ice Hockey,Americas,0,39
+Winter,1980,Ice Hockey,Asia,0,20
+Winter,1980,Ice Hockey,Europe,0,180
+Winter,1980,Luge,All regions,26,80
+Winter,1980,Luge,Americas,5,14
+Winter,1980,Luge,Asia,0,2
+Winter,1980,Luge,Europe,21,64
+Winter,1980,Nordic Combined,All regions,0,31
+Winter,1980,Nordic Combined,Americas,0,4
+Winter,1980,Nordic Combined,Asia,0,2
+Winter,1980,Nordic Combined,Europe,0,25
+Winter,1980,Ski Jumping,All regions,0,55
+Winter,1980,Ski Jumping,Americas,0,9
+Winter,1980,Ski Jumping,Asia,0,4
+Winter,1980,Ski Jumping,Europe,0,42
+Winter,1980,Speed Skating,All regions,54,128
+Winter,1980,Speed Skating,Americas,9,19
+Winter,1980,Speed Skating,Asia,14,28
+Winter,1980,Speed Skating,Europe,31,79
+Winter,1980,Speed Skating,Oceania,0,2
+Winter,1984,All sports,Africa,0,6
+Winter,1984,All sports,All regions,277,1273
+Winter,1984,All sports,Americas,55,205
+Winter,1984,All sports,Asia,32,117
+Winter,1984,All sports,Europe,186,929
+Winter,1984,All sports,Oceania,4,16
+Winter,1984,Alpine Skiing,Africa,0,6
+Winter,1984,Alpine Skiing,All regions,76,225
+Winter,1984,Alpine Skiing,Americas,17,42
+Winter,1984,Alpine Skiing,Asia,2,18
+Winter,1984,Alpine Skiing,Europe,54,150
+Winter,1984,Alpine Skiing,Oceania,3,9
+Winter,1984,Biathlon,All regions,0,95
+Winter,1984,Biathlon,Americas,0,10
+Winter,1984,Biathlon,Asia,0,11
+Winter,1984,Biathlon,Europe,0,73
+Winter,1984,Biathlon,Oceania,0,1
+Winter,1984,Bobsleigh,All regions,0,111
+Winter,1984,Bobsleigh,Americas,0,14
+Winter,1984,Bobsleigh,Asia,0,9
+Winter,1984,Bobsleigh,Europe,0,88
+Winter,1984,Cross Country Skiing,All regions,65,179
+Winter,1984,Cross Country Skiing,Americas,8,22
+Winter,1984,Cross Country Skiing,Asia,5,23
+Winter,1984,Cross Country Skiing,Europe,52,132
+Winter,1984,Cross Country Skiing,Oceania,0,2
+Winter,1984,Figure Skating,All regions,57,114
+Winter,1984,Figure Skating,Americas,16,33
+Winter,1984,Figure Skating,Asia,6,12
+Winter,1984,Figure Skating,Europe,34,67
+Winter,1984,Figure Skating,Oceania,1,2
+Winter,1984,Ice Hockey,All regions,0,239
+Winter,1984,Ice Hockey,Americas,0,40
+Winter,1984,Ice Hockey,Europe,0,199
+Winter,1984,Luge,All regions,27,81
+Winter,1984,Luge,Americas,5,12
+Winter,1984,Luge,Asia,4,7
+Winter,1984,Luge,Europe,18,62
+Winter,1984,Nordic Combined,All regions,0,28
+Winter,1984,Nordic Combined,Americas,0,3
+Winter,1984,Nordic Combined,Asia,0,2
+Winter,1984,Nordic Combined,Europe,0,23
+Winter,1984,Ski Jumping,All regions,0,65
+Winter,1984,Ski Jumping,Americas,0,9
+Winter,1984,Ski Jumping,Asia,0,4
+Winter,1984,Ski Jumping,Europe,0,52
+Winter,1984,Speed Skating,All regions,52,139
+Winter,1984,Speed Skating,Americas,9,21
+Winter,1984,Speed Skating,Asia,15,33
+Winter,1984,Speed Skating,Europe,28,83
+Winter,1984,Speed Skating,Oceania,0,2
+Winter,1988,All sports,Africa,0,3
+Winter,1988,All sports,All regions,315,1425
+Winter,1988,All sports,Americas,71,295
+Winter,1988,All sports,Asia,29,113
+Winter,1988,All sports,Europe,211,984
+Winter,1988,All sports,Oceania,4,30
+Winter,1988,Alpine Skiing,Africa,0,3
+Winter,1988,Alpine Skiing,All regions,95,272
+Winter,1988,Alpine Skiing,Americas,24,73
+Winter,1988,Alpine Skiing,Asia,3,22
+Winter,1988,Alpine Skiing,Europe,67,168
+Winter,1988,Alpine Skiing,Oceania,1,6
+Winter,1988,Biathlon,All regions,0,90
+Winter,1988,Biathlon,Americas,0,14
+Winter,1988,Biathlon,Asia,0,9
+Winter,1988,Biathlon,Europe,0,65
+Winter,1988,Biathlon,Oceania,0,2
+Winter,1988,Bobsleigh,All regions,0,135
+Winter,1988,Bobsleigh,Americas,0,32
+Winter,1988,Bobsleigh,Asia,0,9
+Winter,1988,Bobsleigh,Europe,0,84
+Winter,1988,Bobsleigh,Oceania,0,10
+Winter,1988,Cross Country Skiing,All regions,77,198
+Winter,1988,Cross Country Skiing,Americas,10,27
+Winter,1988,Cross Country Skiing,Asia,3,15
+Winter,1988,Cross Country Skiing,Europe,63,152
+Winter,1988,Cross Country Skiing,Oceania,1,4
+Winter,1988,Figure Skating,All regions,66,129
+Winter,1988,Figure Skating,Americas,17,35
+Winter,1988,Figure Skating,Asia,9,17
+Winter,1988,Figure Skating,Europe,38,73
+Winter,1988,Figure Skating,Oceania,2,4
+Winter,1988,Ice Hockey,All regions,0,265
+Winter,1988,Ice Hockey,Americas,0,44
+Winter,1988,Ice Hockey,Europe,0,221
+Winter,1988,Luge,All regions,24,90
+Winter,1988,Luge,Americas,6,24
+Winter,1988,Luge,Asia,3,8
+Winter,1988,Luge,Europe,15,58
+Winter,1988,Nordic Combined,All regions,0,44
+Winter,1988,Nordic Combined,Americas,0,5
+Winter,1988,Nordic Combined,Asia,0,3
+Winter,1988,Nordic Combined,Europe,0,36
+Winter,1988,Ski Jumping,All regions,0,65
+Winter,1988,Ski Jumping,Americas,0,10
+Winter,1988,Ski Jumping,Asia,0,4
+Winter,1988,Ski Jumping,Europe,0,51
+Winter,1988,Speed Skating,All regions,53,141
+Winter,1988,Speed Skating,Americas,14,33
+Winter,1988,Speed Skating,Asia,11,27
+Winter,1988,Speed Skating,Europe,28,77
+Winter,1988,Speed Skating,Oceania,0,4
+Winter,1992,All sports,Africa,3,19
+Winter,1992,All sports,All regions,488,1801
+Winter,1992,All sports,Americas,92,344
+Winter,1992,All sports,Asia,55,154
+Winter,1992,All sports,Europe,330,1256
+Winter,1992,All sports,Oceania,8,28
+Winter,1992,Alpine Skiing,Africa,3,16
+Winter,1992,Alpine Skiing,All regions,111,321
+Winter,1992,Alpine Skiing,Americas,19,69
+Winter,1992,Alpine Skiing,Asia,5,22
+Winter,1992,Alpine Skiing,Europe,82,210
+Winter,1992,Alpine Skiing,Oceania,2,4
+Winter,1992,Biathlon,All regions,80,196
+Winter,1992,Biathlon,Americas,12,27
+Winter,1992,Biathlon,Asia,5,15
+Winter,1992,Biathlon,Europe,61,152
+Winter,1992,Biathlon,Oceania,2,2
+Winter,1992,Bobsleigh,All regions,0,159
+Winter,1992,Bobsleigh,Americas,0,47
+Winter,1992,Bobsleigh,Asia,0,8
+Winter,1992,Bobsleigh,Europe,0,102
+Winter,1992,Bobsleigh,Oceania,0,2
+Winter,1992,Cross Country Skiing,Africa,0,3
+Winter,1992,Cross Country Skiing,All regions,84,223
+Winter,1992,Cross Country Skiing,Americas,15,36
+Winter,1992,Cross Country Skiing,Asia,8,19
+Winter,1992,Cross Country Skiing,Europe,61,163
+Winter,1992,Cross Country Skiing,Oceania,0,2
+Winter,1992,Figure Skating,All regions,66,133
+Winter,1992,Figure Skating,Americas,15,31
+Winter,1992,Figure Skating,Asia,9,19
+Winter,1992,Figure Skating,Europe,41,80
+Winter,1992,Figure Skating,Oceania,1,3
+Winter,1992,Freestyle Skiing,All regions,24,71
+Winter,1992,Freestyle Skiing,Americas,7,18
+Winter,1992,Freestyle Skiing,Asia,0,1
+Winter,1992,Freestyle Skiing,Europe,17,50
+Winter,1992,Freestyle Skiing,Oceania,0,2
+Winter,1992,Ice Hockey,All regions,0,267
+Winter,1992,Ice Hockey,Americas,0,44
+Winter,1992,Ice Hockey,Europe,0,223
+Winter,1992,Luge,All regions,24,89
+Winter,1992,Luge,Americas,5,19
+Winter,1992,Luge,Asia,0,3
+Winter,1992,Luge,Europe,18,66
+Winter,1992,Luge,Oceania,1,1
+Winter,1992,Nordic Combined,All regions,0,46
+Winter,1992,Nordic Combined,Americas,0,4
+Winter,1992,Nordic Combined,Asia,0,4
+Winter,1992,Nordic Combined,Europe,0,38
+Winter,1992,Short Track Speed Skating,All regions,42,86
+Winter,1992,Short Track Speed Skating,Americas,8,14
+Winter,1992,Short Track Speed Skating,Asia,12,22
+Winter,1992,Short Track Speed Skating,Europe,20,40
+Winter,1992,Short Track Speed Skating,Oceania,2,10
+Winter,1992,Ski Jumping,All regions,0,63
+Winter,1992,Ski Jumping,Americas,0,7
+Winter,1992,Ski Jumping,Asia,0,4
+Winter,1992,Ski Jumping,Europe,0,52
+Winter,1992,Speed Skating,All regions,59,154
+Winter,1992,Speed Skating,Americas,11,28
+Winter,1992,Speed Skating,Asia,16,37
+Winter,1992,Speed Skating,Europe,32,87
+Winter,1992,Speed Skating,Oceania,0,2
+Winter,1994,All sports,Africa,1,3
+Winter,1994,All sports,All regions,522,1738
+Winter,1994,All sports,Americas,88,278
+Winter,1994,All sports,Asia,58,144
+Winter,1994,All sports,Europe,366,1278
+Winter,1994,All sports,Oceania,9,35
+Winter,1994,Alpine Skiing,Africa,0,1
+Winter,1994,Alpine Skiing,All regions,110,250
+Winter,1994,Alpine Skiing,Americas,21,47
+Winter,1994,Alpine Skiing,Asia,2,8
+Winter,1994,Alpine Skiing,Europe,84,189
+Winter,1994,Alpine Skiing,Oceania,3,5
+Winter,1994,Biathlon,All regions,94,193
+Winter,1994,Biathlon,Americas,11,17
+Winter,1994,Biathlon,Asia,7,9
+Winter,1994,Biathlon,Europe,74,165
+Winter,1994,Biathlon,Oceania,2,2
+Winter,1994,Bobsleigh,All regions,0,155
+Winter,1994,Bobsleigh,Americas,0,35
+Winter,1994,Bobsleigh,Asia,0,7
+Winter,1994,Bobsleigh,Europe,0,107
+Winter,1994,Bobsleigh,Oceania,0,6
+Winter,1994,Cross Country Skiing,All regions,80,197
+Winter,1994,Cross Country Skiing,Americas,8,18
+Winter,1994,Cross Country Skiing,Asia,6,19
+Winter,1994,Cross Country Skiing,Europe,66,157
+Winter,1994,Cross Country Skiing,Oceania,0,3
+Winter,1994,Figure Skating,Africa,0,1
+Winter,1994,Figure Skating,All regions,66,129
+Winter,1994,Figure Skating,Americas,12,25
+Winter,1994,Figure Skating,Asia,9,16
+Winter,1994,Figure Skating,Europe,44,85
+Winter,1994,Figure Skating,Oceania,1,2
+Winter,1994,Freestyle Skiing,All regions,45,97
+Winter,1994,Freestyle Skiing,Americas,11,23
+Winter,1994,Freestyle Skiing,Asia,5,9
+Winter,1994,Freestyle Skiing,Europe,27,60
+Winter,1994,Freestyle Skiing,Oceania,2,5
+Winter,1994,Ice Hockey,All regions,0,268
+Winter,1994,Ice Hockey,Americas,0,43
+Winter,1994,Ice Hockey,Europe,0,225
+Winter,1994,Luge,All regions,25,92
+Winter,1994,Luge,Americas,4,15
+Winter,1994,Luge,Asia,0,3
+Winter,1994,Luge,Europe,21,73
+Winter,1994,Luge,Oceania,0,1
+Winter,1994,Nordic Combined,All regions,0,53
+Winter,1994,Nordic Combined,Americas,0,4
+Winter,1994,Nordic Combined,Asia,0,4
+Winter,1994,Nordic Combined,Europe,0,45
+Winter,1994,Short Track Speed Skating,Africa,1,1
+Winter,1994,Short Track Speed Skating,All regions,41,87
+Winter,1994,Short Track Speed Skating,Americas,8,16
+Winter,1994,Short Track Speed Skating,Asia,10,22
+Winter,1994,Short Track Speed Skating,Europe,21,39
+Winter,1994,Short Track Speed Skating,Oceania,1,9
+Winter,1994,Ski Jumping,All regions,0,68
+Winter,1994,Ski Jumping,Americas,0,6
+Winter,1994,Ski Jumping,Asia,0,7
+Winter,1994,Ski Jumping,Europe,0,55
+Winter,1994,Speed Skating,All regions,61,150
+Winter,1994,Speed Skating,Americas,13,29
+Winter,1994,Speed Skating,Asia,19,40
+Winter,1994,Speed Skating,Europe,29,79
+Winter,1994,Speed Skating,Oceania,0,2
+Winter,1998,All sports,Africa,1,3
+Winter,1998,All sports,All regions,789,2179
+Winter,1998,All sports,Americas,147,360
+Winter,1998,All sports,Asia,141,335
+Winter,1998,All sports,Europe,488,1450
+Winter,1998,All sports,Oceania,12,31
+Winter,1998,Alpine Skiing,Africa,0,1
+Winter,1998,Alpine Skiing,All regions,108,249
+Winter,1998,Alpine Skiing,Americas,14,37
+Winter,1998,Alpine Skiing,Asia,5,16
+Winter,1998,Alpine Skiing,Europe,87,193
+Winter,1998,Alpine Skiing,Oceania,2,2
+Winter,1998,Biathlon,All regions,87,183
+Winter,1998,Biathlon,Americas,9,15
+Winter,1998,Biathlon,Asia,12,22
+Winter,1998,Biathlon,Europe,65,145
+Winter,1998,Biathlon,Oceania,1,1
+Winter,1998,Bobsleigh,All regions,0,156
+Winter,1998,Bobsleigh,Americas,0,35
+Winter,1998,Bobsleigh,Asia,0,13
+Winter,1998,Bobsleigh,Europe,0,102
+Winter,1998,Bobsleigh,Oceania,0,6
+Winter,1998,Cross Country Skiing,Africa,0,1
+Winter,1998,Cross Country Skiing,All regions,102,227
+Winter,1998,Cross Country Skiing,Americas,10,20
+Winter,1998,Cross Country Skiing,Asia,13,30
+Winter,1998,Cross Country Skiing,Europe,79,174
+Winter,1998,Cross Country Skiing,Oceania,0,2
+Winter,1998,Curling,All regions,40,80
+Winter,1998,Curling,Americas,10,20
+Winter,1998,Curling,Asia,5,10
+Winter,1998,Curling,Europe,25,50
+Winter,1998,Figure Skating,Africa,1,1
+Winter,1998,Figure Skating,All regions,72,145
+Winter,1998,Figure Skating,Americas,11,23
+Winter,1998,Figure Skating,Asia,8,20
+Winter,1998,Figure Skating,Europe,50,97
+Winter,1998,Figure Skating,Oceania,2,4
+Winter,1998,Freestyle Skiing,All regions,52,110
+Winter,1998,Freestyle Skiing,Americas,11,26
+Winter,1998,Freestyle Skiing,Asia,8,15
+Winter,1998,Freestyle Skiing,Europe,29,62
+Winter,1998,Freestyle Skiing,Oceania,4,7
+Winter,1998,Ice Hockey,All regions,120,426
+Winter,1998,Ice Hockey,Americas,40,83
+Winter,1998,Ice Hockey,Asia,40,84
+Winter,1998,Ice Hockey,Europe,40,259
+Winter,1998,Luge,All regions,29,93
+Winter,1998,Luge,Americas,5,15
+Winter,1998,Luge,Asia,4,12
+Winter,1998,Luge,Europe,19,65
+Winter,1998,Luge,Oceania,1,1
+Winter,1998,Nordic Combined,All regions,0,53
+Winter,1998,Nordic Combined,Americas,0,4
+Winter,1998,Nordic Combined,Asia,0,5
+Winter,1998,Nordic Combined,Europe,0,44
+Winter,1998,Short Track Speed Skating,All regions,45,94
+Winter,1998,Short Track Speed Skating,Americas,9,19
+Winter,1998,Short Track Speed Skating,Asia,18,36
+Winter,1998,Short Track Speed Skating,Europe,17,34
+Winter,1998,Short Track Speed Skating,Oceania,1,5
+Winter,1998,Ski Jumping,All regions,0,68
+Winter,1998,Ski Jumping,Americas,0,5
+Winter,1998,Ski Jumping,Asia,0,13
+Winter,1998,Ski Jumping,Europe,0,50
+Winter,1998,Snowboarding,All regions,56,125
+Winter,1998,Snowboarding,Americas,12,27
+Winter,1998,Snowboarding,Asia,3,7
+Winter,1998,Snowboarding,Europe,40,89
+Winter,1998,Snowboarding,Oceania,1,2
+Winter,1998,Speed Skating,All regions,79,171
+Winter,1998,Speed Skating,Americas,16,31
+Winter,1998,Speed Skating,Asia,25,52
+Winter,1998,Speed Skating,Europe,38,87
+Winter,1998,Speed Skating,Oceania,0,1
+Winter,2002,All sports,Africa,0,3
+Winter,2002,All sports,All regions,886,2399
+Winter,2002,All sports,Americas,162,401
+Winter,2002,All sports,Asia,141,293
+Winter,2002,All sports,Europe,568,1666
+Winter,2002,All sports,Oceania,15,36
+Winter,2002,Alpine Skiing,Africa,0,1
+Winter,2002,Alpine Skiing,All regions,121,278
+Winter,2002,Alpine Skiing,Americas,21,44
+Winter,2002,Alpine Skiing,Asia,6,19
+Winter,2002,Alpine Skiing,Europe,87,200
+Winter,2002,Alpine Skiing,Oceania,7,14
+Winter,2002,Biathlon,All regions,88,190
+Winter,2002,Biathlon,Americas,6,13
+Winter,2002,Biathlon,Asia,10,18
+Winter,2002,Biathlon,Europe,72,159
+Winter,2002,Bobsleigh,All regions,30,195
+Winter,2002,Bobsleigh,Americas,6,38
+Winter,2002,Bobsleigh,Asia,0,9
+Winter,2002,Bobsleigh,Europe,24,144
+Winter,2002,Bobsleigh,Oceania,0,4
+Winter,2002,Cross Country Skiing,Africa,0,2
+Winter,2002,Cross Country Skiing,All regions,107,260
+Winter,2002,Cross Country Skiing,Americas,13,24
+Winter,2002,Cross Country Skiing,Asia,16,39
+Winter,2002,Cross Country Skiing,Europe,78,195
+Winter,2002,Curling,All regions,47,96
+Winter,2002,Curling,Americas,10,20
+Winter,2002,Curling,Asia,4,4
+Winter,2002,Curling,Europe,33,72
+Winter,2002,Figure Skating,All regions,71,143
+Winter,2002,Figure Skating,Americas,13,26
+Winter,2002,Figure Skating,Asia,10,23
+Winter,2002,Figure Skating,Europe,47,92
+Winter,2002,Figure Skating,Oceania,1,2
+Winter,2002,Freestyle Skiing,All regions,50,105
+Winter,2002,Freestyle Skiing,Americas,12,29
+Winter,2002,Freestyle Skiing,Asia,7,16
+Winter,2002,Freestyle Skiing,Europe,26,53
+Winter,2002,Freestyle Skiing,Oceania,5,7
+Winter,2002,Ice Hockey,All regions,156,468
+Winter,2002,Ice Hockey,Americas,40,85
+Winter,2002,Ice Hockey,Asia,38,38
+Winter,2002,Ice Hockey,Europe,78,345
+Winter,2002,Luge,All regions,29,110
+Winter,2002,Luge,Americas,7,28
+Winter,2002,Luge,Asia,1,10
+Winter,2002,Luge,Europe,20,71
+Winter,2002,Luge,Oceania,1,1
+Winter,2002,Nordic Combined,All regions,0,54
+Winter,2002,Nordic Combined,Americas,0,4
+Winter,2002,Nordic Combined,Asia,0,5
+Winter,2002,Nordic Combined,Europe,0,45
+Winter,2002,Short Track Speed Skating,All regions,51,111
+Winter,2002,Short Track Speed Skating,Americas,9,18
+Winter,2002,Short Track Speed Skating,Asia,16,33
+Winter,2002,Short Track Speed Skating,Europe,26,54
+Winter,2002,Short Track Speed Skating,Oceania,0,6
+Winter,2002,Skeleton,All regions,13,39
+Winter,2002,Skeleton,Americas,4,12
+Winter,2002,Skeleton,Asia,1,4
+Winter,2002,Skeleton,Europe,7,22
+Winter,2002,Skeleton,Oceania,1,1
+Winter,2002,Ski Jumping,All regions,0,73
+Winter,2002,Ski Jumping,Americas,0,5
+Winter,2002,Ski Jumping,Asia,0,14
+Winter,2002,Ski Jumping,Europe,0,54
+Winter,2002,Snowboarding,All regions,53,118
+Winter,2002,Snowboarding,Americas,8,23
+Winter,2002,Snowboarding,Asia,6,9
+Winter,2002,Snowboarding,Europe,39,85
+Winter,2002,Snowboarding,Oceania,0,1
+Winter,2002,Speed Skating,All regions,71,166
+Winter,2002,Speed Skating,Americas,13,32
+Winter,2002,Speed Skating,Asia,26,52
+Winter,2002,Speed Skating,Europe,32,82
+Winter,2006,All sports,Africa,1,9
+Winter,2006,All sports,All regions,955,2494
+Winter,2006,All sports,Americas,181,425
+Winter,2006,All sports,Asia,126,305
+Winter,2006,All sports,Europe,625,1700
+Winter,2006,All sports,Oceania,22,55
+Winter,2006,Alpine Skiing,Africa,1,4
+Winter,2006,Alpine Skiing,All regions,119,287
+Winter,2006,Alpine Skiing,Americas,23,47
+Winter,2006,Alpine Skiing,Asia,8,24
+Winter,2006,Alpine Skiing,Europe,85,205
+Winter,2006,Alpine Skiing,Oceania,2,7
+Winter,2006,Biathlon,All regions,97,204
+Winter,2006,Biathlon,Americas,10,19
+Winter,2006,Biathlon,Asia,10,18
+Winter,2006,Biathlon,Europe,77,166
+Winter,2006,Biathlon,Oceania,0,1
+Winter,2006,Bobsleigh,All regions,32,150
+Winter,2006,Bobsleigh,Americas,8,28
+Winter,2006,Bobsleigh,Asia,2,4
+Winter,2006,Bobsleigh,Europe,20,112
+Winter,2006,Bobsleigh,Oceania,2,6
+Winter,2006,Cross Country Skiing,Africa,0,4
+Winter,2006,Cross Country Skiing,All regions,124,307
+Winter,2006,Cross Country Skiing,Americas,13,32
+Winter,2006,Cross Country Skiing,Asia,24,56
+Winter,2006,Cross Country Skiing,Europe,85,212
+Winter,2006,Cross Country Skiing,Oceania,2,3
+Winter,2006,Curling,All regions,46,91
+Winter,2006,Curling,Americas,10,19
+Winter,2006,Curling,Asia,5,5
+Winter,2006,Curling,Europe,31,62
+Winter,2006,Curling,Oceania,0,5
+Winter,2006,Figure Skating,All regions,73,147
+Winter,2006,Figure Skating,Americas,14,29
+Winter,2006,Figure Skating,Asia,12,22
+Winter,2006,Figure Skating,Europe,46,95
+Winter,2006,Figure Skating,Oceania,1,1
+Winter,2006,Freestyle Skiing,All regions,53,116
+Winter,2006,Freestyle Skiing,Americas,13,29
+Winter,2006,Freestyle Skiing,Asia,12,21
+Winter,2006,Freestyle Skiing,Europe,23,57
+Winter,2006,Freestyle Skiing,Oceania,5,9
+Winter,2006,Ice Hockey,All regions,160,442
+Winter,2006,Ice Hockey,Americas,40,85
+Winter,2006,Ice Hockey,Asia,0,23
+Winter,2006,Ice Hockey,Europe,120,334
+Winter,2006,Luge,All regions,30,108
+Winter,2006,Luge,Americas,7,22
+Winter,2006,Luge,Asia,1,8
+Winter,2006,Luge,Europe,21,77
+Winter,2006,Luge,Oceania,1,1
+Winter,2006,Nordic Combined,All regions,0,59
+Winter,2006,Nordic Combined,Americas,0,8
+Winter,2006,Nordic Combined,Asia,0,5
+Winter,2006,Nordic Combined,Europe,0,46
+Winter,2006,Short Track Speed Skating,All regions,52,106
+Winter,2006,Short Track Speed Skating,Americas,10,20
+Winter,2006,Short Track Speed Skating,Asia,17,31
+Winter,2006,Short Track Speed Skating,Europe,24,49
+Winter,2006,Short Track Speed Skating,Oceania,1,6
+Winter,2006,Skeleton,Africa,0,1
+Winter,2006,Skeleton,All regions,15,42
+Winter,2006,Skeleton,Americas,3,10
+Winter,2006,Skeleton,Asia,1,5
+Winter,2006,Skeleton,Europe,9,22
+Winter,2006,Skeleton,Oceania,2,4
+Winter,2006,Ski Jumping,All regions,0,79
+Winter,2006,Ski Jumping,Americas,0,9
+Winter,2006,Ski Jumping,Asia,0,17
+Winter,2006,Ski Jumping,Europe,0,53
+Winter,2006,Snowboarding,All regions,79,187
+Winter,2006,Snowboarding,Americas,15,33
+Winter,2006,Snowboarding,Asia,9,15
+Winter,2006,Snowboarding,Europe,49,127
+Winter,2006,Snowboarding,Oceania,6,12
+Winter,2006,Speed Skating,All regions,77,174
+Winter,2006,Speed Skating,Americas,16,36
+Winter,2006,Speed Skating,Asia,25,52
+Winter,2006,Speed Skating,Europe,36,86
+Winter,2010,All sports,Africa,0,7
+Winter,2010,All sports,All regions,1033,2536
+Winter,2010,All sports,Americas,189,436
+Winter,2010,All sports,Asia,142,283
+Winter,2010,All sports,Europe,675,1754
+Winter,2010,All sports,Oceania,27,56
+Winter,2010,Alpine Skiing,Africa,0,4
+Winter,2010,Alpine Skiing,All regions,133,309
+Winter,2010,Alpine Skiing,Americas,26,56
+Winter,2010,Alpine Skiing,Asia,7,21
+Winter,2010,Alpine Skiing,Europe,100,224
+Winter,2010,Alpine Skiing,Oceania,0,4
+Winter,2010,Biathlon,All regions,99,204
+Winter,2010,Biathlon,Americas,8,17
+Winter,2010,Biathlon,Asia,10,18
+Winter,2010,Biathlon,Europe,80,167
+Winter,2010,Biathlon,Oceania,1,2
+Winter,2010,Bobsleigh,All regions,42,159
+Winter,2010,Bobsleigh,Americas,10,30
+Winter,2010,Bobsleigh,Asia,2,10
+Winter,2010,Bobsleigh,Europe,28,112
+Winter,2010,Bobsleigh,Oceania,2,7
+Winter,2010,Cross Country Skiing,Africa,0,3
+Winter,2010,Cross Country Skiing,All regions,129,292
+Winter,2010,Cross Country Skiing,Americas,11,29
+Winter,2010,Cross Country Skiing,Asia,16,30
+Winter,2010,Cross Country Skiing,Europe,100,225
+Winter,2010,Cross Country Skiing,Oceania,2,5
+Winter,2010,Curling,All regions,46,93
+Winter,2010,Curling,Americas,9,19
+Winter,2010,Curling,Asia,9,14
+Winter,2010,Curling,Europe,28,60
+Winter,2010,Figure Skating,All regions,73,146
+Winter,2010,Figure Skating,Americas,13,27
+Winter,2010,Figure Skating,Asia,12,23
+Winter,2010,Figure Skating,Europe,47,95
+Winter,2010,Figure Skating,Oceania,1,1
+Winter,2010,Freestyle Skiing,All regions,85,172
+Winter,2010,Freestyle Skiing,Americas,16,37
+Winter,2010,Freestyle Skiing,Asia,14,25
+Winter,2010,Freestyle Skiing,Europe,47,98
+Winter,2010,Freestyle Skiing,Oceania,8,12
+Winter,2010,Ice Hockey,All regions,160,420
+Winter,2010,Ice Hockey,Americas,42,86
+Winter,2010,Ice Hockey,Asia,19,19
+Winter,2010,Ice Hockey,Europe,99,315
+Winter,2010,Luge,All regions,29,107
+Winter,2010,Luge,Americas,6,21
+Winter,2010,Luge,Asia,2,6
+Winter,2010,Luge,Europe,20,79
+Winter,2010,Luge,Oceania,1,1
+Winter,2010,Nordic Combined,All regions,0,52
+Winter,2010,Nordic Combined,Americas,0,6
+Winter,2010,Nordic Combined,Asia,0,5
+Winter,2010,Nordic Combined,Europe,0,41
+Winter,2010,Short Track Speed Skating,All regions,55,109
+Winter,2010,Short Track Speed Skating,Americas,10,20
+Winter,2010,Short Track Speed Skating,Asia,15,29
+Winter,2010,Short Track Speed Skating,Europe,29,57
+Winter,2010,Short Track Speed Skating,Oceania,1,3
+Winter,2010,Skeleton,All regions,19,47
+Winter,2010,Skeleton,Americas,5,11
+Winter,2010,Skeleton,Asia,0,3
+Winter,2010,Skeleton,Europe,11,27
+Winter,2010,Skeleton,Oceania,3,6
+Winter,2010,Ski Jumping,All regions,0,68
+Winter,2010,Ski Jumping,Americas,0,8
+Winter,2010,Ski Jumping,Asia,0,9
+Winter,2010,Ski Jumping,Europe,0,51
+Winter,2010,Snowboarding,All regions,81,185
+Winter,2010,Snowboarding,Americas,17,37
+Winter,2010,Snowboarding,Asia,9,17
+Winter,2010,Snowboarding,Europe,48,118
+Winter,2010,Snowboarding,Oceania,7,13
+Winter,2010,Speed Skating,All regions,83,177
+Winter,2010,Speed Skating,Americas,16,33
+Winter,2010,Speed Skating,Asia,27,54
+Winter,2010,Speed Skating,Europe,39,88
+Winter,2010,Speed Skating,Oceania,1,2
+Winter,2014,All sports,Africa,3,5
+Winter,2014,All sports,All regions,1102,2745
+Winter,2014,All sports,Americas,212,478
+Winter,2014,All sports,Asia,149,318
+Winter,2014,All sports,Europe,699,1868
+Winter,2014,All sports,Oceania,39,75
+Winter,2014,Alpine Skiing,Africa,2,4
+Winter,2014,Alpine Skiing,All regions,130,314
+Winter,2014,Alpine Skiing,Americas,22,51
+Winter,2014,Alpine Skiing,Asia,7,26
+Winter,2014,Alpine Skiing,Europe,96,227
+Winter,2014,Alpine Skiing,Oceania,3,6
+Winter,2014,Biathlon,All regions,99,204
+Winter,2014,Biathlon,Americas,10,19
+Winter,2014,Biathlon,Asia,14,22
+Winter,2014,Biathlon,Europe,74,161
+Winter,2014,Biathlon,Oceania,1,2
+Winter,2014,Bobsleigh,All regions,39,172
+Winter,2014,Bobsleigh,Americas,12,41
+Winter,2014,Bobsleigh,Asia,2,14
+Winter,2014,Bobsleigh,Europe,23,111
+Winter,2014,Bobsleigh,Oceania,2,6
+Winter,2014,Cross Country Skiing,Africa,1,1
+Winter,2014,Cross Country Skiing,All regions,125,298
+Winter,2014,Cross Country Skiing,Americas,15,34
+Winter,2014,Cross Country Skiing,Asia,9,29
+Winter,2014,Cross Country Skiing,Europe,98,230
+Winter,2014,Cross Country Skiing,Oceania,2,4
+Winter,2014,Curling,All regions,43,87
+Winter,2014,Curling,Americas,8,17
+Winter,2014,Curling,Asia,14,18
+Winter,2014,Curling,Europe,21,52
+Winter,2014,Figure Skating,All regions,74,149
+Winter,2014,Figure Skating,Americas,17,33
+Winter,2014,Figure Skating,Asia,13,26
+Winter,2014,Figure Skating,Europe,42,86
+Winter,2014,Figure Skating,Oceania,2,4
+Winter,2014,Freestyle Skiing,All regions,123,262
+Winter,2014,Freestyle Skiing,Americas,29,55
+Winter,2014,Freestyle Skiing,Asia,18,32
+Winter,2014,Freestyle Skiing,Europe,61,149
+Winter,2014,Freestyle Skiing,Oceania,15,26
+Winter,2014,Ice Hockey,All regions,158,443
+Winter,2014,Ice Hockey,Americas,40,88
+Winter,2014,Ice Hockey,Asia,20,20
+Winter,2014,Ice Hockey,Europe,98,335
+Winter,2014,Luge,All regions,31,108
+Winter,2014,Luge,Americas,6,18
+Winter,2014,Luge,Asia,2,7
+Winter,2014,Luge,Europe,23,80
+Winter,2014,Luge,Oceania,0,2
+Winter,2014,Nordic Combined,All regions,0,54
+Winter,2014,Nordic Combined,Americas,0,4
+Winter,2014,Nordic Combined,Asia,0,5
+Winter,2014,Nordic Combined,Europe,0,45
+Winter,2014,Short Track Speed Skating,All regions,50,106
+Winter,2014,Short Track Speed Skating,Americas,7,16
+Winter,2014,Short Track Speed Skating,Asia,14,33
+Winter,2014,Short Track Speed Skating,Europe,28,55
+Winter,2014,Short Track Speed Skating,Oceania,1,2
+Winter,2014,Skeleton,All regions,19,46
+Winter,2014,Skeleton,Americas,4,9
+Winter,2014,Skeleton,Asia,0,4
+Winter,2014,Skeleton,Europe,12,28
+Winter,2014,Skeleton,Oceania,3,5
+Winter,2014,Ski Jumping,All regions,30,96
+Winter,2014,Ski Jumping,Americas,5,13
+Winter,2014,Ski Jumping,Asia,3,14
+Winter,2014,Ski Jumping,Europe,22,69
+Winter,2014,Snowboarding,All regions,103,237
+Winter,2014,Snowboarding,Americas,21,47
+Winter,2014,Snowboarding,Asia,8,19
+Winter,2014,Snowboarding,Europe,64,155
+Winter,2014,Snowboarding,Oceania,10,16
+Winter,2014,Speed Skating,All regions,83,177
+Winter,2014,Speed Skating,Americas,17,34
+Winter,2014,Speed Skating,Asia,25,49
+Winter,2014,Speed Skating,Europe,41,92
+Winter,2014,Speed Skating,Oceania,0,2
+Winter,2018,All sports,Africa,4,9
+Winter,2018,All sports,All regions,1176,2881
+Winter,2018,All sports,Americas,207,457
+Winter,2018,All sports,Asia,216,420
+Winter,2018,All sports,Europe,661,1694
+Winter,2018,All sports,Oceania,25,67
+Winter,2018,Alpine Skiing,Africa,2,5
+Winter,2018,Alpine Skiing,All regions,129,344
+Winter,2018,Alpine Skiing,Americas,17,50
+Winter,2018,Alpine Skiing,Asia,11,29
+Winter,2018,Alpine Skiing,Europe,97,252
+Winter,2018,Alpine Skiing,Oceania,2,7
+Winter,2018,Biathlon,All regions,101,200
+Winter,2018,Biathlon,Americas,9,17
+Winter,2018,Biathlon,Asia,16,23
+Winter,2018,Biathlon,Europe,76,158
+Winter,2018,Bobsleigh,All regions,41,167
+Winter,2018,Bobsleigh,Americas,8,13
+Winter,2018,Bobsleigh,Asia,1,4
+Winter,2018,Bobsleigh,Europe,11,26
+Winter,2018,Bobsleigh,Oceania,0,1
+Winter,2018,Cross Country Skiing,Africa,1,2
+Winter,2018,Cross Country Skiing,All regions,124,290
+Winter,2018,Cross Country Skiing,Americas,16,39
+Winter,2018,Cross Country Skiing,Asia,12,30
+Winter,2018,Cross Country Skiing,Europe,91,210
+Winter,2018,Cross Country Skiing,Oceania,4,7
+Winter,2018,Curling,All regions,64,135
+Winter,2018,Curling,Americas,11,24
+Winter,2018,Curling,Asia,17,31
+Winter,2018,Curling,Europe,31,69
+Winter,2018,Figure Skating,All regions,77,153
+Winter,2018,Figure Skating,Americas,9,18
+Winter,2018,Figure Skating,Asia,8,22
+Winter,2018,Figure Skating,Europe,22,42
+Winter,2018,Figure Skating,Oceania,1,2
+Winter,2018,Freestyle Skiing,All regions,125,268
+Winter,2018,Freestyle Skiing,Americas,30,62
+Winter,2018,Freestyle Skiing,Asia,25,44
+Winter,2018,Freestyle Skiing,Europe,59,137
+Winter,2018,Freestyle Skiing,Oceania,11,25
+Winter,2018,Ice Hockey,All regions,196,496
+Winter,2018,Ice Hockey,Americas,46,96
+Winter,2018,Ice Hockey,Asia,58,83
+Winter,2018,Ice Hockey,Europe,92,317
+Winter,2018,Luge,All regions,30,110
+Winter,2018,Luge,Americas,7,16
+Winter,2018,Luge,Asia,2,8
+Winter,2018,Luge,Europe,21,58
+Winter,2018,Luge,Oceania,0,1
+Winter,2018,Nordic Combined,All regions,0,51
+Winter,2018,Nordic Combined,Americas,0,5
+Winter,2018,Nordic Combined,Asia,0,5
+Winter,2018,Nordic Combined,Europe,0,41
+Winter,2018,Short Track Speed Skating,All regions,47,96
+Winter,2018,Short Track Speed Skating,Americas,7,15
+Winter,2018,Short Track Speed Skating,Asia,15,31
+Winter,2018,Short Track Speed Skating,Europe,24,48
+Winter,2018,Short Track Speed Skating,Oceania,1,2
+Winter,2018,Skeleton,Africa,1,2
+Winter,2018,Skeleton,All regions,20,50
+Winter,2018,Skeleton,Americas,5,11
+Winter,2018,Skeleton,Asia,2,7
+Winter,2018,Skeleton,Europe,11,27
+Winter,2018,Skeleton,Oceania,1,3
+Winter,2018,Ski Jumping,All regions,35,100
+Winter,2018,Ski Jumping,Americas,4,9
+Winter,2018,Ski Jumping,Asia,6,16
+Winter,2018,Ski Jumping,Europe,25,75
+Winter,2018,Snowboarding,All regions,109,248
+Winter,2018,Snowboarding,Americas,22,49
+Winter,2018,Snowboarding,Asia,19,35
+Winter,2018,Snowboarding,Europe,63,149
+Winter,2018,Snowboarding,Oceania,5,15
+Winter,2018,Speed Skating,All regions,81,181
+Winter,2018,Speed Skating,Americas,16,34
+Winter,2018,Speed Skating,Asia,24,53
+Winter,2018,Speed Skating,Europe,41,90
+Winter,2018,Speed Skating,Oceania,0,4
+Winter,2022,All sports,Africa,1,6
+Winter,2022,All sports,All regions,1284,2860
+Winter,2022,All sports,Americas,215,431
+Winter,2022,All sports,Asia,206,393
+Winter,2022,All sports,Europe,768,1723
+Winter,2022,All sports,Oceania,27,59
+Winter,2022,Alpine Skiing,Africa,1,5
+Winter,2022,Alpine Skiing,All regions,148,299
+Winter,2022,Alpine Skiing,Americas,23,43
+Winter,2022,Alpine Skiing,Asia,13,30
+Winter,2022,Alpine Skiing,Europe,107,216
+Winter,2022,Alpine Skiing,Oceania,3,4
+Winter,2022,Biathlon,All regions,101,200
+Winter,2022,Biathlon,Americas,8,16
+Winter,2022,Biathlon,Asia,11,20
+Winter,2022,Biathlon,Europe,81,162
+Winter,2022,Biathlon,Oceania,0,1
+Winter,2022,Bobsleigh,All regions,46,166
+Winter,2022,Bobsleigh,Americas,7,9
+Winter,2022,Bobsleigh,Asia,4,9
+Winter,2022,Bobsleigh,Europe,15,21
+Winter,2022,Bobsleigh,Oceania,1,1
+Winter,2022,Cross Country Skiing,Africa,0,1
+Winter,2022,Cross Country Skiing,All regions,144,293
+Winter,2022,Cross Country Skiing,Americas,15,31
+Winter,2022,Cross Country Skiing,Asia,19,37
+Winter,2022,Cross Country Skiing,Europe,108,218
+Winter,2022,Cross Country Skiing,Oceania,2,6
+Winter,2022,Curling,All regions,70,142
+Winter,2022,Curling,Americas,12,24
+Winter,2022,Curling,Asia,16,23
+Winter,2022,Curling,Europe,34,75
+Winter,2022,Curling,Oceania,1,3
+Winter,2022,Figure Skating,All regions,75,149
+Winter,2022,Figure Skating,Americas,5,14
+Winter,2022,Figure Skating,Asia,7,14
+Winter,2022,Figure Skating,Europe,24,47
+Winter,2022,Figure Skating,Oceania,1,2
+Winter,2022,Freestyle Skiing,All regions,127,267
+Winter,2022,Freestyle Skiing,Americas,34,66
+Winter,2022,Freestyle Skiing,Asia,24,44
+Winter,2022,Freestyle Skiing,Europe,57,135
+Winter,2022,Freestyle Skiing,Oceania,12,22
+Winter,2022,Ice Hockey,All regions,235,538
+Winter,2022,Ice Hockey,Americas,46,97
+Winter,2022,Ice Hockey,Asia,46,71
+Winter,2022,Ice Hockey,Europe,143,370
+Winter,2022,Luge,All regions,35,104
+Winter,2022,Luge,Americas,7,13
+Winter,2022,Luge,Asia,3,8
+Winter,2022,Luge,Europe,25,57
+Winter,2022,Luge,Oceania,0,1
+Winter,2022,Nordic Combined,All regions,0,57
+Winter,2022,Nordic Combined,Americas,0,5
+Winter,2022,Nordic Combined,Asia,0,9
+Winter,2022,Nordic Combined,Europe,0,41
+Winter,2022,Short Track Speed Skating,All regions,50,102
+Winter,2022,Short Track Speed Skating,Americas,9,16
+Winter,2022,Short Track Speed Skating,Asia,13,29
+Winter,2022,Short Track Speed Skating,Europe,27,55
+Winter,2022,Short Track Speed Skating,Oceania,0,1
+Winter,2022,Skeleton,All regions,25,50
+Winter,2022,Skeleton,Americas,7,9
+Winter,2022,Skeleton,Asia,3,7
+Winter,2022,Skeleton,Europe,14,31
+Winter,2022,Skeleton,Oceania,1,3
+Winter,2022,Ski Jumping,All regions,40,104
+Winter,2022,Ski Jumping,Americas,3,9
+Winter,2022,Ski Jumping,Asia,6,14
+Winter,2022,Ski Jumping,Europe,31,78
+Winter,2022,Snowboarding,All regions,114,233
+Winter,2022,Snowboarding,Americas,24,49
+Winter,2022,Snowboarding,Asia,20,38
+Winter,2022,Snowboarding,Europe,64,132
+Winter,2022,Snowboarding,Oceania,6,14
+Winter,2022,Speed Skating,All regions,76,161
+Winter,2022,Speed Skating,Americas,15,30
+Winter,2022,Speed Skating,Asia,21,42
+Winter,2022,Speed Skating,Europe,40,88
+Winter,2022,Speed Skating,Oceania,0,1
+Winter,2026,All sports,Africa,4,14
+Winter,2026,All sports,All regions,1341,2864
+Winter,2026,All sports,Americas,218,426
+Winter,2026,All sports,Asia,195,354
+Winter,2026,All sports,Europe,782,1711
+Winter,2026,All sports,Oceania,34,63
+Winter,2026,Alpine Skiing,Africa,2,9
+Winter,2026,Alpine Skiing,All regions,149,298
+Winter,2026,Alpine Skiing,Americas,24,45
+Winter,2026,Alpine Skiing,Asia,11,29
+Winter,2026,Alpine Skiing,Europe,106,207
+Winter,2026,Alpine Skiing,Oceania,3,4
+Winter,2026,Biathlon,All regions,98,197
+Winter,2026,Biathlon,Americas,8,16
+Winter,2026,Biathlon,Asia,5,9
+Winter,2026,Biathlon,Europe,82,166
+Winter,2026,Biathlon,Oceania,1,1
+Winter,2026,Bobsleigh,All regions,53,163
+Winter,2026,Bobsleigh,Americas,9,10
+Winter,2026,Bobsleigh,Asia,6,9
+Winter,2026,Bobsleigh,Europe,15,20
+Winter,2026,Bobsleigh,Oceania,2,2
+Winter,2026,Cross Country Skiing,Africa,0,3
+Winter,2026,Cross Country Skiing,All regions,148,294
+Winter,2026,Cross Country Skiing,Americas,20,42
+Winter,2026,Cross Country Skiing,Asia,15,32
+Winter,2026,Cross Country Skiing,Europe,107,207
+Winter,2026,Cross Country Skiing,Oceania,4,7
+Winter,2026,Curling,All regions,70,141
+Winter,2026,Curling,Americas,13,24
+Winter,2026,Curling,Asia,16,23
+Winter,2026,Curling,Europe,34,78
+Winter,2026,Figure Skating,All regions,74,148
+Winter,2026,Figure Skating,Americas,4,11
+Winter,2026,Figure Skating,Asia,7,16
+Winter,2026,Figure Skating,Europe,17,35
+Winter,2026,Freestyle Skiing,Africa,1,1
+Winter,2026,Freestyle Skiing,All regions,137,277
+Winter,2026,Freestyle Skiing,Americas,33,65
+Winter,2026,Freestyle Skiing,Asia,33,59
+Winter,2026,Freestyle Skiing,Europe,54,124
+Winter,2026,Freestyle Skiing,Oceania,13,25
+Winter,2026,Ice Hockey,All regions,230,530
+Winter,2026,Ice Hockey,Americas,46,96
+Winter,2026,Ice Hockey,Asia,23,23
+Winter,2026,Ice Hockey,Europe,161,411
+Winter,2026,Luge,All regions,47,105
+Winter,2026,Luge,Americas,6,8
+Winter,2026,Luge,Asia,2,4
+Winter,2026,Luge,Europe,20,44
+Winter,2026,Luge,Oceania,0,1
+Winter,2026,Nordic Combined,All regions,0,36
+Winter,2026,Nordic Combined,Americas,0,2
+Winter,2026,Nordic Combined,Asia,0,6
+Winter,2026,Nordic Combined,Europe,0,28
+Winter,2026,Short Track Speed Skating,All regions,49,95
+Winter,2026,Short Track Speed Skating,Americas,8,15
+Winter,2026,Short Track Speed Skating,Asia,17,30
+Winter,2026,Short Track Speed Skating,Europe,23,46
+Winter,2026,Short Track Speed Skating,Oceania,0,1
+Winter,2026,Skeleton,Africa,1,1
+Winter,2026,Skeleton,All regions,25,50
+Winter,2026,Skeleton,Americas,6,9
+Winter,2026,Skeleton,Asia,3,9
+Winter,2026,Skeleton,Europe,15,30
+Winter,2026,Skeleton,Oceania,0,1
+Winter,2026,Ski Jumping,All regions,50,101
+Winter,2026,Ski Jumping,Americas,6,10
+Winter,2026,Ski Jumping,Asia,8,15
+Winter,2026,Ski Jumping,Europe,36,76
+Winter,2026,Ski Mountaineering,All regions,18,36
+Winter,2026,Ski Mountaineering,Americas,1,2
+Winter,2026,Ski Mountaineering,Asia,1,2
+Winter,2026,Ski Mountaineering,Europe,15,29
+Winter,2026,Ski Mountaineering,Oceania,1,2
+Winter,2026,Snowboarding,All regions,117,235
+Winter,2026,Snowboarding,Americas,20,43
+Winter,2026,Snowboarding,Asia,26,48
+Winter,2026,Snowboarding,Europe,61,125
+Winter,2026,Snowboarding,Oceania,10,19
+Winter,2026,Speed Skating,All regions,78,162
+Winter,2026,Speed Skating,Americas,14,28
+Winter,2026,Speed Skating,Asia,22,41
+Winter,2026,Speed Skating,Europe,38,88

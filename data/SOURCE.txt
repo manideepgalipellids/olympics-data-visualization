@@ -1,0 +1,5 @@
+R package olympicAthletes 0.5.10 by Chester Ismay, licence CC BY 4.0
+https://cran.r-project.org/src/contrib/olympicAthletes_0.5.10.tar.gz
+Downloaded 2026-12-23
+1896-2016: rgriff23/Olympic_history (sports-reference.com)
+2018-2026: olympedia.org

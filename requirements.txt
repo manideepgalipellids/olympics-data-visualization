@@ -1,0 +1,7 @@
+pandas
+plotly
+requests
+rdata
+nbformat
+ipykernel
+nbconvert
